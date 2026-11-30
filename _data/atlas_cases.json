@@ -1330,5 +1330,116 @@
   "part_group": "Engine valve seat inserts and valve guides",
   "vendor_group": "China Mobile Anhui",
   "context": "Production"
+ },
+ {
+  "id": "spacex-grok-fod-borescope",
+  "title": "SpaceX: Grok reviews borescope video to find foreign object debris in aerospace tubes, company-claimed 99.9% vs ~94% for humans",
+  "company_plant": "SpaceX (aerospace parts / tube borescope inspection; site not named)",
+  "industry": "aerospace",
+  "defect_type": "Foreign object debris (FOD) inside tubes and aerospace parts",
+  "part": "Aerospace tubes and parts inspected by borescope",
+  "material": "",
+  "vendor": "xAI Grok (SpaceX in-house use after acquiring xAI)",
+  "camera_lighting": "Borescope video: an inspector still inserts and steers the borescope; Grok analyzes the recorded video",
+  "training_data": "",
+  "reported_result": "SpaceX VP of Launch Kiko Dontchev (quoted by Ars Technica): \"We've automated being able to detect FOD. We'll have an inspector go in and borescope a tube, and we find that humans are about 94 percent perfect (at) finding a piece of it. Grok analyzing the same video is 99.9 percent perfect.\" No sample size, methodology or false-alarm rate published. Ars also notes SpaceX has automated visual inspections of other hardware such as Starlink customer terminals.",
+  "source_url": "https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/",
+  "source_type": "Trade press (quoting company executive)",
+  "notes": "Ars Technica, Nov 9, 2026 (Eric Berger), reporting Dontchev's remarks at UP.Summit in Florida. Aerospace manufacturing / hardware inspection context. Humans still operate the borescope; Grok reviews the same video. Company-claimed figures, not independently verified.",
+  "defect_categories": [
+   "Other"
+  ],
+  "part_group": "Aerospace tubes and parts inspected by borescope",
+  "vendor_group": "xAI Grok",
+  "context": "Production"
+ },
+ {
+  "id": "bmw-shenyang-stamp-ai-surface",
+  "title": "BMW Shenyang stamp shop: in-house AI quality system shoots 35 photos per second and flags 0.02–0.05 mm surface deviations on stamped parts",
+  "company_plant": "BMW Brilliance (华晨宝马) Shenyang production base, stamp shop (China); tied to New Class / BMW iX3 production",
+  "industry": "automotive",
+  "defect_type": "Surface defects and dimensional deviations on stamped parts (tiny surface deviations)",
+  "part": "Stamped body/press parts",
+  "material": "Sheet metal (stampings)",
+  "vendor": "BMW Brilliance (in-house AI vision + digital twin; developed by stamp-shop mold maintenance team)",
+  "camera_lighting": "Not specified beyond continuous high-speed imaging of part surfaces",
+  "training_data": "BMW Group global production-line data plus ongoing on-site accumulation (per BMW newsroom)",
+  "reported_result": "CCTV (Nov 16, 2026): the in-house AI intelligent quality inspection system \"continuously monitors part surface condition at 35 photos per second,\" \"shoots more than 2 million high-definition images per day,\" and \"can finish analyzing a single image in as little as 0.01 seconds,\" identifying \"tiny surface deviations that are hard to see by eye,\" including \"0.02 to 0.05 millimeter-level surface deviations.\" BMW newsroom (earlier worker-pioneer feature): detection accuracy \"gradually approaches 100%\"; full-automatic closed-loop judgment of surface defects and dimensional deviations with real-time warning and interception; results sync to a digital twin for traceability.",
+  "source_url": "https://auto.cctv.cn/2026/11/16/ARTIqvklvfAIvHCz0yq7JSIK261116.shtml",
+  "source_type": "Trade press (citing company / plant launch coverage)",
+  "notes": "CCTV Auto, Nov 16, 2026, on start of China production of the first domestic New Class BMW iX3 at the Shenyang base. Distinct from the existing Atlas case on Gen6 high-voltage battery laser welds at the same site and from Dingolfing press-crack AI in Germany. Supporting BMW Group APAC newsroom feature on the stamp-shop team's AI vision + digital twin system (undated relative to iX3 SOP; describes \"approaching 100%\" accuracy and closed-loop intercept): https://newsroom.bmwgroup.com/apac/zh-chs/HuaChenBaoMaYiXianTuanDuiZiYanZhiNengHuaChongYaZhuangBeiZhanHuoGuoJiaJiRongYu . In production.",
+  "defect_categories": [
+   "Surface scratches/dents"
+  ],
+  "part_group": "Stamped body/press parts",
+  "vendor_group": "BMW Brilliance",
+  "context": "Production"
+ },
+ {
+  "id": "seres-chongqing-super-factory-ai-vision",
+  "title": "SERES Chongqing Super Factory: AI visual inspection claimed at hairline precision with 100% automated quality checks; chassis line checks 84 bolts in one second",
+  "company_plant": "SERES (赛力斯) Super Factory / Longxing, Chongqing Liangjiang New Area (China); Aito (问界) vehicle production",
+  "industry": "automotive",
+  "defect_type": "Production-wide visual quality anomalies; chassis bolt presence/location checks (missing or incorrect bolts)",
+  "part": "Vehicle production (multiple stages); assembled chassis bolts (84 bolts per chassis cited)",
+  "material": "",
+  "vendor": "SERES with IBM Maximo Visual Inspection (MVI) platform; plant also runs unnamed line AI quality inspectors",
+  "camera_lighting": "Existing cameras and mobile devices reused on the MVI platform (IBM case study); chassis-line AI quality inspector takes high-speed images (ichongqing)",
+  "training_data": "SERES engineers label data, train and deploy models on MVI (IBM case study)",
+  "reported_result": "SERES company news (Nov 19, 2026): the Super Factory has \"achieved 100% automated quality inspection\" and an \"AI visual inspection system monitors the entire production process at hairline-level precision,\" with 24-hour automatic online quality monitoring. ichongqing (Oct 23, 2026): at the end of the chassis line, an \"AI quality inspector\" \"takes high-speed images of each assembled chassis, locating and checking 84 bolts in just one second,\" with results uploaded for staff review. IBM case study / IBM China newsroom (Apr 20, 2026): more than 115 AI inspection models deployed across three intelligent factories including the Chongqing Super Factory, with \"model development and deployment costs\" reduced \"by 60%\" (company-claimed).",
+  "source_url": "https://www.seres.cn/company-news/1521.html",
+  "source_type": "Company news",
+  "notes": "SERES, Nov 19, 2026, on MIIT 2026 flagship (领航级) smart-factory list selection. Corroborating China Daily, Nov 28, 2026: https://www.chinadaily.com.cn/a/202611/28/WS6b0a69e3e4b03ebf8519f32e.html . Chassis bolt detail: ichongqing, Oct 23, 2026, https://www.ichongqing.info/2026/10/23/a-car-every-30-seconds-international-guests-explore-chongqings-automated-factory/ . Platform detail and 115-model / 60% cost figures from IBM Maximo Visual Inspection case study https://www.ibm.com/case-studies/seres and IBM China newsroom Apr 20, 2026. In production.",
+  "defect_categories": [
+   "Assembly / missing part"
+  ],
+  "part_group": "Vehicle production",
+  "vendor_group": "IBM",
+  "context": "Production"
+ },
+ {
+  "id": "signlab-shinsung-instrument-panel-assembly",
+  "title": "SignLab at Shinsung Automotive: edge AI machine vision checks instrument-panel part insertion and screw fastening; assembly/defect models at 99.5% mAP in demo",
+  "company_plant": "Shinsung Automotive (신성오토모티브), South Korea; SignLab also demonstrated at Yujin SMRC Busan branch and Gwangshin I&P",
+  "industry": "automotive",
+  "defect_type": "Wrong or incomplete assembly: part insertion position and screw fastening state; also molded-part appearance defects at partner sites",
+  "part": "Automotive instrument panel (assembly); injection-molded semi-finished parts at other demo sites",
+  "material": "",
+  "vendor": "SignLab (싸인랩) with CodeVision and Ncom; ManuFlex AI / edge AI + MLOps",
+  "camera_lighting": "Cameras photograph part insertion positions and screw fastening on the instrument-panel assembly line; at Gwangshin I&P, vision-inspection cameras on injection molding lines analyze molded-part images on the edge",
+  "training_data": "Total 382,112 shop-floor records used for AI learning across injection-molding process data, semi-finished-product images, and assembly/foam process data (consortium figure)",
+  "reported_result": "Vendor-reported via Hankyung (Nov 24, 2026): average precision (mAP) of the semi-finished-product defect and assembly-detection models \"each reached 99.5%,\" above a 95% target. (Separate mold wear/damage predictive model F1 rose from 89% last year to 92% this year; foam-process optimization model F1 90%.) Demonstration / field pilot under a Busan / NIPA manufacturing-AI program, not claimed as full series production KPI.",
+  "source_url": "https://www.hankyung.com/article/202611246110O",
+  "source_type": "Trade press (Korean)",
+  "notes": "Korea Economic Daily (Hankyung), Nov 24, 2026. SignLab expanded technology first developed at Yujin SMRC Automotive Techno's Busan branch plant to Gwangshin I&P and Shinsung Automotive. Edge AI keeps analysis on site; central MLOps manages train/deploy/performance. SignLab plans to extend the Yujin SMRC solution to that company's Yesan plant and other manufacturers. Related Etnews Busan manufacturing-AI roundup, Nov 23, 2026: https://www.etnews.com/20261123000305 . Demonstration project.",
+  "defect_categories": [
+   "Assembly / missing part"
+  ],
+  "part_group": "Automotive instrument panel",
+  "vendor_group": "SignLab",
+  "context": "R&D project"
+ },
+ {
+  "id": "gxust-twb-spot-weld-halcon-aoi",
+  "title": "Automotive tailor-welded blanks: HALCON SqueezeNet spot-weld AOI reaches 97.6% recall on line images and 93.4–98.3% precision in a 2,312-weld field test",
+  "company_plant": "Unnamed automotive manufacturer / TWB (tailor-welded blank) production line (research team: Guangxi University of Science and Technology, Liuzhou, China)",
+  "industry": "automotive",
+  "defect_type": "Resistance spot-weld appearance defects on tailor-welded blanks (missed welds, burn-through, excessive indentation, incomplete penetration, surface spatter); three-class Good/Medium/Bad grading",
+  "part": "Automotive tailor-welded blanks (resistance spot welds)",
+  "material": "Silver–white low-carbon steel sheet (specular)",
+  "vendor": "Research system (MVTec HALCON deep-learning detector, compact SqueezeNet backbone; C# deployment)",
+  "camera_lighting": "Daheng MER-200-14GC industrial camera with 16 mm lens at 350 mm working distance; blue ring light (~430–450 nm) in direct front illumination inside a controlled light booth",
+  "training_data": "In-house dataset of 500 line-acquired images with 2,061 labeled welds; independent field-test set of 2,312 welds isolated from training data",
+  "reported_result": "On the in-house dataset the optimized model achieved \"97.6 ± 0.3% recall and 93.3 ± 0.4% precision\" with \"network inference time of 28.1 ms per image.\" Independent field test on 2,312 welds: \"93.4–98.3% precision and a 2.3–4.7% miss rate under different confidence thresholds.\" Authors state the system was specified with the manufacturer for online real-time operation; Medium-class early-warning for process drift \"has not yet been validated with time-resolved production data.\"",
+  "source_url": "https://doi.org/10.3390/machines14111386",
+  "source_type": "Peer-reviewed paper",
+  "notes": "Machines (MDPI), published Nov 20, 2026. Research / industrial-deployable framework with shop-floor field test; manufacturer and plant not named. Authors from Guangxi University of Science and Technology (Liuzhou) and Edinburgh Napier University. Acceptance criteria stated with the manufacturer included ≥90% detection accuracy and inspection at least 5× manual speed.",
+  "defect_categories": [
+   "Weld & spatter",
+   "Surface scratches/dents"
+  ],
+  "part_group": "Automotive tailor-welded blanks",
+  "vendor_group": "MVTec",
+  "context": "Production"
  }
 ]
