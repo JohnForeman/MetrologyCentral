@@ -1,5 +1,98 @@
 ---
 
+- date: "2026-11-30"
+  title: "Chery and Geleximco start production at the GEL-O&J plant in Hung Yen, Vietnam, rated at 120,000 vehicles a year after USD 319 million across the first two phases"
+  source: "CnEVPost / Chery Automobile"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Chery Auto announced on 30 November 2026 that the joint venture plant it built with Vietnamese
+    conglomerate Geleximco, named GEL-O&J, has been completed and began production on 29 November 2026
+    in the Hung Phu Industrial Park in Hung Yen province, shifting China's largest vehicle exporter from
+    exports into localised manufacturing and R&D in Southeast Asia; cited specifics include a site of
+    more than 380,000 square metres developed in three phases, USD 319 million of combined investment
+    across the first two phases for a designed annual capacity of 120,000 vehicles, a third phase lifting
+    total investment to USD 875 million and capacity to 200,000 vehicles, first assembly of the Jaecoo 5
+    in petrol, hybrid and battery-electric variants and the range-extender iCaur V27 under the Omoda,
+    Jaecoo and iCaur brands, initial supply to the domestic market before expanding into exports, about
+    5,000 direct and 20,000 indirect jobs, an R&D centre inaugurated the same day for product testing and
+    component localisation, and no line rate, build cycle time or dimensional acceptance basis disclosed.
+  url: https://cnevpost.com/2026/11/30/chery-vietnam-jv-plant-begins-production/
+
+- date: "2026-11-27"
+  title: "Hanwha Aerospace takes over Nuri stage assembly at its 60,000 square metre Suncheon plant and will ship stages about 121 km by sea from the sixth launch"
+  source: "Aju Press / Korea AeroSpace Administration / Korea Aerospace Research Institute"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Korea AeroSpace Administration and the Korea Aerospace Research Institute completed a three-day
+    trial of land and sea transport for Nuri rocket stages with Hanwha Aerospace, which will assemble the
+    first, second and third stages separately at its Suncheon facility and move them about 121 km by sea
+    to the Naro Space Center starting with the sixth launch, replacing assembly of the joined vehicle at
+    the launch site used through the fifth flight; cited specifics include a roughly 60,000 square metre
+    launch vehicle manufacturing centre completed this month at the Yulchon Industrial Complex in Suncheon
+    and described as the country's largest privately operated rocket plant, assembly and performance
+    testing of components including the 75-tonne-class Nuri engines, a road-plus-sea routing from Yulchon
+    Port, a larger private manufacturing role than in the first five launches, and no stage throughput,
+    transport cycle time or dimensional acceptance criteria disclosed.
+  url: https://www.ajupress.com/view/20261127104844006
+
+- date: "2026-11-27"
+  title: "APWORKS adds a six-laser EOS M4 ONYX metal system in the second quarter of 2027 to scale EN 9100 titanium output at its Taufkirchen plant"
+  source: "VoxelMatters / APWORKS (Premium Aerotec)"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    APWORKS, the Airbus-origin metal additive manufacturing supplier that has been part of Premium
+    Aerotec since 2018, will bring an EOS M4 ONYX laser powder bed fusion system online in the second
+    quarter of 2027 at its Ludwig Boelkow Campus site in Taufkirchen near Munich, citing long-term
+    contracts, rising serial volumes and defence demand as the reason for expanding titanium capacity;
+    cited specifics include six 400 W fibre lasers over a 450 x 450 x 400 mm build volume, up to 50 percent
+    higher throughput and up to 30 percent lower part costs than earlier EOS systems, Ti64 and IN718 among
+    the first validated processes on the platform with a 60 micrometre parameter set, job changeovers
+    under 30 minutes, more than 90 percent powder recovery, an RFS Pro filter system cutting hazardous
+    waste by up to 90 percent, EN 9100-certified series production of titanium and Scalmalloy components,
+    and no qualified build rate, parts-per-build figure or inspection sampling plan disclosed.
+  url: https://www.voxelmatters.com/apworks-adds-eos-m4-onyx-to-scale-titanium-production/
+
+- date: "2026-11-27"
+  title: "Gantry assembly with machine-vision alignment holds 3.4 micrometre ladder precision over one metre across 72 AMS-L0 flight modules"
+  source: "Journal of Instrumentation (Wang, Wang, Batsukh et al.) / IOP Publishing"
+  sector: scientific_metrology
+  kind: research
+  summary: >-
+    A gantry-based assembly process using machine-vision fiducial alignment has produced all 72
+    flight-model silicon microstrip ladders for the AMS-L0 tracker upgrade with a combined alignment
+    precision of 3.4 micrometres along the strip direction on ladders up to one metre long, reported as
+    the first demonstration of sub-5 micrometre module assembly precision at that length; cited specifics
+    include 1 micrometre linear-axis positioning accuracy over one metre verified with a Renishaw laser
+    interferometer at 50 mm intervals, 0.001 degree U-axis rotational accuracy, machine-vision component
+    positioning better than 2 micrometres, angular control held below 0.005 degrees to limit cross-strip
+    error, active ladder lengths of 64, 80 and 96 cm giving 2.7, 3.3 and 3.3 micrometre assembly precision
+    against 4.6 micrometres for the AMS-02 ladders, cross-checking on an OGP QV-X606P3L-D optical system
+    rated at (1.6 + 5L/1000) micrometres and agreeing within 3 micrometres, and a 27.25 micrometre sensor
+    strip pitch that sets the alignment budget.
+  url: https://iopscience.iop.org/article/10.1088/1748-0221/21/11/P11036
+
+- date: "2026-11-27"
+  title: "Vision-based gap measurement reaches 0.004 mm static repeatability on multi-layer cable winding drums in a tethered balloon winch"
+  source: "Measurement Science and Technology (Yang, Teng, Lu et al.) / IOP Publishing"
+  sector: scientific_metrology
+  kind: research
+  summary: >-
+    A machine-vision method that couples multi-layer geometric modelling with a local directional
+    dispersion edge detector measures dynamic cable winding gaps on cylindrical winch drums and reports a
+    static repeat measurement standard deviation below 0.004 mm and a maximum absolute error of 0.0159 mm;
+    cited specifics include a recursive projection model that corrects perspective error layer by layer as
+    drum depth changes, a Devernay-LoDD sub-pixel edge detector that suppresses spurious edges from twisted
+    cable texture using gradient-peak and geometric-direction confidence, a 56.4 percent reduction in mean
+    absolute error against the conventional Devernay algorithm under strong second-layer texture, an
+    average relative error of about 5.09 percent in three-layer dynamic winding tests with most points
+    below 0.10 mm absolute error, exponentially weighted guided filtering with RANSAC line fitting and
+    dynamic region-of-interest localisation in the pipeline, and no statement of working-volume limits or
+    calibration traceability for the gap measurement.
+  url: https://iopscience.iop.org/article/10.1088/1361-6501/aec03a
+
 - date: "2026-11-28"
   title: "UK MoD moves up to nine new energetics plants into detailed engineering design from December 2026 under its GBP 1.5 billion always-on munitions programme"
   source: "UK Defence Journal / UK Ministry of Defence"
