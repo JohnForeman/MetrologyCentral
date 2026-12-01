@@ -11,7 +11,7 @@
         {% continue %}
       {% endif %}
       <li>
-        <a href="{{ item_url | relative_url }}" {% if page.url == item_url %}class="active"{% endif %}>{{ item_title }}</a>
+        <a href="{{ item_url | relative_url }}" {% if page.url == item_url or item_url == '/atlas/' and page.url contains '/atlas/' %}class="active"{% endif %}>{{ item_title }}</a>
       </li>
     {% endfor %}
   </ul>

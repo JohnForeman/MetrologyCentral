@@ -1,0 +1,22 @@
+# Atlas category sponsors. Editorial listing/ranking is never changed by these entries.
+# Window dates are inclusive (UTC calendar dates). Do not put pricing on public pages.
+- id: mvtec-halcon-weld-spatter
+  category: "Weld & spatter"
+  category_slug: weld-spatter
+  start: "2026-12-01"
+  end: "2027-02-28"
+  label: "Founding sponsor · Weld & spatter"
+  heading: "HALCON by MVTec"
+  vendor_group: MVTec
+  case_badge: "HALCON case"
+  fit_badge: "HALCON cases"
+  logo: /assets/images/sponsors/mvtec-logo.svg
+  logo_alt: "MVTec logo"
+  body: >-
+    MVTec HALCON is comprehensive machine vision software for developing, deploying and operating reliable vision applications, with a toolset that runs from image acquisition to deep learning in one package. It delivers subpixel-accurate measurements and performs well even under poor imaging conditions.
+  primary_cta:
+    text: "Explore HALCON →"
+    url: "https://www.mvtec.com/products/halcon?utm_source=atlas&utm_medium=sponsor&utm_campaign=mvtec-halcon"
+  secondary_cta:
+    text: "Find a certified integration partner →"
+    url: "https://www.mvtec.com/services-support/partner-network/certified-integration-partners?utm_source=atlas&utm_medium=sponsor&utm_campaign=mvtec-halcon"
