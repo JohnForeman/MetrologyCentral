@@ -1,0 +1,30 @@
+{% comment %}
+  Renders an active Atlas category sponsor block.
+  Required: include.category (exact defect category name, e.g. "Weld & spatter")
+  Optional: include.id (DOM id), include.hidden ("true" to start hidden for JS toggle)
+{% endcomment %}
+{% assign today = 'now' | date: '%Y-%m-%d' %}
+{% for s in site.data.atlas_sponsors %}
+  {% if s.category == include.category and today >= s.start and today <= s.end %}
+    {% assign halcon_count = 0 %}
+    {% for c in site.data.atlas_cases %}
+      {% if c.vendor_group == s.vendor_group and c.defect_categories contains s.category %}
+        {% assign halcon_count = halcon_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+<aside class="spons{% if include.hidden == 'true' %} is-hidden{% endif %}" id="{{ include.id | default: 'atlas-sponsor' }}" data-sponsor-category="{{ s.category | escape }}" data-sponsor-vendor="{{ s.vendor_group | escape }}" data-sponsor-case-badge="{{ s.case_badge | escape }}" data-sponsor-fit-badge="{{ s.fit_badge | escape }}" aria-label="Sponsored">
+  <span class="spons-label">Sponsored</span>
+  <div class="spons-logo"><img src="{{ s.logo | relative_url }}" alt="{{ s.logo_alt | escape }}" width="122" height="42"></div>
+  <div>
+    <p class="spons-sub">{{ s.label }}</p>
+    <h3>{{ s.heading }}</h3>
+    <p class="spons-body">{{ s.body }}</p>
+    <div class="spons-links">
+      <a class="pri" href="{{ s.primary_cta.url }}" rel="sponsored noopener" target="_blank">{{ s.primary_cta.text }}</a>
+      <a class="sec" href="{{ s.secondary_cta.url }}" rel="sponsored noopener" target="_blank">{{ s.secondary_cta.text }}</a>
+    </div>
+    <p class="spons-note"><span class="spons-count">{{ halcon_count }}</span> published HALCON case{% if halcon_count != 1 %}s{% endif %} in this category {% if halcon_count == 1 %}is{% else %}are{% endif %} marked below. Sponsorship does not change which cases are listed or how they are ranked.</p>
+  </div>
+</aside>
+  {% endif %}
+{% endfor %}

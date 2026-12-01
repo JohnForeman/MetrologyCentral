@@ -18,6 +18,8 @@ description: Searchable database of real, published AI visual inspection deploym
   <select id="part"><option value="">All parts</option></select>
   <select id="vendor"><option value="">All vendors</option></select>
 </div>
+{% include atlas-sponsor.html category="Weld & spatter" id="atlas-sponsor" hidden="true" %}
+<div class="cat-head is-hidden" id="atlas-cat-head"><h2 id="atlas-cat-title"></h2></div>
 <p class="atlas-muted" id="atlas-shown"></p>
 <div id="atlas-list" class="atlas-grid">
   {% for c in site.data.atlas_cases %}<a class="atlas-card" href="{{ '/atlas/' | append: c.id | append: '/' | relative_url }}"><h3>{{ c.title }}</h3><p>{{ c.vendor }}</p></a>{% endfor %}

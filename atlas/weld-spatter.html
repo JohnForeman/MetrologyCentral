@@ -1,0 +1,58 @@
+---
+layout: default
+title: Weld & spatter — AI Inspection Atlas
+permalink: /atlas/weld-spatter/
+description: Published AI visual inspection deployments for weld and spatter defects in automotive and aerospace, with the MVTec HALCON founding-sponsor profile for this Atlas category.
+---
+{% assign category = "Weld & spatter" %}
+{% assign total = site.data.atlas_cases.size %}
+{% assign cat_cases = "" %}
+{% assign cat_count = 0 %}
+{% for c in site.data.atlas_cases %}
+  {% if c.defect_categories contains category %}
+    {% assign cat_count = cat_count | plus: 1 %}
+  {% endif %}
+{% endfor %}
+<section class="atlas-hero">
+  <p class="section-eyebrow">InspectAI Atlas</p>
+  <h1>Real AI visual inspection deployments in automotive &amp; aerospace</h1>
+  <p class="lead"><span id="atlas-count">{{ total }}</span> curated, source-linked case studies from vendors, OEMs and Tier-1s. Every result is quoted from the original source.</p>
+  <p><a class="btn btn-primary" href="{{ '/atlas/fit/?defect=Weld%20%26%20spatter' | relative_url }}">Which tool fits my defect?</a> <a class="btn btn-ghost" href="#newsletter">Get new cases every Monday</a> <a class="btn btn-ghost" href="{{ '/atlas/' | relative_url }}">All Atlas cases</a></p>
+</section>
+{% include newsletter.html compact="true" id="newsletter" heading="New cases land here every Monday. Get them by email." %}
+<div class="atlas-filters">
+  <input id="q" placeholder="Search parts, defects, vendors…" aria-label="Search">
+  <select id="industry"><option value="">All industries</option></select>
+  <select id="defect"><option value="">All defect types</option></select>
+  <select id="part"><option value="">All parts</option></select>
+  <select id="vendor"><option value="">All vendors</option></select>
+</div>
+{% include atlas-sponsor.html category=category id="atlas-sponsor" %}
+<div class="cat-head">
+  <h2>{{ category }}</h2>
+  <p class="atlas-muted" id="atlas-shown">Showing {{ cat_count }} of {{ total }} cases</p>
+</div>
+<div id="atlas-list" class="atlas-grid">
+  {% for c in site.data.atlas_cases %}
+    {% if c.defect_categories contains category %}
+      {% assign is_halcon = false %}
+      {% if c.vendor_group == "MVTec" %}{% assign is_halcon = true %}{% endif %}
+      <a class="atlas-card{% if is_halcon %} halcon-case{% endif %}" href="{{ '/atlas/' | append: c.id | append: '/' | relative_url }}">
+        <span class="atlas-tag {{ c.industry }}">{{ c.industry }}</span>
+        {% if is_halcon %}<span class="halcon-badge">HALCON case</span>{% endif %}
+        {% if c.context and c.context != "Production" %}<span class="atlas-tag">{{ c.context }}</span>{% endif %}
+        <h3>{{ c.title | escape }}</h3>
+        <p><b>Vendor:</b> {{ c.vendor | escape }}<br><b>Part:</b> {{ c.part | default: "Not stated" | escape }}<br><b>Defect:</b> {{ c.defect_type | escape }}</p>
+        <p class="atlas-res">{{ c.reported_result | escape }}</p>
+      </a>
+    {% endif %}
+  {% endfor %}
+</div>
+{% include adsense-unit.html slot=site.adsense.slots.home_infeed %}
+{% include newsletter.html id="newsletter-bottom" %}
+<script>
+window.ATLAS_BASE="{{ '/atlas/' | relative_url }}";
+window.ATLAS_PRESELECT={defect:{{ category | jsonify }}};
+window.ATLAS_CATEGORY_PAGE=true;
+</script>
+<script src="{{ '/assets/js/atlas.js' | relative_url }}"></script>
