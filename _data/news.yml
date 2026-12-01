@@ -1,6 +1,117 @@
 ---
 
 - date: "2026-11-30"
+  title: "VinFast buys the COMPAS assembly plant in Aguascalientes from Mercedes-Benz and Nissan for about USD 370 million, taking on 200,000 vehicles a year of design capacity"
+  source: "VinFast / Vingroup / Reuters"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    VinFast Auto and its Mexican subsidiary VinFast Auto Mexico signed a stock purchase agreement with
+    Mercedes-Benz AG and Nissan Mexicana on 30 November 2026 to acquire 100 percent of the equity interests in
+    Cooperation Manufacturing Plant Aguascalientes, the entity owning the Mercedes-Benz and Nissan assembly plant
+    in Aguascalientes, Mexico, for approximately USD 370 million payable at closing and subject to customary
+    purchase price adjustments, making it a transfer of an idled 200,000-unit assembly site into electric vehicle
+    production rather than a greenfield capacity commitment; cited specifics include a plant established in 2015
+    that began production in 2017 with a maximum design capacity of 200,000 vehicles a year, closing expected in
+    the first quarter of 2027 subject to agreed conditions, regulatory approvals and clearance from the Mexican
+    antitrust authority the Comision Nacional Antimonopolio, production intended to begin only after upgrades and
+    retooling and to serve the Mexican market together with other Latin American countries, funding reported by
+    Reuters as a USD 345 million credit facility plus available cash, a 2024 Factory of the Year award from
+    Kearney, Produktion and SV Veranstaltungen in the Excellent Transformation category, and no purchase price
+    adjustment mechanism, model allocation, retooling capital, start-of-production date or employment commitment
+    disclosed.
+  url: https://vinfastauto.us/newsroom/press-release/vinfast-announces-acquisition-of-manufacturing-facility-in-mexico-from
+
+- date: "2026-11-30"
+  title: "BYD targets about 140,000 vehicles a year at the Ineos Hambach plant on three shifts, with a deal possible in January 2027 and output by the end of that year"
+  source: "Reuters / BYD / Ineos Automotive"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Reuters reported on 30 November 2026, citing three sources close to the matter, that the exclusive
+    negotiations BYD opened with Ineos Automotive over the Hambach plant in Moselle, eastern France, could
+    produce an agreement as early as January 2027, with the Chinese automaker seeking to start production there
+    by the end of 2027; cited specifics include a plant rated at 100,000 vehicles a year that a source familiar
+    with the plans said could reach about 140,000 on three shifts, just under 40,000 Grenadier vehicles built at
+    the site since that model entered production in October 2022 against the 100,000 rating, roughly 900 workers
+    whose retention the French government is prioritising, parallel talks on the use of local suppliers, a
+    transaction that would include the entity operating the plant together with the facility, its workforce and
+    some machinery, privately owned land beside the site available for a medium-term expansion, a BYD statement
+    of 24 November 2026 that the deal remains subject to consultation with the relevant works councils, a BYD
+    plant in Hungary due to begin series production in early 2027, and no purchase price, model allocation for
+    Hambach, confirmed output target or works council outcome disclosed.
+  url: https://www.rte.ie/news/business/2026/1130/1601094-how-chinas-byd-laid-base-for-first-european-car-plant/
+
+- date: "2026-11-30"
+  title: "Isar Aerospace opens a 40,000 square metre Vaterstetten plant rated for up to 40 Spectrum launches a year and unveils a 50-tonne reusable Spectrum Super Heavy"
+  source: "Isar Aerospace / Bayerisches Staatsministerium fuer Wirtschaft / FAZ"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Isar Aerospace inaugurated its new headquarters and production site in Vaterstetten-Parsdorf near Munich on
+    30 November 2026 and announced at the same ceremony the development of Spectrum Super Heavy, a reusable
+    heavy-lift launch vehicle, making it a quantified move from single-vehicle verification into serial launch
+    vehicle manufacture rather than a study or funding notice; cited specifics include a 40,000 square metre
+    facility rated for up to 40 Spectrum rockets a year and described by the Bavarian economics ministry as
+    roughly ten times the floor area of the previous Ottobrunn works, an annual rate the company put at 2030 in
+    briefings reported by FAZ, a Spectrum Super Heavy 101 metres tall and seven metres in diameter designed to
+    carry 50 tonnes to low Earth orbit in the reusable configuration with a reusable first stage, full-flow
+    staged combustion engines burning liquid oxygen and liquid methane and steel tank structures, a first test
+    flight targeted within five years and a first launch from Spaceport Nova Scotia planned for 2028, a launch
+    manifest stated as sold out through 2028 with about 90 percent of inbound requests being declined, a
+    workforce of roughly 400 at a company founded in 2018 that reached orbit on 5 September 2026 from Andoya,
+    the third Spectrum flight planned for 2027 as the first commercial mission, only engines, avionics and
+    flight software for the heavy vehicle to be built at Vaterstetten because seven-metre structures cannot be
+    moved by road, and no vehicle price, site capital cost, achieved build rate or production start date for the
+    heavy vehicle disclosed.
+  url: https://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher
+
+- date: "2026-11-30"
+  title: "Micro-Epsilon reflectCONTROL RCS3500-300 measures warpage and flatness across a full 300 mm wafer in a single deflectometric acquisition from one second"
+  source: "Micro-Epsilon"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Micro-Epsilon introduced the reflectCONTROL RCS3500-300 on 30 November 2026, a 3D deflectometry sensor that
+    captures the entire surface of a wafer up to 300 millimetres in diameter in one acquisition for warpage, bow
+    and local deformation measurement without mechanical scanning or stitching, making it a quantified
+    single-shot alternative to stitched partial measurement of reflective wafer surfaces rather than a general
+    optical inspection announcement; cited specifics include a measuring range covering wafers up to 300 mm in
+    diameter, acquisition times starting at one second, a deflectometric principle stated to hold stable results
+    on mirror-like surfaces, on-controller calculation of measured values, features and OK/NOK evaluation with
+    rejection signalled through I/O when defined limits are exceeded and before further processing, evaluation
+    through 3DInspect or a software development kit based on GigE Vision and GenICam for point cloud processing
+    in custom software, PROFINET, EtherCAT and EtherNet/IP interfaces through the Industrial Performance Unit,
+    and no measurement uncertainty, lateral resolution, repeatability figure, price or calibration interval
+    disclosed.
+  url: https://www.micro-epsilon.com/newsroom/press/article/full-field-3d-deflectometry-large-wafer-surfaces/
+
+- date: "2026-11-30"
+  title: "Total station tracking agrees with a laser tracker within 0.07 mm as the basis for traceable validation of large-volume kinematic positioning"
+  source: "Measurement Science and Technology (Hanquist, Rieck, Ohlsson, Herbertsson, Bergstrand) / RISE"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    A paper accepted in Measurement Science and Technology on 30 November 2026 sets out a traceable method for
+    validating the kinematic output of black-box positioning systems against a geometric path truth, using a
+    total station as the instrument under test and GNSS-equipped drones as the reference trajectory, making it a
+    quantified conformity route for large-volume dynamic measurement rather than a static instrument comparison;
+    cited specifics include total station tracking that agreed with a laser tracker within 0.07 mm on a
+    rotating-arm setup with tangential speeds below 0.58 m/s, a time-agnostic path truth deviation defined as the
+    shortest Euclidean distance from each total station sample to a 3D polyline formed by the GNSS measurements,
+    an effective sampling frequency between 1.4 and 8.3 Hz limited by timestamp irregularity, mean path truth
+    deviations of 4.4 cm or less at about 2.5 m/s and 1.2 m at about 30 m/s against time-aligned 3D differences
+    at the decimetre level and height differences below 1 m respectively, an expanded measurement uncertainty for
+    the antenna phase centre of 17 mm in height and 103 mm in the horizontal plane at low speed and below 1.4 m
+    at high speed, both dominated by the offset between antenna and reflector, full flight agreement between
+    instruments in more than 99 percent of samples at low speed and 89.7 percent at high speed under
+    measurement-consistency criteria, authors Carl-Henrik Hanquist, Carsten Rieck, Kent Ohlsson, Magnus
+    Herbertsson and Sten Bergstrand of RISE Research Institutes of Sweden, and a stated limitation to constrained
+    kinematics with limited dynamics pending improved timing and dynamic offset-vector correction.
+  url: https://iopscience.iop.org/article/10.1088/1361-6501/aec7ec
+
+
+- date: "2026-11-30"
   title: "Chery and Geleximco start production at the GEL-O&J plant in Hung Yen, Vietnam, rated at 120,000 vehicles a year after USD 319 million across the first two phases"
   source: "CnEVPost / Chery Automobile"
   sector: auto_manufacturing
