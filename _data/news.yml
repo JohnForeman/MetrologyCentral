@@ -1,5 +1,96 @@
 ---
 
+- date: "2026-12-01"
+  title: "Ford ends vehicle production at its Cologne Niehl plant in June 2028, affecting about 2,300 positions and taking up to USD 2.2 billion in pre-tax charges"
+  source: "Ford Motor Company media release and Form 8-K / electrive"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Ford Motor Company announced on 1 December 2026 that it will end vehicle production at its Cologne Niehl
+    plant in June 2028 after a review found no viable path to profitable vehicle manufacturing there, making it
+    a removal of European passenger car assembly capacity at a site that had been converted to electric vehicle
+    output rather than a reallocation of models between plants; cited specifics include about 2,300 positions
+    affected, mainly in vehicle assembly and related administrative functions, component and parts
+    manufacturing continuing at the site beyond June 2028, pre-tax special item charges of up to USD 2.2
+    billion against a plan approved on 30 November 2026 and reported in a Form 8-K, about USD 500 million of
+    those charges recorded in 2026 with the majority of the remainder in 2027, about USD 600 million of
+    non-cash charges mainly for accelerated depreciation and amortisation, up to USD 1.6 billion paid in cash
+    from 2027 with most of it in 2028 for separation, termination, settlement and other payments, a USD 45
+    million redevelopment of the Cologne Merkenich campus that becomes the company base in Germany for
+    passenger vehicle engineering, parts distribution and sales, vehicle production at Niehl dating from 1931,
+    a conversion the company has put at about USD 2 billion ahead of series production of the battery-electric
+    Explorer from June 2024, a task force led by Ford-Werke managing director Marcus Wassenberg to pursue new
+    uses for the site, a European plan for five new multi-energy passenger vehicles in showrooms by 2029
+    developed with Renault Group and Geely Auto through separate partnerships, and no model reallocation,
+    remaining line count, annual capacity figure or last-build date inside June 2028 disclosed.
+  url: https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2026/december-1-announcement-/261201_Ford_Europe_Media_Release.pdf
+
+- date: "2026-11-30"
+  title: "Rheinmetall completes the first F-35A centre fuselage section at Weeze with 13 sections in production against at least 400 in project scope and peak capacity of 36 a year"
+  source: "Rheinmetall / Northrop Grumman"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Rheinmetall completed the first centre fuselage section for the F-35A at its Weeze plant in North
+    Rhine-Westphalia, announced on 30 November 2026, earmarked for the 18th German aircraft of the current
+    production series and scheduled for delivery to Northrop Grumman in the first quarter of 2027, making it
+    the start of output on a second integrated production line for the airframe assembly rather than a
+    supplier qualification milestone; cited specifics include 13 centre fuselage sections in production as of
+    30 November 2026, a project scope of at least 400 sections, a peak capacity of up to 36 sections a year
+    against a Northrop Grumman-designed initial rate of 30 a year, a facility of about 30,000 square metres on
+    a roughly 60,000 square metre site at Weeze Airport built in under 18 months from a third-quarter 2023
+    start of construction, an investment of about EUR 200 million, about 350 employees with roughly 50 more
+    planned, production running since summer 2025 with major tooling installed in July 2026 and work
+    instruction transfer completed in September 2026, more than 40,000 hours of hands-on training provided by
+    Northrop Grumman over three years, each section comprising about 300,000 individual parts and weighing
+    about two tonnes, a composite outer skin, the section carrying most of the aircraft 8.3 tonnes of internal
+    fuel, robots and digital quality controls in the process, a reported aim of compressing per-section build
+    time from 17 months to 10 to reach the 36-a-year rate, and no contract value, per-section price, ramp
+    schedule or dimensional acceptance criteria disclosed.
+  url: https://news.northropgrumman.com/partnerships/northrop-grumman-scales-f-35-production-with-first-rheinmetall-fuselage
+
+- date: "2026-12-01"
+  title: "Northrop Grumman wins a US Army award to develop automated high-volume production of M1128 base bleed propellant grains at Elkton"
+  source: "Northrop Grumman"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Northrop Grumman received an award from the US Army to develop a new high-volume automated manufacturing
+    process for the M1128 base bleed range-extending propellant grain used in the 155 mm artillery round,
+    announced on 1 December 2026, moving the component beyond traditional cast-and-cure production and adding a
+    further domestic source rather than expanding existing line capacity; cited specifics include work centred
+    at the Elkton, Maryland campus alongside the Applied Sciences Laboratory aerothermal research and test
+    facility at Ronkonkoma, New York, more than USD 100 million invested at Elkton to expand advanced
+    propulsion capacity, a recently opened Propulsion Innovation Center that together with other modernisation
+    is to raise solid rocket motor design and manufacturing capacity by 25 percent, overall propellant
+    manufacturing capacity being expanded to nearly 50 million pounds a year by 2028, more than USD 2 billion
+    committed to munitions technologies and solid rocket motors since 2019 including more than USD 1 billion
+    for solid rocket motor production, a grain that releases gas from the projectile base in flight to fill the
+    low-pressure region behind it and reduce drag, and no award value, grain quantity, qualification date,
+    production rate or first delivery disclosed.
+  url: https://news.northropgrumman.com/armaments/northrop-grumman-developing-new-techniques-to-speed-high-volume-artillery-propellant-production-for-us-army
+
+- date: "2026-12-01"
+  title: "Guard-banded conformity decisions on 28 hydraulic damper shaft sets trade lower false acceptance for higher producer cost in a GUM-based prototype study"
+  source: "Journal of Mechanical Science and Technology (Insoo Choi, Hanyang University) / Springer Nature"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    A paper published in the Journal of Mechanical Science and Technology on 1 December 2026 combines
+    GUM-based measurement uncertainty evaluation with guard banding for dimensional conformity assessment of a
+    prototype under limited data, making it a quantified treatment of how much of a tolerance zone measurement
+    uncertainty consumes in an acceptance decision rather than a general SPC result; cited specifics include
+    type A and type B uncertainty components quantified for cylindricity assessment of inner and outer shafts
+    in a hydraulic damper prototype, expanded uncertainty used to define the guard bands, 28 shaft sets
+    evaluated and classified into pass, gray zone and fail categories so that measurements near specification
+    limits are treated with explicit risk, Bayesian inference used only as a supplementary tool to interpret
+    defect probabilities and expected loss costs with and without guard banding, a result in which guard
+    banding reduced false acceptance and consumer-side risk while increasing false rejection and producer-side
+    cost, a stated trade-off between conservative conformity decisions and cost efficiency, and no numeric
+    uncertainty values, tolerance magnitudes, false-accept rates or gauge capability indices reported in the
+    abstract.
+  url: https://link.springer.com/article/10.1007/s12206-026-0744-5
+
 - date: "2026-11-30"
   title: "VinFast buys the COMPAS assembly plant in Aguascalientes from Mercedes-Benz and Nissan for about USD 370 million, taking on 200,000 vehicles a year of design capacity"
   source: "VinFast / Vingroup / Reuters"
