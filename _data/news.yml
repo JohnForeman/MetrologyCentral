@@ -1,5 +1,80 @@
 ---
 
+- date: "2026-12-02"
+  title: "LG Energy Solution opens equipment bidding for three prismatic hybrid cell lines at the USD 4.4 billion L-H Battery plant in Ohio, targeting 120 cells a minute and output in the third quarter of 2028"
+  source: "The Elec"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    The Elec reported on 2 December 2026, citing industry sources, that LG Energy Solution opened procurement for three
+    prismatic cell assembly lines for Honda hybrid vehicles at the Jeffersonville, Ohio plant of L-H Battery Company,
+    the joint venture holding 51 percent LG Energy Solution and 49 percent Honda, making it a conversion of battery
+    electric capacity into hybrid cell output rather than new capacity; cited specifics include bidding for assembly
+    equipment closing on 27 November 2026 with remaining tool tenders running to the end of December, 40 parts per
+    minute per line for 120 parts or cells per minute combined against 40 parts per minute across two lines on the
+    earlier prismatic line for Tesla energy storage cells, welding of can and lid followed by electrolyte filling, an
+    investment start in early 2027 with tool installation in the second half of 2027 and mass production in the third
+    quarter of 2028, a site approved in 2022 at USD 4.4 billion with 40 gigawatt-hours planned for pouch cells and USD
+    3.5 billion of Fayette County construction supporting 2,200 jobs, a first automotive prismatic contract for the
+    supplier, and Honda planning 15 hybrid models by March 2030 after halting three battery electric models in March
+    2026, with no contract value, cell dimensions or per-line volume disclosed.
+  url: "https://www.thelec.net/news/articleView.html?idxno=16112"
+
+- date: "2026-12-02"
+  title: "Kreon ANEMO scanner states 12 micrometre accuracy and 25 micrometre resolution at 1.2 million points per second on a 200 millimetre laser line for its Onyx arm"
+  source: "Kreon Technologies / Photonics Spectra"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Kreon Technologies introduced the ANEMO scanner for its Onyx portable measuring arm on 2 December 2026, a laser line
+    scanner for industrial metrology that combines probing and scanning in one setup, making it a quantified sensor
+    addition to an articulated arm platform rather than a general scanner announcement; cited specifics include up to
+    1.2 million points per second along a 200 millimetre wide line, 4,000 points per line, a stated resolution of 25
+    micrometres and a stated accuracy of 12 micrometres, with listed applications in automotive and aerospace
+    inspection, first-article inspection and reverse engineering, and no working volume, standoff, temperature range,
+    verification basis for the accuracy figure or price disclosed.
+  url: "https://www.photonics.com/Products/3D-Scanner/pr72427"
+
+- date: "2026-12-02"
+  title: "An Allan-deviation protocol cuts one-day stability deviation by 48.1 percent while inflating deviation between 4 and 25 days by 21 to 53 percent in UTC comparison records"
+  source: "Review of Scientific Instruments (Wang, Fan, Li, Chen, Sui) / AIP Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    A paper published in Review of Scientific Instruments on 2 December 2026 sets out a reproducible protocol for
+    choosing and defending the filter applied to continuous stability records from calibration-reference thermometers,
+    blackbody cavities and daily clock comparisons, making it a quantified treatment of how smoothing changes a
+    reported stability figure; cited specifics include a noise-injection matrix with a panel of candidate filters and
+    three readouts in steady-state residual deviation, Allan deviation across averaging times and step-settling time,
+    application to 4,836 daily offsets between rapid Coordinated Universal Time and the Japanese national realisation
+    distributed by the Bureau International des Poids et Mesures, despiking plus adaptive enhancement reducing the
+    one-day Allan deviation by 48.1 percent while inflating it 21 to 53 percent over roughly 4 to 25 days with a peak
+    near seven days from serial correlation introduced by smoothing, no material change beyond about ninety days, a
+    32.3 percent one-day reduction on the Physikalisch-Technische Bundesanstalt pair, the metrics rejecting the adaptive
+    candidate on a National Institute of Standards and Technology mass check standard in favour of a fixed smoother at
+    96.2 percent reduction in first-index deviation, and no dimensional measurement or interlaboratory validation
+    reported.
+  url: "https://pubs.aip.org/aip/rsi/article-abstract/97/12/125202/3409550/Post-processing-measurement-technique-for"
+
+- date: "2026-12-01"
+  title: "CATL puts Debrecen cell series production in the second half of 2027 with full first-phase capacity around 2028 and supplies Mercedes-Benz from China until then"
+  source: "Portfolio / Handelsblatt / CATL"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    CATL told Portfolio during a site visit reported on 1 December 2026 that series production of cells at its Debrecen
+    plant in Hungary is expected only in the second half of 2027, with full capacity around 2028, making it a dated
+    slip in the ramp of its largest plant outside China plus a supply reallocation for its first named customer; cited
+    specifics include module output at Debrecen since 2024 with 537,000 modules built, one cell line currently
+    operating, trial production begun 22 September 2026 on the first two lines after the August 2026 occupancy permit,
+    series production originally planned for March or April 2026, a first phase of 40 gigawatt-hours against 100
+    gigawatt-hours planned, EUR 7.34 billion of investment announced in August 2022, a court rejecting an environmental
+    permit challenge in late October 2026, work-visa procurement and cell-specific training named as the principal ramp
+    constraints rather than process technology, and Handelsblatt reporting on 2 December 2026 that Mercedes-Benz is
+    supplied from CATL plants in China in the interim, with no qualification date inside the second half of 2027, ramp
+    curve, yield or per-customer volume disclosed.
+  url: "https://www.portfolio.hu/gazdasag/20261201/elarulta-a-catl-mikor-indulhat-az-akkumulatorcellak-sorozatgyartasa-debrecenben-879176"
+
 - date: "2026-12-01"
   title: "Ford ends vehicle production at its Cologne Niehl plant in June 2028, affecting about 2,300 positions and taking up to USD 2.2 billion in pre-tax charges"
   source: "Ford Motor Company media release and Form 8-K / electrive"
