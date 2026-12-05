@@ -1,5 +1,77 @@
 ---
 
+- date: "2026-12-04"
+  title: "SK On consolidates its three China battery plants into one Yancheng site rated at 60 GWh and sells its 49 percent stake in the 7.5 GWh Changzhou joint venture for RMB 336 million"
+  source: "The Asia Business Daily"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    SK On is consolidating its battery production in China from three sites to a single location at Yancheng,
+    disclosed by The Asia Business Daily on 4 December 2026 and reported from industry sources, making it a
+    closure of operating cell capacity in a market where local producers have pushed prices down rather than a
+    new capacity commitment; cited specifics include an agreement signed in August 2026 to sell the entire 49
+    percent stake in the joint venture Beijing BESK Technology for RMB 336 million, about KRW 69 billion, to
+    Nortel New Energy Technology, a special purpose company established by Beijing Automotive Group, which
+    would then hold 100 percent of a venture set up in 2013 with SK Innovation and Beijing Electric Control, a
+    Changzhou plant completed in December 2019 with an annual capacity of 7.5 GWh that was the first SK cell
+    production base in China and supplied the Beijing Automotive Group electric vehicle brand Arcfox, a
+    weakening position at Changzhou after Beijing Automotive Group diversified suppliers by starting cell
+    production in a joint venture with CATL in June 2026, BESK revenue falling from KRW 214.6 billion in 2024
+    to KRW 22.6 billion in 2025 and to KRW 5.4 billion in the first half of 2026, a sale price of roughly half
+    the KRW 140.6 billion book value recorded at the end of June, a Huizhou plant already transferred in June
+    2026 through a stake swap with EVE Energy and the Yancheng joint venture made a wholly owned subsidiary,
+    Chinese output to be handled by two Yancheng plants with a combined annual capacity of 60 GWh described by
+    the company as the site with the latest equipment, remaining administrative procedures before the Changzhou
+    sale closes, and no transaction completion date, retained or released headcount, line count or customer
+    reallocation disclosed.
+  url: "https://view.asiae.co.kr/en/article/IT/2026120418563652863"
+
+- date: "2026-12-04"
+  title: "Machina plans a 200,000 square foot Huntsville plant holding up to 50 RoboCraftsman cells for JASSM components, targeting operation by mid-2027 subject to city approval"
+  source: "Breaking Defense / Machina"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Machina announced a factory in Huntsville, Alabama on 4 December 2026, to be run by its Machina Bellator
+    defence subsidiary under the Mach-Hammer name, making it a stated production deployment of reconfigurable
+    robotic forming cells into missile component manufacture rather than a research or pilot line notice; cited
+    specifics include a 200,000 square foot building on Diamond Drive in Thornton Research Park that the chief
+    executive Ed Mehr said roughly triples the company existing footprint, expected to be substantially
+    operational by mid-2027 pending city approval, up to 50 RoboCraftsman cells each combining the proprietary
+    RoboForming process with machining, welding and composites capability on seven-axis robots with autonomous
+    sheet loading and fixturing plus AI process models and closed-loop controls, initial focus on components for
+    the Joint Air-to-Surface Standoff Missile after a Lockheed Martin qualification contract awarded in July
+    2026, work already placed on a LUCAS drone airframe using two expeditionary cells and on Air Force
+    sustainment of large mobility aircraft parts, defence customers described as roughly 70 to 80 percent of
+    current business, at least two further plants planned for 2027 with one in the United States carrying an
+    automotive workload and one abroad, an announcement made at the Reagan National Defense Forum, and no
+    capital cost, cell throughput, part rate, changeover time, tolerance basis or qualification date disclosed.
+  url: "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/"
+
+- date: "2026-12-03"
+  title: "Toyota starts ninth-generation Hilux production at Zarate after a USD 400 million line renewal, with a battery-electric version from March 2027 and a mild hybrid in the second half of 2027"
+  source: "Infobae / Toyota Argentina"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Toyota Argentina began production of the ninth-generation Hilux at its Zarate plant on 1 December 2026, with
+    the industrial launch marked at a ceremony on 3 December attended by president Javier Milei, making it a
+    model changeover that also introduces the first electrified Hilux variants built in the country rather than a
+    product announcement; cited specifics include USD 400 million spent on equipment, technology and parts for
+    the new line, a 100 percent electric double-cab version entering production in March 2027 in small volumes
+    for the Argentine and Brazilian markets, a mild-hybrid version entering production in the second half of 2027
+    at the top of the range, turbodiesel variants building first with the previous generation run out up to the
+    night shift before switchover, a tooling change carried out in about six hours followed by a ramp across the
+    day, three shifts at one vehicle every 89 seconds with about four of every five units exported to more than
+    20 regional markets, a projected record of more than 182,000 vehicles built at the complex in 2026 against
+    more than two million Hilux produced in the country since 1997, accumulated Toyota investment in Argentina
+    above USD 3 billion, a separate USD 1,341 million RIGI-approved project for a new Zarate plant to build the
+    hybrid Tacoma from 2030 with initial capacity of 50,000 units a year and about 70 percent of output for
+    export, a commercial launch of the new generation scheduled for 12 December 2026, and no line rate for the
+    electric or hybrid variants, local content figure, cell supplier, per-vehicle cost or dimensional acceptance
+    basis disclosed.
+  url: "https://www.infobae.com/economia/2026/12/03/con-milei-en-zarate-toyota-puso-en-marcha-la-produccion-de-la-nueva-hilux-y-reforzo-su-apuesta-exportadora"
+
 - date: "2026-12-03"
   title: "Hyundai Motor completes a KRW 2.6 trillion Ulsan EV plant rated at 200,000 vehicles a year, with 12 collaborative robots in chassis marriage and 15 micrometre in-line surface defect detection"
   source: "Hyundai Motor Company"
