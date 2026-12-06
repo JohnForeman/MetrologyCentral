@@ -1,5 +1,72 @@
 ---
 
+- date: "2026-12-05"
+  title: "Mercedes-Benz agrees a package retaining all German production sites against investment of more than EUR 7 billion, with 2.5 additional weekly hours unpaid to 2031"
+  source: "Mercedes-Benz Group Media / IG Metall / Suedwestmetall"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Mercedes-Benz Group, its General Works Council, IG Metall and the Suedwestmetall employers association agreed key
+    points on 5 December 2026 for a Productivity Initiative for Germany that keeps every German Mercedes-Benz AG
+    production site open against a stated investment commitment, making it a reversal of the investment freeze and
+    site closure review the company announced in November 2026 rather than a routine bargaining round; cited
+    specifics include more than EUR 7 billion committed to the German vehicle assembly and component plants with
+    binding target pictures for each site, employees contributing 2.5 additional working hours a week without pay to
+    take the weekly figure from 35 to 37.5 hours, a proportional reduction of the T-ZUG A collectively agreed
+    additional payment from 2027, abolition of the T-ZUG B supplementary amount from 1 January 2027, provisions
+    capped at 31 December 2031, a recommendation of acceptance by all negotiating parties with the outcome still
+    subject to approval by the responsible bodies on both sides, a wider metal and electrical engineering settlement
+    that allows site-specific labour concessions in exchange for investment and employment commitments, roughly
+    164,000 employees at the end of 2025 of whom about 108,000 are in Germany, and no per-plant investment split,
+    model or product allocation, capacity figure, headcount change or timing for individual site measures disclosed.
+  url: "https://media.mercedes-benz.com/en/article/60bb540f-35c5-4ce1-9e84-b194aa1b812f"
+
+- date: "2026-12-05"
+  title: "IDAE awards Hithium EUR 81 million toward a EUR 405 million LFP cell and storage plant at Galar in Navarre, targeting 10 GWh of pack assembly and 7.5 GWh of cell capacity from December 2027"
+  source: "IDAE (MITECO) / Diario de Navarra"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    The Institute for the Diversification and Saving of Energy, IDAE, under the Spanish Ministry for Ecological
+    Transition and the Demographic Challenge published the definitive resolution of its RENOVAL 2 clean technology
+    manufacturing programme on 5 December 2026, awarding EUR 81 million to Hithium Spain Innovation for a lithium
+    iron phosphate cell and battery energy storage system plant at Galar in Navarre, making it the single largest
+    award in the programme and confirmed state aid for a Chinese cell maker manufacturing in Spain rather than a
+    provisional proposal; cited specifics include EUR 81 million as the largest of EUR 162 million distributed across
+    40 projects in 12 autonomous communities, about 20 percent of the EUR 405 million project investment, 700 direct
+    jobs in the first phase against 750 cited by the regional government with about 300 more in a second phase, 10
+    GWh of BESS assembly capacity and 7.5 GWh of cell production capacity reported by the Navarre industry department
+    to the Parliament of Navarre, a first operational target of December 2027, a site on the former BSH premises at
+    Galar beside Esquiroz classified as an assisted area that permits aid up to 20 percent of investment, an
+    execution limit of 48 months from the resolution date, a company incorporated in Pamplona in January 2026, a
+    termsheet signed on 15 April 2026 in China by Navarre president Maria Chivite and Hithium Energy Storage director
+    general Jeff Wu and witnessed by Spanish prime minister Pedro Sanchez, Chinese outbound direct investment
+    approval and a joint venture agreement with the regional government still outstanding at the time of the
+    parliamentary briefing, and no module or pack format, line count, per-line output rate, cell dimensions or
+    equipment supplier disclosed.
+  url: "https://www.idae.es/noticias/el-idae-refuerza-la-cadena-de-valor-industrial-en-espana-con-162-millones-para-40"
+
+- date: "2026-12-05"
+  title: "KNDS Deutschland plans a EUR 300 million expansion of its Munich Allach site covering 165,000 square metres by 2029 and more than 1,000 jobs"
+  source: "Defence Industry Europe / KNDS Deutschland"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    KNDS Deutschland presented plans on 3 December 2026, reported on 5 December 2026, to spend about EUR 300 million
+    developing 165,000 square metres on the northern side of its Allach headquarters and plant in Munich by 2029,
+    making it the largest site development at the company in 26 years and a production capacity addition for
+    Leopard 2 main battle tank output rather than an order announcement; cited specifics include more than 1,000 jobs
+    expected across the project with more than 200 manufacturing jobs from the new production space alone,
+    manufacturing and testing facilities, a new paint shop built to current environmental standards, a shipping and
+    dispatch building, a plant fire brigade station, a multi-storey car park with more than 500 spaces and 100
+    electric vehicle charging points, more than 40 percent of the expansion area retained as ground level green space
+    with roof and facade planting and solar panels in the design, building permits still required before Munich
+    completes formal land use planning with the company citing Sections 35 and 37a of the Federal Building Code,
+    consultation held with the Allach district committee and the city planning, construction and environmental
+    departments, and no tank output rate, build schedule inside the 2029 horizon, contract value or share of the
+    investment going to machine tools and metrology equipment disclosed.
+  url: "https://defence-industry.eu/leopard-2a8-maker-knds-plans-e300-million-munich-factory-expansion-to-boost-defence-production/"
+
 - date: "2026-12-04"
   title: "SK On consolidates its three China battery plants into one Yancheng site rated at 60 GWh and sells its 49 percent stake in the 7.5 GWh Changzhou joint venture for RMB 336 million"
   source: "The Asia Business Daily"
@@ -291,6 +358,31 @@
     96.2 percent reduction in first-index deviation, and no dimensional measurement or interlaboratory validation
     reported.
   url: "https://pubs.aip.org/aip/rsi/article-abstract/97/12/125202/3409550/Post-processing-measurement-technique-for"
+
+- date: "2026-12-02"
+  title: "Double-pass heterodyne interferometer holds a 0.05 picometre per root-hertz noise floor at 10 Hz with no periodic error above 11, 8 and 3 picometres at the half, first and second fringe orders"
+  source: "Optics Express (Ettinger, Chalifoux, University of Arizona) / Optica Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Optics Express published on 2 December 2026 a double-pass heterodyne displacement interferometer that spatially
+    separates the two frequency beams, measures differentially to cancel drift and uses axial symmetry to suppress
+    Abbe errors, making it a quantified architecture for displacement metrology in dilatometry and stage positioning
+    rather than an incremental readout change; cited specifics include a single mirror serving as both measurement
+    and reference mirror in air, a displacement noise floor of 0.05 picometres per root-hertz at 10 Hz, an Allan
+    deviation of 12 picometres at 1000 seconds, a thermal coefficient of 1.5 nanometres per kelvin, no periodic error
+    detected at the half, first or second fringe order above the 11, 8 and 3 picometre background of neighbouring
+    orders, a noise floor about four times better at 10 Hz than the lowest published spatially separated heterodyne
+    displacement interferometer, an earlier periodic-error-suppressed two-mirror measurement converted under assumed
+    spectral processing being 6 to 15 times noisier than the reported two-mirror floor, the first thermal-gradient
+    analysis of a double-pass interferometer leaving only the corner-cube apex term as a first-order uncancelled
+    linear-gradient contribution, a proposed quasi-monolithic bonded design, a motivating application in measuring the
+    coefficient of thermal expansion of ultra-stable composites to sub parts per billion per kelvin for the Habitable
+    Worlds Observatory, authors Kyle J. Ettinger and Brandon D. Chalifoux of the Wyant College of Optical Sciences at
+    the University of Arizona, published as Optics Express volume 34 issue 25 pages 47516 to 47531, and no
+    comparison against a traceable displacement standard, no drift study beyond 1000 seconds and no vacuum
+    performance reported.
+  url: "https://opg.optica.org/oe/fulltext.cfm?uri=oe-34-25-47516"
 
 - date: "2026-12-01"
   title: "CATL puts Debrecen cell series production in the second half of 2027 with full first-phase capacity around 2028 and supplies Mercedes-Benz from China until then"
