@@ -1,5 +1,112 @@
 ---
 
+- date: "2026-12-06"
+  title: "Bangladesh Auto Industries readies a 15,000-unit-a-year EV plant at Mirsharai for trial production with Dongfeng Motor Group as partner"
+  source: "Bangladesh Sangbad Sangstha (BSS)"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Bangladesh Sangbad Sangstha reported on 6 December 2026, citing the chief business officer of Bangladesh Auto
+    Industries Ltd, that preparations and the gas line trial for EV trial production are complete at its factory in
+    the National Special Economic Zone at Mirsharai in Chattogram, with a formal inauguration to follow, making it a
+    first integrated passenger EV assembly site in the country rather than a distribution or import announcement;
+    cited specifics include a 100-acre site built for around Tk 1,000 crore, four production sheds covering about 12
+    lakh square feet, an integrated process spanning steel blanking for doors, roofs and body parts, robotic welding
+    of the body structure, electrodeposition coating and paint, and assembly of motors and battery packs, four robots
+    installed, packs initially built from imported cells and motors from imported components with phased localisation
+    planned, first product the five-seat MEV Surge Z sport utility vehicle at about Tk 40 lakh with a 65.1
+    kilowatt-hour battery, a 150 kilowatt motor, a 501 kilometre CLTC range and a 7.9 second 0-100 kilometre per hour
+    time, combined annual capacity of 15,000 vehicles across planned models including motorcycles, three-wheelers,
+    sedans and light trucks, 130 engineers and technicians on site including 20 Chinese nationals, China Dongfeng
+    Motor Group as project partner, a second model MEV Pulse planned, and no takt time, line rate, series production
+    start date, cell supplier or dimensional acceptance basis disclosed.
+  url: "https://www.bssnews.net/business/453856"
+
+- date: "2026-12-05"
+  title: "Audi Mexico to add an EQ7 electric SUV line beside the Q5 at San Jose Chiapa in 2027 and an EV battery operation with about 300 positions"
+  source: "Milenio / e-consulta / Sitaudi"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Milenio and e-consulta reported on 5 December 2026 that Cesar Orta Briones, general secretary of the Sitaudi
+    union at Audi Mexico, said a new production line will be installed at the San Jose Chiapa plant in Puebla during
+    2027 to build the EQ7 electric SUV, described by him as the electric Q7, running alongside the existing Q5
+    assembly line, with an electric-vehicle battery plant at the same complex to follow, making it a dated addition
+    of battery-electric assembly and in-plant battery work at a site that has built only the Q5 rather than a model
+    announcement alone; cited specifics include staff already in training for both the new line and the battery
+    operation, about 300 positions for the battery plant filled through internal moves and rehires, an additional
+    body shop building planned, first vehicles expected around mid-2027 according to the Puebla economy and labour
+    secretariat Sedetra, an investment estimate from Sedetra of USD 800 million to USD 1 billion for the new line, a
+    union delegation travelling to Germany in May 2027 to review medium-term plans, and no unit volume, export
+    destination, battery cell supplier, pack format, line rate or dimensional acceptance basis disclosed.
+  url: "https://www.milenio.com/negocios/audi-producira-puebla-modelo-electrico-2027-sindicato"
+
+- date: "2026-12-03"
+  title: "Multi-region error stitching lifts CMM full-volume compensation accuracy 38.83 percent and workpiece measurement accuracy 52.87 percent"
+  source: "Measurement Science and Technology (Zhang, Zhang, Ling, Tu) / IOP Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Measurement Science and Technology published on 3 December 2026 a method that registers geometric error data
+    collected in separate regions of a CMM workspace into one volumetric error model, addressing the
+    position-dependent error that conventional compensation misses when it is built from central-volume data only,
+    making it a quantified route to full-envelope compensation rather than a single-axis calibration result; cited
+    specifics include rigid and non-rigid volumetric error models formulated in a homogeneous transformation
+    framework to describe error propagation along the kinematic chain, a truncated least squares estimation and
+    semidefinite relaxation step combined with a convolutional Siamese point network for coarse-to-fine registration
+    of the regional error point clouds, multi-scale geometric feature extraction with attention-based fusion to align
+    clouds measured in different coordinate systems, a workspace divided into regions for a dedicated error
+    measurement experiment, a 38.83 percent improvement in full-volume compensation accuracy against conventional
+    rigid and non-rigid methods, a 52.87 percent improvement in measurement accuracy in a workpiece feature
+    evaluation, authors Xianpeng Zhang, Xiaojian Zhang, Xu Zhang, Tao Ling and Dawei Tu of Huazhong University of
+    Science and Technology and Shanghai University, published as volume 37 number 48 article 485003 after acceptance
+    on 17 November 2026, and no ISO 10360 volumetric or probing performance test against a traceable artefact and no
+    comparison on a second machine reported in the abstract.
+  url: "https://iopscience.iop.org/article/10.1088/1361-6501/aec319"
+
+- date: "2026-12-02"
+  title: "BYD starts stamping, welding and paint at Camacari after 160,000 kit-built vehicles and 10,000 direct jobs, at about 700 vehicles a day"
+  source: "Bahia state government / R7 / GlobalChinaEV"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    BYD marked on 2 December 2026, at an event that also recorded 160,000 vehicles built and 10,000 direct jobs at its
+    Camacari plant in Bahia, the start of in-house body production, with presses stamping body panels, robots welding
+    floors and sides and painted shells passing to final assembly instead of imported kits being assembled, making it
+    a step change in localisation at the plant rather than a capacity or sales report; cited specifics include a site
+    on the former Ford complex that began output in October 2025 with the Dolphin Mini, King, Song Pro and Atto 2
+    built from knocked-down kits, daily output reported at about 700 vehicles on three shifts across 24 hours with
+    four models in production, 160,000 vehicles accumulated against 100,000 in July, headcount rising from 3,500 in
+    March and 8,000 in September to 10,000 with 96 percent of workers from Bahia and 49 percent living in the
+    municipality, battery packs assembled from imported cells and a local content target of 50 percent for January
+    2027, Brazilian import duty on electrified vehicles in knocked-down kit form rising from 14 to 35 percent in
+    January 2027 as the duty-free kit quota ends, a Mako plug-in hybrid flex pickup on the Song Pro base pairing a 1.5
+    litre turbo flex engine with the DM-i system and a Dolphin GT plug-in hybrid hatchback 4.16 metres long on a 2.61
+    metre wheelbase due in showrooms in January 2027, a state government statement that every hybrid built at the
+    site from 2027 will be a flex-fuel plug-in, and no press tonnage, strokes per minute, body-in-white takt time or
+    dimensional acceptance basis disclosed.
+  url: "https://www.globalchinaev.com/post/byds-brazil-plant-adds-stamping-welding-and-paint-after-160000-kit-built-cars"
+
+- date: "2026-12-01"
+  title: "Bombardier completes the MHICA acquisition, adding a 270,000 square foot wing and fuselage plant in Mississauga and 750 employees"
+  source: "Bombardier / FlightGlobal / Aviation International News"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Bombardier closed on 1 December 2026 its purchase of the assets of MHI Canada Aerospace in Mississauga, Ontario,
+    renaming the operation Bombardier Mississauga Aerostructures and bringing wing production for the Challenger 3500
+    and Global 5500 and 6500 programmes in house, making it a vertical integration of aerostructure supply disclosed
+    three months after the September 2026 agreement with Mitsubishi Heavy Industries rather than new capacity; cited
+    specifics include a 270,000 square foot manufacturing plant building wings for the Challenger 3500 and wings,
+    centre fuselage and centre wing sections for the two Global models, a 70,000 square foot logistics centre
+    coordinating deliveries from more than 30 suppliers across North America, about 750 transferring employees
+    described as existing staff rather than new positions, wings manufactured in house for all current aircraft
+    programmes once the site is combined with the Global 8000 wing plant at Red Oak, Texas taken over from Triumph in
+    2019, Mitsubishi work on Bombardier aircraft dating from the Global Express in 1996 with wing assembly moved to
+    Canada in 2008, transitional support from Mitsubishi after closing, a purchase price not disclosed by either
+    party, and no wing or fuselage output rate, per-section inspection method or tolerance basis disclosed.
+  url: "https://www.globenewswire.com/news-release/2026/12/01/3413361/0/en/bombardier-completes-acquisition-of-mhica-assets-in-mississauga-ontario-strengthening-aerostructures-expertise.html"
+
 - date: "2026-12-05"
   title: "Mercedes-Benz agrees a package retaining all German production sites against investment of more than EUR 7 billion, with 2.5 additional weekly hours unpaid to 2031"
   source: "Mercedes-Benz Group Media / IG Metall / Suedwestmetall"
