@@ -1441,5 +1441,119 @@
   "part_group": "Automotive tailor-welded blanks",
   "vendor_group": "MVTec",
   "context": "Production"
+ },
+ {
+  "id": "brose-tekai-weld-seam-ai",
+  "title": "Brose: AI visual inspection of welding seams in daily production across six countries, about 3,000 inspections a day",
+  "company_plant": "Brose factories in Germany, the Czech Republic, Serbia, the UK, the United States and Mexico (individual plants not named in the 2026 post)",
+  "industry": "automotive",
+  "defect_type": "Welding-seam quality (specific defect classes are not stated)",
+  "part": "Welding seams (about 250 geometries)",
+  "material": "",
+  "vendor": "Tekai (spring 2026 partner for further development, support and maintenance; the inspection has run at Brose since 2021)",
+  "camera_lighting": "",
+  "training_data": "",
+  "reported_result": "Tekai, Nov 19, 2026: \"Since 2021, an AI visual inspection solution has checked welding seams at Brose factories, and today it runs in six countries: Germany, the Czech Republic, Serbia, the UK, the United States and Mexico. That is around 3,000 inspections a day, across 250 welding seam geometries. Evaluation time drops from minutes to seconds. According to a Brose report, 94.3% of automatic inspections are accepted without human intervention.\" The Brose report itself is not linked. No false-reject rate, defect taxonomy or camera setup is stated.",
+  "source_url": "https://www.linkedin.com/posts/tekai_24m-automated-weld-seam-inspections-to-activity-7529106239910440960-BXUx",
+  "source_type": "Vendor post",
+  "notes": "LinkedIn post by Tekai, timestamped Nov 19, 2026. The same six-country scope and the spring 2026 partnership, without the daily count, geometry count or 94.3% figure, are on Tekai's site: https://tekai.fi/ . A Jan 28, 2021 Top Data Science post described a Coburg pilot and a planned multi-site rollout (https://topdatascience.com/brose-and-top-data-science-collaborating-in-developing-new-solution-for-weld-seam-inspection/); the 2026 post does not say Tekai built the original system. In production. Quote attributed to an unnamed Senior Welding Expert at Brose: \"With Tekai, we have a partner that keeps the solution reliable and develops it further as our production evolves.\"",
+  "defect_categories": [
+   "Weld & spatter"
+  ],
+  "part_group": "Welding seams",
+  "vendor_group": "Tekai",
+  "context": "Production"
+ },
+ {
+  "id": "hyundai-ulsan-ev-press-panel-dl",
+  "title": "Hyundai Ulsan EV plant press shop: deep-learning inspection of formed GV90 body panels for cracks and surface defects",
+  "company_plant": "Hyundai Motor, Ulsan EV plant (South Korea), press shop; Genesis GV90, mass production since October 2026",
+  "industry": "automotive",
+  "defect_type": "Small cracks and surface defects on formed body panels",
+  "part": "Stamped exterior body panels (GV90)",
+  "material": "Sheet metal (stampings)",
+  "vendor": "Hyundai Motor (in-house deep-learning inspection; integrator not named)",
+  "camera_lighting": "Camera-based vision inspection after the five-stage servo press; lighting not described",
+  "training_data": "",
+  "reported_result": "No detection rate, false-reject rate or cycle time is published. Hyundai Motor Group journal (Dec 3, 2026): a deep-learning automatic inspection solution \"manages the check so inspectors cover every area of the panel without omission, preventing missed inspections\" (translation of the journal's Korean). Newsis (Dec 3, 2026), citing Hyundai: in the press shop, \"an inspection device using AI deep-learning technology checks formed panels for cracks.\" Hyundai's English release the same day: \"A visual inspection system checks each formed panel for small cracks and defects before it moves on.\" Panels that pass are laser-marked with a quality QR code.",
+  "source_url": "https://www.hyundaimotorgroup.com/ko/story/beyond-manufacturing-hyundai-ulsan-ev-plant-2-press-body-assembly-process-tech",
+  "source_type": "Company journal",
+  "notes": "Hyundai Motor Group journal, Dec 3, 2026. English release, Dec 3, 2026: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316 . Newsis, Dec 3, 2026: https://www.newsis.com/view/NISX20261202_0003893332 . Distinct from the Pune press-shop crack case and from the body-in-white surface system and the finished-vehicle tunnel at this same Ulsan EV plant. In production. The journal's separate claim that dissimilar-material joining defects fell by about 96% after new joining methods, process optimization and calibration is a joining-process figure, not an inspection result, and is not used here.",
+  "defect_categories": [
+   "Cracks",
+   "Surface scratches/dents"
+  ],
+  "part_group": "Stamped exterior body panels",
+  "vendor_group": "Hyundai Motor",
+  "context": "Production"
+ },
+ {
+  "id": "hyundai-ulsan-ev-biw-surface-vision",
+  "title": "Hyundai Ulsan EV plant: 2D and 3D vision on the unpainted body flags surface defects down to 0.015 mm before paint",
+  "company_plant": "Hyundai Motor, Ulsan EV plant (South Korea), body shop, before paint; Genesis GV90",
+  "industry": "automotive",
+  "defect_type": "Surface defects and irregularities on the bare body (height and curvature)",
+  "part": "Body-in-white exterior surface",
+  "material": "Aluminum and steel body panels (GV90 body structure is more than 70% aluminum)",
+  "vendor": "Hyundai Motor (in-house 2D/3D vision; integrator not named)",
+  "camera_lighting": "Two 3D cameras, six 2D cameras and multicolor lighting; 3D inspection uses pattern lighting and converts the surface to per-pixel height data",
+  "training_data": "",
+  "reported_result": "No detection-rate or false-reject figure is published. Hyundai Motor Group journal (Dec 3, 2026): 2D cameras with multicolor light \"detect surface defects that can be seen by eye,\" and 3D vision with pattern lighting \"converts the body surface shape into per-pixel height data,\" then \"filters out defects the human eye cannot see\" against preset quality criteria. \"A person can generally distinguish surface defects on the order of about 0.1 mm, while this equipment can detect minute defects of 0.015 mm or smaller.\" Defect data go to an automatic sanding robot in real time; severe areas get a final human check. Hyundai's English release the same day: \"A camera and pattern-lighting system detects surface defects as small as 15 micrometers (µm) before painting, and automated finishing corrects minor irregularities.\" The journal does not call this station deep learning.",
+  "source_url": "https://www.hyundaimotorgroup.com/ko/story/beyond-manufacturing-hyundai-ulsan-ev-plant-2-press-body-assembly-process-tech",
+  "source_type": "Company journal",
+  "notes": "Hyundai Motor Group journal, Dec 3, 2026. English wording \"as small as 15 micrometers (µm)\" is from https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316 . Newsis, Dec 3, 2026, also reports the body-shop vision system detecting 15-micrometer defects and passing data on for automatic correction: https://www.newsis.com/view/NISX20261202_0003893332 . Separate from the press-shop deep-learning panel check and from the finished-vehicle AI tunnel at the same plant. The body shop's CMM lab (contact probe and 3D scan versus design data) is dimensional measurement and is not part of this case. In production.",
+  "defect_categories": [
+   "Surface scratches/dents"
+  ],
+  "part_group": "Body-in-white exterior surface",
+  "vendor_group": "Hyundai Motor",
+  "context": "Production"
+ },
+ {
+  "id": "hyundai-ulsan-ev-exterior-ai-tunnel",
+  "title": "Hyundai Ulsan EV plant: tunnel AI vision checks finished-vehicle exterior parts and fine scratches and dents",
+  "company_plant": "Hyundai Motor, Ulsan EV plant (South Korea), end of the assembly line; Genesis GV90",
+  "industry": "automotive",
+  "defect_type": "Fine scratches and dents on the vehicle surface; exterior parts (calipers, wheels, wheel caps, emblems) not installed to the ordered specification",
+  "part": "Finished vehicle exterior (calipers, wheels, wheel caps, emblems and body surface)",
+  "material": "",
+  "vendor": "Hyundai Motor (in-house AI vision; integrator not named)",
+  "camera_lighting": "High-resolution cameras in a tunnel-type exterior inspection station",
+  "training_data": "",
+  "reported_result": "No detection rate or false-reject figure is published. Hyundai Motor Group journal (Dec 3, 2026): the tunnel exterior-inspection station \"uses high-resolution cameras and AI vision technology to automatically detect whether exterior parts such as calipers, wheels, wheel caps and emblems are correctly installed to the ordered specification, and whether the vehicle surface has fine scratches or dents.\"",
+  "source_url": "https://www.hyundaimotorgroup.com/ko/story/beyond-manufacturing-hyundai-ulsan-ev-plant-4-assembly",
+  "source_type": "Company journal",
+  "notes": "Hyundai Motor Group journal, Dec 3, 2026. Distinct from the E-FOREST / planned Kia Hwaseong finished-vehicle tunnel already in the Atlas, and from the press-shop and unpainted-body stations at this Ulsan EV plant. The same article describes a separate moving-line panel-gap gauge using 3D laser measurement and robot synchronization; that gauge is not described as AI and is not part of this case. In production.",
+  "defect_categories": [
+   "Surface scratches/dents",
+   "Assembly / missing part"
+  ],
+  "part_group": "Finished vehicle exterior",
+  "vendor_group": "Hyundai Motor",
+  "context": "Production"
+ },
+ {
+  "id": "tecnam-capua-cv-fastener-sealant",
+  "title": "Tecnam Capua: in-house computer vision checks fastener patterns, sealant beads, labels and harness routing, with people keeping sign-off",
+  "company_plant": "Tecnam, Capua production line (Italy)",
+  "industry": "aerospace",
+  "defect_type": "Assembly anomalies in fastener patterns and harness routing; sealant-bead defects; label defects",
+  "part": "Airframe assemblies (fasteners, sealant beads, labels and wiring harnesses)",
+  "material": "",
+  "vendor": "Tecnam (in-house computer vision models)",
+  "camera_lighting": "",
+  "training_data": "Computer vision models trained on Tecnam's own images",
+  "reported_result": "No detection rate, false-reject rate or cycle time is published. Tecnam (Nov 23, 2026): \"Computer vision models trained on our own images help check fastener patterns, sealant beads, labelling and harness routing, flagging anomalies before a part moves to the next station.\" Governing rule stated by the company: \"The algorithm suggests, flags and prioritises; certified people inspect, decide and sign.\"",
+  "source_url": "https://tecnam.com/beyond-the-hype-how-tecnam-is-rewiring-itself-for-the-age-of-ai/",
+  "source_type": "Company blog",
+  "notes": "Tecnam company blog, Nov 23, 2026, by Leonardo Falanga, Head of Technology and Innovation. Manufacturer's own account of systems in use on the Capua line. AviNews report the next day: https://avi-go.com/news/articles/ea903acefffc81f85d37e7db44638398 . No camera count or model name is given. Certified staff keep inspection and sign-off.",
+  "defect_categories": [
+   "Assembly / missing part",
+   "Labels & OCR",
+   "Adhesive & sealant"
+  ],
+  "part_group": "Airframe assemblies",
+  "vendor_group": "Tecnam",
+  "context": "Production"
  }
 ]
