@@ -72,6 +72,12 @@
   focus: [3D scanning, Photogrammetry, Automated inspection]
   description: "3D scanning technology, photogrammetry and automated inspection solutions for accurate and fast industrial non-contact 3D measurements."
   listing: free
+- name: PeakMerit Technology
+  url: https://www.peakmerittechnology.com/
+  hq: Duarte, CA
+  focus: [CMM, Probing, CMM retrofits, Automotive, Aerospace]
+  description: "Supplies complete coordinate measuring systems and upgrades existing CMMs with new probing and motion control hardware."
+  listing: free
 - name: Cyth Systems
   url: https://www.cyth.com/
   hq: San Diego, CA
