@@ -1,5 +1,111 @@
 ---
 
+- date: "2026-12-07"
+  title: "Kongsberg signs a AUD 175 million first domestic full-rate production order for Naval Strike Missiles at its Williamtown factory after a Phase 1 factory acceptance test"
+  source: "Kongsberg Defence and Aerospace (KONGSBERG Australia)"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    KONGSBERG announced on 7 December 2026 that the Commonwealth of Australia signed an order valued at
+    AUD 175 million under the Kongsberg Program Agreement for Naval Strike Missiles to be manufactured locally
+    at the Kongsberg Missile Factory at Williamtown in New South Wales, making it the first full-rate production
+    order for that plant and the point at which the site moves from construction and qualification into a
+    confirmed multi-year manufacturing pipeline rather than a further development, qualification or study
+    contract; cited specifics include a same-day announcement by KONGSBERG Australia that it had achieved the
+    Factory Acceptance Test for Phase 1 of Australian NSM production, a phase that covers manufacture of the
+    launcher, installation of the missile into the launcher and integration of energetics into the missile, a
+    plant described by the company as the first missile factory outside Norway to produce both the Naval Strike
+    Missile and the Joint Strike Missile, construction at Newcastle Airport stated to be on track for completion
+    in the first quarter of 2027, the missiles to be built against the Royal Australian Navy requirement under
+    Project SEA 1300 Phase 1 to replace Harpoon aboard Anzac-class frigates and Hobart-class destroyers, and no
+    order quantity, per-missile price, delivery schedule, annual output rate, qualification lot size or
+    dimensional acceptance basis disclosed.
+  url: "https://www.kongsberg.com/news/news-archive/2026/first-domestic-missile-production-order-for-kongsbergs-australian-missile-factory/"
+
+- date: "2026-12-07"
+  title: "Park Systems VectorScan adds vertical and angled sidewall profile and roughness measurement to NX20 AFMs across uncut 200 mm and 300 mm wafers"
+  source: "Park Systems"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Park Systems launched VectorScan on 7 December 2026, an atomic force microscopy measurement mode for the
+    profile and roughness of vertical and angled sidewalls, making it a quantified extension of an existing
+    wafer-scale AFM platform to geometry that conventional AFM cannot reach rather than a new instrument; cited
+    specifics include availability on the Park NX20 and NX20 300 mm systems through XEA software and dedicated
+    tilted probes, a specially designed tilted tip combined with a feedback algorithm that couples the tip Z
+    movement to lateral movement along the X or Y axis so the tip retracts upward and away from the sidewall
+    simultaneously to reduce sidewall and undercut artefacts, a non-contact measurement approach covering open
+    structures up to 10 micrometres in height, comparative measurements stated to show close agreement in
+    sidewall angle with conventional tilted-sample AFM, retention of the standard horizontal sample orientation
+    so 200 mm and 300 mm wafers are measured without being cut into smaller pieces, combination with
+    electrostatic force microscopy to reveal local electrical contrast along the sidewall, stated applications in
+    semiconductor failure analysis, memory device characterisation and photonics or waveguide sidewall roughness
+    where roughness affects optical transmission, and no repeatability or measurement uncertainty figure, probe
+    radius, scan rate, throughput, calibration interval or price disclosed.
+  url: "https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html"
+
+- date: "2026-12-06"
+  title: "Guoke Energy starts 10 GWh phase one at its RMB 9 billion Lanzhou New District battery base and launches a 588 Ah LFP storage cell"
+  source: "EnergyTrend / Guoke Energy (Lanzhou New District)"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Guoke Energy held the production and roll-out ceremony for phase one of its 30 GWh new energy battery project
+    at its Lanzhou New District base on 6 December 2026, reported by EnergyTrend on 7 December 2026, putting
+    10 GWh of cell capacity into production against a planned 30 GWh across three phases at a total investment of
+    about RMB 9 billion, making it an operating capacity event at a Chinese cell plant rather than a signing or
+    framework notice; cited specifics include a new 588 Ah ultra-large-capacity lithium iron phosphate cell
+    released at the same event and positioned for large-scale energy storage, with the product matrix around it
+    listed as 100 Ah and 314 Ah cells and energy storage plug-in boxes, a company statement that the 588 Ah
+    product complies with the latest national energy storage safety standards and has passed a series of safety
+    tests, a centralised signing ceremony with a number of upstream core suppliers and downstream customers
+    covering supply chain collaboration, battery supply and project cooperation, and no line count, per-line
+    output rate, energy density, cycle-life figure, cell dimensions, equipment supplier, phase two or three
+    commissioning date or contracted customer volume disclosed.
+  url: "https://www.energytrend.com/news/20261207-52694.html"
+
+- date: "2026-12-05"
+  title: "Moire-synchronized soliton microcombs reach quantum-limited dual-comb ranging and measure photonic chip thickness to 6 picometres at 4 milliseconds"
+  source: "arXiv (Wang, Liu, Pan, Hu, Zhong, Yang, Liu, Bao)"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    A preprint submitted to arXiv on 5 December 2026 demonstrates multi-heterodyne measurement at the
+    shot-noise limit by phase-synchronizing two co-pumped microresonator soliton combs, making it a quantified
+    route to chip-scale dual-comb distance and thickness metrology rather than a comb-generation result; cited
+    specifics include Moire synchronization established between two co-pumped microresonators through single-tone
+    coupling, interferograms between the interacting solitons used to record the transient build-up of that
+    synchronization and to reveal discrete soliton tunnelling between trapping wells, quantum-limited
+    multi-heterodyne measurement demonstrated with the resulting synchronized solitons, dual-comb ranging
+    validated against the theory of quantum-limited precision for soliton microcombs, replacement of a bulky
+    spectrometer by the same combs in dual-comb spectrally resolved interferometry that measured photonic chip
+    thickness with a stated record precision of 6 picometres at 4 milliseconds, authors Zihao Wang, Changrui Liu,
+    Han Pan, Yue Hu, Zeying Zhong, Changxi Yang, Junqiu Liu and Chengying Bao, and no uncertainty budget against
+    a traceable thickness or displacement standard, no long-term stability, drift or temperature study and no
+    comparison against a calibrated interferometer reported for the unrefereed preprint.
+  url: "https://arxiv.org/abs/2612.08929"
+
+- date: "2026-12-03"
+  title: "Volvo Group inaugurates its USD 700 million Monterrey Valley Operations truck plant, with cab body-in-white and paint starting in the first quarter of 2027"
+  source: "Volvo Group / FreightWaves / Milenio"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Volvo Group inaugurated Monterrey Valley Operations at Cienega de Flores in Nuevo Leon on 3 December 2026, a
+    heavy-duty conventional truck plant that began low-volume assembly of Mack and Volvo vehicles in the third
+    quarter of 2026 and is scheduled to start cab body-in-white production and paint operations in the first
+    quarter of 2027, making it an addition of North American heavy truck assembly capacity under one roof rather
+    than a model announcement; cited specifics include a 1.7 million square foot plant on a site of roughly 161
+    acres in the Pocket Park Norte II industrial development, an investment of approximately USD 700 million, or
+    SEK 7.2 billion, complete truck assembly integrated under a single roof on the group new conventional truck
+    platform, Mack LVO in Pennsylvania and Volvo NRV in Virginia retained as the group main North American heavy
+    truck sites with both having received capital for the new conventional ranges, a Nuevo Leon state projection
+    of 2,000 jobs at the site, Milenio reporting a target of about 25,000 trucks in the plant first two years and
+    a 100 percent North American supplier chain, reintroduction of conventional Volvo trucks to the Mexican
+    market after a five-year absence, and no annual capacity figure, line rate, takt time, ramp schedule to full
+    production, per-plant capital split or dimensional acceptance basis disclosed.
+  url: "https://www.volvogroup.com/en/news-and-media/news/2026/dec/new-heavy-duty-truck-plant-in-monterrey.html"
+
 - date: "2026-12-06"
   title: "Bangladesh Auto Industries readies a 15,000-unit-a-year EV plant at Mirsharai for trial production with Dongfeng Motor Group as partner"
   source: "Bangladesh Sangbad Sangstha (BSS)"
