@@ -1,4 +1,69 @@
 ---
+- date: "2026-12-09"
+  title: "Indonesia launches the 6.9 GWh CATL-Antam cell plant at Karawang and breaks ground on a 55,000 t/yr MHP smelter and a 31,600 t/yr cathode plant"
+  source: "Reuters via Mining Weekly"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    Indonesian President Prabowo Subianto launched operations at the electric vehicle battery cell plant at
+    Karawang in West Java at a ceremony on 9 December 2026 and broke ground on two battery material projects
+    owned by a consortium of Indonesian state firms and CATL, making it the formal inauguration of the cell
+    plant plus a start of construction on the upstream and cathode stages of the same chain rather than a
+    capacity announcement alone; cited specifics include 6.9 GWh of annual cell capacity for the plant at an
+    investment of USD 670 million, energy minister Bahlil Lahadalia stating at the ceremony that the site will
+    be expanded to 15 GWh with expansion work expected to start in 2027, a high-pressure acid leach smelter
+    rated at 55,000 tonnes a year of mixed hydroxide precipitate, a battery material plant in North Maluku
+    rated at 31,600 tonnes of cathode a year, combined investment in the two new projects of USD 2.34 billion
+    with completion expected in 2028, the ventures sitting inside the USD 6 billion power battery project that
+    Indonesian companies including state miner PT Aneka Tambang signed with CATL in 2022 and spanning nickel
+    mining and processing, cell manufacturing and battery recycling, earlier reporting of trial cell output at
+    Karawang since July 2026 and of the site as the third operating electric vehicle battery plant in the
+    country, Indonesia targeting mass production of domestically built electric cars no later than 2028, and
+    no cell format or chemistry for the plant, line count, per-line output rate, equipment supplier, cathode
+    or precursor customer, cell price or offtake volume disclosed.
+  url: "https://www.miningweekly.com/article/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09"
+
+- date: "2026-12-08"
+  title: "Audi's supervisory board approves a first United States plant, subject to Volkswagen Group approval, and ties a high-volume electric model at Neckarsulm to agreed cost measures"
+  source: "Il Sole 24 ORE"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Il Sole 24 ORE reported on 8 December 2026 that the supervisory board of Audi AG unanimously approved plans
+    to build the brand's first plant in the United States, with the project now also subject to approval by the
+    Volkswagen Group supervisory board, making it a board-level decision to convert an import-only US business
+    into local assembly rather than a site selection or capacity announcement; cited specifics include about
+    165,000 Audi cars delivered in the United States in 2025 as the world's second-largest premium car market,
+    Audi currently importing its entire US range unlike its main rivals, a cost and productivity review at the
+    German sites running alongside the US plan, management and employee representatives having agreed a joint
+    approach for the Neckarsulm site, allocation of a high-volume electric model to Neckarsulm made conditional
+    on implementation of that package of agreed measures to reach competitive cost levels, and that Neckarsulm
+    agreement described as independent of the Volkswagen Group decision on the US plant, with no candidate US
+    site, investment figure, capacity, model allocation for the US plant, construction start, start of
+    production or dimensional acceptance basis disclosed.
+  url: "https://en.ilsole24ore.com/art/audi-gets-the-go-ahead-from-the-supervisory-board-for-the-us-factory-AJsEtWfC"
+
+- date: "2026-12-09"
+  title: "Siemens Energy cuts inspection of its largest gas turbine combustion chambers from about four hours to two with a ZEISS ScanBox 6135 and ATOS 5X at Trollhattan"
+  source: "Metrology News / ZEISS / Siemens Energy"
+  sector: scientific_metrology
+  kind: case_study
+  summary: >-
+    Metrology News reported on 9 December 2026 that Siemens Energy inspects every combustion chamber before it
+    leaves its Trollhattan site in Sweden, the group centre of excellence for medium-sized combustion chambers
+    including those used on the SGT-800 gas turbine, using an automated ZEISS ScanBox 6135 optical 3D measuring
+    machine with an ATOS 5X sensor, making it a quantified account of full-surface optical inspection replacing
+    point-based measurement on a high-value turbine component rather than a product announcement; cited
+    specifics include verification of dimensions, GD&T characteristics, surface conditions and freeform
+    geometries within a single workflow, deviations evaluated against CAD in ZEISS INSPECT with a colour-coded
+    view of the whole component, standardised inspection programs and virtual planning used to keep measurement
+    processes consistent across component variants while reducing shop-floor setup effort, ZEISS PiWeb used as
+    the central platform for tracking characteristics over time and judging the effect of production changes,
+    and inspection time for the largest combustion chambers reduced from approximately four hours to two hours
+    with the operator free to carry out other tasks while the measurement runs, and no repeatability,
+    measurement uncertainty, lateral or vertical resolution figure, throughput in parts per shift, number of
+    chambers inspected, verification against a tactile CMM reference or investment value disclosed.
+  url: "https://metrology.news/how-digital-quality-data-is-transforming-manufacturing/"
 
 - date: "2026-12-07"
   title: "Kongsberg signs a AUD 175 million first domestic full-rate production order for Naval Strike Missiles at its Williamtown factory after a Phase 1 factory acceptance test"
@@ -3199,21 +3264,6 @@
     pending Hanwha move to acquire a controlling stake in the shipyard, with no production rate, per-ship pricing
     breakdown or delivery schedule for the optional vessels disclosed.
   url: "https://hanwhadefenseusa.com/news-articles/hdusa-selected-by-tote-services-for-lsm-construction-contract-in-philadelphia"
-
-- date: "2026-10-30"
-  title: "CATL and Antam begin cell production at the 6.9 GWh Karawang plant in West Java"
-  source: "Jakarta Globe / ANTARA / Indonesia Ministry of Energy and Mineral Resources"
-  sector: ev_manufacturing
-  kind: industry_news
-  summary: >-
-    Jakarta Globe and ANTARA report Indonesia's coordinating minister for downstreaming and energy transition,
-    Bahlil Lahadalia, said the CATL-Antam plant in Karawang, West Java has begun producing electric vehicle cells
-    and will be inaugurated by President Prabowo Subianto shortly; cited specifics include an initial 6.9 GWh of
-    annual capacity that Indonesia Battery Corporation says is planned to rise to at least 15 GWh, an energy
-    ministry project value of about USD 1.2 billion, operation since July 2026 on trial output, Karawang as the
-    third operating electric vehicle battery plant in Indonesia after the Hyundai-LG Energy Solution site and a
-    Chinese-backed Halmahera plant, and no production volume or inauguration date disclosed.
-  url: "https://jakartaglobe.id/business/catlantam-ev-battery-plant-in-west-java-begins-production-ahead-of-inauguration"
 
 - date: "2026-10-30"
   title: "Group14 commits a 10 GWh silicon-carbon anode module to Sagunt, Spain after a EUR 150 million capital increase"
