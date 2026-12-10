@@ -1,4 +1,108 @@
 ---
+- date: "2026-12-10"
+  title: "CATL begins batch production of sodium-ion energy storage systems and ships the first units to a 100 MW/400 MWh lithium-sodium hybrid project"
+  source: "CnEVPost / CATL"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    CnEVPost reported on 10 December 2026 that CATL has begun batch production of its sodium-ion energy storage systems and
+    shipped the first products, entering what the company called full-site delivery ahead of grid connection and operation,
+    making it a move from sodium-ion cell mass production into integrated system manufacture and project supply rather than
+    a chemistry or laboratory result; cited specifics include a stated cell cycle life of up to 15,000 cycles, an equivalent
+    system service life of up to 20 years at one cycle per day, a dedicated system comprising DC cabins and integrated
+    step-up power conversion units, sodium-ion and lithium-ion batteries carried in the same form factor and switchable
+    according to project requirements, the first batch delivered to the Renqiu Zhihong 100 MW/400 MWh standalone energy
+    storage pilot owned by Cangzhou Financial Holdings and combining lithium iron phosphate and sodium-ion batteries,
+    moisture control in hard-carbon electrodes and gas generation inside cells named as the production problems the company
+    worked through to reach stable mass production, the Tener Sodium system launched on 22 June 2026, a three-year 60 GWh
+    sodium-ion supply agreement with Chinese energy storage system provider HyperStrong signed in April 2026, and no annual
+    capacity in gigawatt-hours, line count, per-cell cost, energy density or round-trip efficiency figure disclosed.
+  url: "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/"
+
+- date: "2026-12-09"
+  title: "Helsing USA wins its first US production contract for HX-2 loitering munitions, with the Martinsburg plant at 115 systems a week toward about 2,000 a month"
+  source: "Tectonic Defense / Helsing USA"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Helsing USA announced on 9 December 2026 an initial production contract from the US Department of War for its HX-2
+    strike drone, awarded under other transaction authority through the Tactical Operator Support Team within the Office of
+    the Assistant Secretary of War for the Office of Strategic Services, making it the first US production order for the
+    platform and the point at which a European loitering munition line begins delivering into a US special operations
+    customer rather than a demonstration or evaluation arrangement; cited specifics include a scope covering an initial
+    shipment of HX-2 loitering munition systems and ground control stations running Helsing Altra, an AI reconnaissance and
+    strike software platform described as Team Awareness Kit native and designed to integrate with TAK architectures used
+    across US forces, production at the Resilience Factory in Martinsburg, West Virginia, a 40,000 square foot building
+    still under construction and its first outside Europe, initial operating capability stated as 115 HX-2s produced in
+    one week, full-rate production stated as about 2,000 systems a month, the Munich line stated as running above 1,000 a
+    month, the first US batch built from German subassemblies with the company moving subcomponent by subcomponent to a
+    supply chain compliant with the National Defense Authorization Act, delivery to Army, Marine Corps and Air Force special
+    operations components for the USSOCOM Sonic Spear exercise, and no contract value, system quantity, unit price, delivery
+    schedule, rate ramp or the share of the airframe sourced in the United States disclosed.
+  url: "https://www.tectonicdefense.com/exclusive-helsing-receives-its-first-us-hx-2-drone-production-contract/"
+
+- date: "2026-12-09"
+  title: "Air Force awards the USD 16.1 billion Advanced Propulsion Acquisition Contract to 58 companies, three weeks after withdrawing the same notice as published in error"
+  source: "U.S. Department of War contract announcement (9 December 2026) via ClearanceJobs"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 9 December 2026 records that 58 named companies received a cumulative
+    maximum ceiling of USD 16,100,000,000 on an indefinite-delivery indefinite-quantity contract for advanced propulsion
+    enterprise work, with the same notice stating that it had been published erroneously on 20 November 2026 and corrected
+    on 23 November to clarify that no award had been made, making this the actual formation of a fifteen-year propulsion
+    contracting vehicle rather than a re-publication of the earlier mistake; cited specifics include USD 58,000 of fiscal
+    2026 research and development funds, or USD 1,000 per awardee, obligated at award, work to be performed at each
+    awardee location with completion expected by 5 December 2041, Air Force Materiel Command at Wright-Patterson Air Force
+    Base as contracting activity, competitive acquisitions, a scope described as continuing enhancement of propulsion
+    technology across all areas and lifecycle phases of propulsion development, holders including Boeing, General Electric,
+    Honeywell, Lockheed Martin, Northrop Grumman, RTX, Rolls-Royce North American Technologies, Williams International,
+    Aerojet Rocketdyne, Safran Defense and Space, StandardAero, Southwest Research Institute, Sintavia, Dynetics, Amentum,
+    Booz Allen Hamilton, Hermeus, Mach Industries, Beehive Industries, Astro Mechanica, Jetoptera, Whisper Aero and Bet
+    Shemesh Engines, and no delivery order or task order value, named platform, obligated programme funding, production
+    quantity or order schedule disclosed because orders are to be competed among the qualified pool as requirements are
+    funded.
+  url: "https://news.clearancejobs.com/2026/12/09/air-force-taps-58-companies-for-16-1-billion-propulsion-contract/"
+
+- date: "2026-12-09"
+  title: "Army awards General Dynamics Land Systems a USD 5.354 billion ten-year Abrams SEPv3 production vehicle, one bid solicited and one received"
+  source: "U.S. Department of War contract announcement (9 December 2026) via Defense WarRoom"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 9 December 2026 records a USD 5,354,000,000 fixed-price-incentive
+    indefinite-delivery indefinite-quantity contract to General Dynamics Land Systems of Sterling Heights, Michigan, for
+    production of Abrams System Enhancement Package Version Three tanks under contract W912CH-27-D-A021 with Army
+    Contracting Command at Detroit Arsenal as contracting activity, making it a ten-year production vehicle that keeps the
+    current Abrams configuration on the industrial base while the lighter M1E3 is still in prototyping rather than a
+    single-lot order; cited specifics include one bid solicited and one received, work locations and funding to be
+    determined with each order, an estimated completion date of 8 December 2036, a predecessor USD 4.6 billion SEPv3
+    fixed-price-incentive award placed in December 2020 with completion estimated for June 2028, the earlier vehicle
+    covering upgrade of existing M1A2 SEPv2 tanks with a first delivery order of about USD 406 million, four M1E3
+    pre-prototypes due to reach the 1st Armored Brigade Combat Team of the 1st Cavalry Division before the end of 2026,
+    Poland having received the last of 250 SEPv3 tanks ordered in April 2022 on 30 November 2026 and Romania acquiring 54
+    from US Army stocks for delivery through 2028, and no obligated amount at award, tank quantity, foreign military sales
+    split, per-tank price or delivery schedule disclosed.
+  url: "https://defensewarroom.com/2026/12/10/army-abrams-sepv3-production-contract/"
+
+- date: "2026-12-08"
+  title: "Stellantis cuts Mirafiori to one shift in January and ends 330 temporary contracts as hybrid 500 output falls short of the 100,000-unit target"
+  source: "Automotive World"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Automotive World reported on 8 December 2026 that Stellantis has formally confirmed long-term production cuts at its
+    Mirafiori plant in Turin, moving the site from two shifts to one in early January and concluding the contracts of 330
+    temporary workers at the end of December, making it a confirmed reduction in Italian assembly capacity on the hybrid
+    and electric Fiat 500 rather than a demand forecast; cited specifics include a company statement attributing the cut
+    to Fiat 500 demand that remains significantly below pre-COVID levels despite signs of recovery in the European market,
+    about 1,200 workers remaining at a site that employed around 50,000 people and built more than 600,000 cars a year at
+    its 1970s peak, a target of at least 100,000 units a year when chief executive Antonio Filosa added the hybrid 500 to
+    fill capacity left by earlier production shifts to lower-cost countries such as Serbia, union FIM-CISL expectations of
+    just over 50,000 units built in 2026, and no per-model volume, line rate under the single shift, restart date or
+    reallocation of 500 output to another plant disclosed.
+  url: "https://www.automotiveworld.com/news/stellantis-scales-back-mirafiori-in-blow-to-turin-revival/"
+
 - date: "2026-12-09"
   title: "Indonesia launches the 6.9 GWh CATL-Antam cell plant at Karawang and breaks ground on a 55,000 t/yr MHP smelter and a 31,600 t/yr cathode plant"
   source: "Reuters via Mining Weekly"
@@ -1472,31 +1576,6 @@
     stricter enforcement against importers, and no per-company investment split, capacity figure or model volume
     disclosed.
   url: "https://www.automotiveworld.com/news/japanese-oems-pledge-billions-to-defend-thai-base/"
-
-- date: "2026-11-23"
-  title: "Air Force withdraws its 58-awardee advanced propulsion notice, saying the USD 16.1 billion announcement was published in error and no contracts were awarded"
-  source: "Breaking Defense / U.S. Department of War"
-  sector: aerospace_defense_manufacturing
-  kind: industry_news
-  summary: >-
-    Breaking Defense reports an Air Force spokesperson confirmed on 23 November 2026 that the 20 November
-    announcement naming 58 companies to the Advanced Propulsion Acquisition Contract was posted in error and that
-    no contracts have been awarded, and the Department of War added a matching correction to its contract
-    announcement for 23 November stating that the USD 16,100,000,000 multiple-award indefinite-delivery,
-    indefinite-quantity notice was erroneously published and that the contracts were not awarded, making it a
-    retraction that removes a previously reported pre-cleared propulsion pool rather than a new award; cited
-    specifics include the service still planning to award APAC at the same USD 16.1 billion ceiling running to
-    November 2041 through Air Force Materiel Command at Wright-Patterson Air Force Base, confirmation that a total
-    of 58 vendors are so far planned for selection, a USD 1,000 initial disbursement to each intended to support
-    participation in a post-award orientation conference, a statement that future orders will be competed among
-    the qualified vendor pool as requirements are validated and funded, platform, scope, funding, contract type,
-    period of performance and pricing to be established at individual delivery order or task order level, the
-    withdrawn notice naming General Electric, RTX, Rolls-Royce North American Technologies, Honeywell, Williams
-    International, Boeing, Lockheed Martin, Northrop Grumman, Aerojet Rocketdyne, Safran Defense and Space,
-    Southwest Research Institute, Sintavia, Hermeus and Beehive Industries among the awardees, and a March 2026
-    notice that the effort had no dedicated funding yet, with no revised award date, obligated amount or task
-    order value disclosed.
-  url: "https://breakingdefense.com/2026/11/propulsion-mega-contract-posted-in-error-air-force-says/"
 
 - date: "2026-11-23"
   title: "Metrolog V26 turns dimensional tolerances into standalone traceable objects, adds QIF round-trip checks and supports Renishaw PH20 PLUS, API iLT with VProbe2 and Nikon APDIS MV5X"
