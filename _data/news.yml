@@ -1,5 +1,95 @@
 ---
 - date: "2026-12-11"
+  title: "Samsung SDI signs a reported KRW 3 trillion energy storage cell contract covering 10 GWh at StarPlus Energy in Kokomo and fits out a fourth line for 320 Ah LFP cells"
+  source: "The Elec / Samsung SDI"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    The Elec reported on 11 December 2026, citing industry sources, that Samsung SDI has signed a battery supply
+    contract worth more than KRW 3 trillion for energy storage systems and has begun setting up the lines that will
+    build it, making it a quantified multi-year cell commitment that reallocates capacity inside an operating
+    electric vehicle joint venture rather than a capacity announcement; cited specifics include 10 gigawatt-hours of
+    batteries to be manufactured at StarPlus Energy in Kokomo, Indiana, the joint venture holding 51 percent Samsung
+    SDI and 49 percent Stellantis, prismatic lithium iron phosphate cells rated at 320 ampere-hours at the customer
+    request against 365 ampere-hours for the Tesla energy storage cells built at the same plant, a global energy
+    storage system integrator as the customer without disclosure of its identity, four production lines of which
+    lines two and three are operating, line two converted from vehicle cells to energy storage cells building 273
+    ampere-hour units for the containerised Samsung Battery Box 2.0 system, line three now the only line producing
+    cells for Stellantis electric vehicles, line one scheduled to build Tesla cells with mass production moved from
+    February 2027 into the first half of the year, line four dedicated to the new contract with about 20 percent of
+    its equipment delivered, thermal propagation prevention between cells and the Samsung Battery Intelligence
+    diagnostics system carried in the product, and provisions that could extend the contract period depending on
+    supply performance, with no per-kilowatt-hour price, delivery schedule, per-line output rate, contract duration
+    or customer name disclosed.
+  url: "https://www.thelec.net/news/articleView.html?idxno=16396"
+
+- date: "2026-12-11"
+  title: "FACC starts a EUR 120 million plant at St. Martin im Innkreis that doubles its aerostructure capacity at the site, runs two production levels and enters operation in mid-2028"
+  source: "FACC AG"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    FACC held the groundbreaking for a new plant at its St. Martin im Innkreis site in Upper Austria on 11 December
+    2026, an investment of about EUR 120 million that the company states doubles its manufacturing capacity for
+    aircraft structures at the site and creates space for up to 300 additional jobs, making it a dated capacity
+    addition on an operating aerostructures site rather than a strategy statement; cited specifics include about
+    40,000 square metres of floor space across two production levels on a site of roughly 20,000 square metres,
+    large-area components including horizontal and vertical stabilisers built with highly automated, digitised and
+    AI-supported processes, a company research area in the same building developing technologies and manufacturing
+    methods for larger and more complex systems, commissioning planned for mid-2028 and full build-out for the end
+    of 2029, construction starting in 2026 on a building connected directly to the existing Werk 3 beside current
+    production, research and test infrastructure, about 2,000 people employed at St. Martin today, roughly EUR 350
+    million of planned worldwide investment to 2030 of which about one third goes to this project alongside Croatia
+    and partners in India, a stated 2035 target of more than EUR 2 billion in annual revenue and more than 6,000
+    employees against about 4,000 employees and EUR 984.4 million of revenue in 2025, and no floor area by process,
+    machine count, part output rate, per-part inspection or acceptance basis disclosed.
+  url: "https://press.facc.com/news-120-millionen-euro-fuer-st-martin-facc-baut-ein-werk-fuer-zwei-flugzeuggenerationen?id=253935&l=deutsch&menueid=14307"
+
+- date: "2026-12-11"
+  title: "Akrometrix adds DFP3 digital fringe projection and DIC3 digital image correlation modules that measure warpage across 50 millimetre step heights at 1.5 micrometre Z resolution"
+  source: "Akrometrix"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Akrometrix announced on 11 December 2026 the next generation DFP3 digital fringe projection module and the next
+    generation DIC3 digital image correlation module for its thermal warpage and thermal strain systems, extending
+    the AXP3 and PS600T platforms to discontinuous surfaces and to in-plane strain measurement under emulated reflow
+    conditions rather than replacing the shadow moire measurement at the core of those systems; cited specifics for
+    the DFP3 include a 16 megapixel camera and projector head measuring warpage across stepped surfaces spanning a
+    Z height of up to 50 millimetres on sample areas from 0.5 by 0.5 millimetres to 240 by 192 millimetres, a stated
+    Z resolution down to 1.5 micrometres, module autoloader handling, software-controlled lensing and switching
+    between the fringe projection and shadow moire techniques through the Studio software, backward compatibility
+    with AXP 2.0 systems, and a published specification of 2.5 micrometres or 3 percent Z accuracy, up to 16,056,320
+    measurement points per acquisition, acquisition in about 2 seconds and radiant infrared heating to 300 degrees
+    Celsius at up to 3.5 degrees Celsius per second from 50 to 250 degrees; cited specifics for the DIC3 include four
+    cameras with automated lens control, a stated in-plane displacement resolution of 0.5 micrometres at a 90 by 75
+    millimetre field, 100 microstrain strain resolution, a field of view from 36 by 33 millimetres to 225 by 205
+    millimetres, acquisition in about 1 second and up to 18,345,328 points per acquisition, and no repeatability
+    figure, calibration interval, throughput in parts per hour, price or comparison against a traceable artefact
+    disclosed.
+  url: "https://akrometrix.com/akrometrix-announces-the-next-generation-digital-fringe-projection-metrology-tool-the-dfp3-module/"
+
+- date: "2026-12-11"
+  title: "Chirped-grating absolute optical encoder holds a 4.43 nanometre static standard deviation on one image row and 0.82 nanometres averaging 480 rows without code tracks or fringe counting"
+  source: "Optics Letters (Mao, Mao, Ding, Shi, Huang) / Optica Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Optics Letters accepted and posted on 11 December 2026 an absolute optical encoder that reads position from a
+    linearly chirped grating using the spatial analogue of frequency-modulated continuous-wave ranging, making it a
+    quantified route to absolute displacement measurement from a continuously encoded pattern rather than from
+    discrete code tracks or incremental fringe counting; cited specifics include digital mixing that produces an
+    intermediate-frequency signal whose frequency-phase coupling carries the position, position estimation through a
+    super-accuracy frequency estimation algorithm, simulations covering the effects of noise, sampling, chirp
+    parameters and optical blur on measurement precision, an experimental static standard deviation of 4.43
+    nanometres and a stepping root-mean-square error of 5.74 nanometres from a single image row, those figures
+    reduced to 0.82 nanometres and 2.35 nanometres when 480 rows are averaged, authors Yan Mao, Zian Mao, Jiayue
+    Ding, Guowei Shi and Peisen Huang, registered as DOI 10.1364/OL.621836, and no uncertainty budget against a
+    traceable displacement standard, no thermal drift or long-term stability study and no two-dimensional position
+    result reported in the early posting.
+  url: "https://opg.optica.org/ol/abstract.cfm?doi=10.1364/OL.621836"
+
+- date: "2026-12-11"
   title: "Nissan commits USD 1.4 billion across Smyrna, Decherd and Canton and makes Canton the build site for five body-on-frame models led by the Xterra from summer 2029"
   source: "Nissan Motor Corporation"
   sector: auto_manufacturing
