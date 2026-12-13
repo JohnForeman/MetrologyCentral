@@ -1,4 +1,133 @@
 ---
+- date: "2026-12-13"
+  title: "Rosatom commissions a second four gigawatt-hour lithium-ion gigafactory, in Moscow, with 18 million cells and 50,000 traction batteries a year at a stated 95 percent automation level"
+  source: "Rosatom via AK&M"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    Rosatom announced on 13 December 2026 that it commissioned a second gigafactory, in Moscow, for lithium-ion
+    energy storage devices used in electric vehicles and stationary power systems, rated at four gigawatt-hours a
+    year, making it an operating cell and pack capacity event on the group non-nuclear battery programme rather than
+    a construction milestone; cited specifics include the first gigafactory placed in operation in Kaliningrad in
+    2025, a stated capacity of 18 million battery cells and 50,000 traction batteries a year for each gigafactory,
+    more than 1,400 units of high-technology equipment, more than 450 robots, a stated automation level of 95
+    percent and a total length of technological lines of 2.5 kilometres, about 20 batteries for the Atom electric
+    vehicle, about 600 battery modules and more than 40,000 cells manufactured during test running of the lines, and
+    no cell chemistry or format, floor area, investment value, nameplate output for the Moscow site alone, launch
+    customer volume, per-cell cost or commissioning date for any further site disclosed.
+  url: "https://www.akm.ru/eng/news/rosatom-commissioned-the-second-gigafactory-of-energy-storage/"
+
+- date: "2026-12-12"
+  title: "Gotion Illinois commissions its first LFP cell line at Manteno, taking the 153-acre site past pack and energy storage assembly with the county workforce projected at 1,300 by mid-2027"
+  source: "Shaw Local (The Daily Journal)"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    Gotion Illinois held a cell line commissioning ceremony at its Manteno plant in Kankakee County on 11 December
+    2026, reported by Shaw Local on 12 December 2026, starting lithium iron phosphate cell production at a site that
+    had assembled battery packs and energy storage systems, making it a move of cell manufacture onto an operating
+    pack plant rather than a greenfield capacity announcement; cited specifics include a 153-acre campus immediately
+    west of Interstate 57, about 700 employees at the ceremony and a company statement that the expansion could
+    raise that figure to 750 by the end of December, a projected Kankakee County workforce of 1,300 by mid-2027 and
+    2,600 at full build-out, roughly 85 percent of current employees living within 40 miles of the site with 16
+    percent, about 112 workers, in Manteno, 200 tradespeople supporting phase two construction, module production
+    for Rivian and Slate added at the site in September 2026, the USD 2 billion manufacturing campus announced by
+    the Illinois governor in September 2023, opposition from the Manteno mayor, a residents group lawsuit and a
+    village trustee who attended the ceremony, and no nameplate capacity for the cell line, line count, cell format,
+    equipment supplier, per-cell cost or phase two completion date disclosed.
+  url: "https://www.shawlocal.com/daily-journal/2026/12/12/mantenos-gotion-announces-battery-cell-production-line/"
+
+- date: "2026-12-12"
+  title: "Hyundai plans nearly CZK 21 billion, about EUR 820 million, of modernisation and expansion at Nosovice from 2027 to 2030 to build next-generation electric models for Europe"
+  source: "Expats.cz / CTK"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Czech industry and trade minister Karel Havlicek said on 11 December 2026, after meeting Hyundai executives in
+    Seoul, that the company plans to invest nearly CZK 21 billion between 2027 and 2030 to modernise and expand its
+    Nosovice plant in the Moravian-Silesian region, a four-year programme the ministry valued at EUR 820 million,
+    making it a dated commitment of European electric vehicle assembly capacity at an existing site rather than a
+    model launch; cited specifics include a ministry statement that the investment brings comprehensive
+    modernisation, additional production capacity and more jobs without a headcount or output figure, confirmation
+    from the Hyundai Czech subsidiary that talks with the government continue on investments associated with new
+    models with no further detail, a stated intention to build next-generation electric vehicles for the European
+    market at the site and to consider additional electric models using advanced software, solar panels named by
+    Hyundai Motor Group executive vice president Yongseok Shin as part of more sustainable manufacturing, no state
+    incentives currently involved according to the minister, a plant that produced 276,175 vehicles in 2025 with the
+    electric Kona at about 13 percent of output and its five-millionth vehicle in January 2026, roughly one fifth of
+    Czech car production and more than 14,800 direct jobs across Hyundai and its local suppliers, and no model names,
+    launch dates, per-model allocation, capacity target, capital split by year or construction start disclosed.
+  url: "https://www.expats.cz/czech-news/article/hyundai-to-invest-nearly-czk-21-billion-in-czech-plant-minister-says"
+
+- date: "2026-12-11"
+  title: "Estonia signs CSG into Hexest Materials with a 49 percent stake and EUR 51 million of equity for the Baltics first RDX plant at Piirsalu, budgeted at up to EUR 176 million"
+  source: "Estonian Ministry of Defence / Czechoslovak Group"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    The Estonian Ministry of Defence announced on 10 December 2026 that the state-owned company Hexest Materials
+    signed investment and shareholder agreements under which Czechoslovak Group acquires a 49 percent stake and
+    invests EUR 51 million of equity, with the state retaining 51 percent, to build a military RDX production plant
+    at Piirsalu in western Estonia, making it a funded first explosives plant in the Baltic states rather than a
+    feasibility study; cited specifics include a total project estimate of up to EUR 176 million of which EUR 104
+    million is shareholder equity and the remainder a loan, an additional state contribution of about EUR 38 million
+    taking the total Estonian investment in the company to EUR 53 million, CSG holding the stake through CSG
+    Energetic Materials Estonia, two additional CSG-nominated members on the supervisory board alongside three
+    existing members, a 73.5-hectare site in the Piirsalu defence industry park allocated by direct allocation after
+    government consent in October 2026 with the right of superficies planned for early 2027 once land management is
+    complete and construction thereafter, production scheduled for 2028, about 75 jobs, output intended for
+    ammunition manufacturers in Estonia and allied countries rather than for CSG alone, a competitive tender run by
+    the ministry with KPMG Baltics and Sorainen advising, CSG Defence Systems chief executive Jan Marinov stating
+    that an Estonian purchase of the plant output is under discussion but not part of the agreement, and no plant
+    tonnage, RDX grade or particle specification, line count, per-kilogram price or construction contract value
+    disclosed.
+  url: "https://www.kaitseministeerium.ee/en/news/leading-european-defence-industrial-group-csg-becomes-strategic-investor-hexest-materials"
+
+- date: "2026-12-10"
+  title: "Artec Studio 27 adds Swift Fusion at up to ten times the speed of Smart Fusion and takes Neo and Spider II resolution from 0.05 to 0.03 millimetres through software alone"
+  source: "Artec 3D"
+  sector: quality_software
+  kind: vendor_release
+  summary: >-
+    Artec 3D released Artec Studio 27 on 10 December 2026, a software release that requires no new scanner hardware
+    and changes scan visualisation, mesh fusion, resolution on two existing handheld devices and target-based
+    tracking, making it a capability change delivered to installed scanners rather than a new instrument
+    announcement; cited specifics include a Swift Fusion algorithm stated to be up to 10 times faster than Smart
+    Fusion with gains growing on very large scenes, splitting of large projects into parts processed one at a time so
+    demanding datasets fuse without additional memory, resolution after scanning left selectable and the model
+    rebuildable, all four earlier fusion algorithms retained, an Expanded HD Mode taking the Artec Neo and Artec
+    Spider II from a stated 0.00197 inch, about 0.05 millimetre, resolution to 0.00118 inch, about 0.03 millimetre,
+    or 40 percent finer detail, available on units produced in 2026 from the first scan after installation and
+    through an upgrade service including calibration at the Artec metrology laboratory accredited to ISO/IEC 17025
+    by OLAS for earlier Spider II units, Surfel Rendering of raw scans during capture with recesses, holes and
+    coverage gaps visible immediately, an Auto Display Mode selecting point, surfel or polygon rendering per object,
+    a DPI-aware interface for QHD and 4K monitors, Confident Target Scanning with a per-target confidence rating,
+    Artec Neo integrated with battery operation and wireless pairing, scanning and calibration, and a first
+    demonstration at Formnext 2026, with no accuracy statement for the 0.03 millimetre figure beyond the resolution
+    value, no uncertainty budget, no measured throughput or cycle-time comparison and no price disclosed.
+  url: "https://www.artec3d.com/news/artec-studio-27-release"
+
+- date: "2026-12-09"
+  title: "Spin-multiplexed double-helix differential profilometry reaches 1.03 nanometre height precision and 76.58 degrees per micrometre axial sensitivity"
+  source: "Optics Express (Wang, Zhang, Zhao, Zhang, Zang, Lu, Wang) / Optica Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Optics Express published on 9 December 2026 a spin-multiplexed optical differential profilometer that uses
+    conjugate geometric-phase modulation to send the two orthogonal spin states into counter-rotating double-helix
+    channels and recovers height from the relative rotation between them, making it a quantified non-contact route
+    to nanometre surface topography in optical manufacturing and semiconductor quality control rather than an
+    incremental interferometer variant; cited specifics include doubling of axial measurement sensitivity to 76.58
+    degrees per micrometre, a height measurement precision of 1.03 nanometres stated as about lambda over 614, a
+    dual-channel peak-localisation algorithm based on normalised cross-correlation that extracts the relative
+    rotation angle, a differential framework stated to resist environmental phase noise, three-dimensional
+    topography demonstrated on nanoscale silicon grooves and curved optics, authors Yichen Wang, Tianchen Zhang,
+    Jiahui Zhao, Lefei Zhang, Haofeng Zang, Yonghua Lu and Pei Wang of the University of Science and Technology of
+    China, published as volume 34 issue 25 pages 48902 to 48914 under DOI 10.1364/OE.621978 after acceptance on 28
+    November 2026, and no uncertainty budget against a traceable step-height standard, no repeatability figure, and
+    no acquisition rate, working range or lateral resolution stated for the demonstrated system.
+  url: "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-25-48902"
+
 - date: "2026-12-11"
   title: "Samsung SDI signs a reported KRW 3 trillion energy storage cell contract covering 10 GWh at StarPlus Energy in Kokomo and fits out a fourth line for 320 Ah LFP cells"
   source: "The Elec / Samsung SDI"
@@ -11758,13 +11887,6 @@
   kind: standards_method
   summary: A preprint submitted to arXiv on 8 October 2026 reports an accurate optical frequency synthesizer that generates single-frequency laser light with high frequency stability and accuracy at selected frequencies across a wide optical region, with the output divided from a 171Yb optical lattice clock through an optical frequency divider based on an optical frequency comb, making it a quantified primary-metrology method and traceability advance rather than generic optical-clock coverage; cited specifics include an evaluated frequency uncertainty of 6.8 mHz for the 171Yb optical lattice clock corresponding to a fractional frequency uncertainty of 1.3 x 10-17, a stated uncertainty budget dominated by the blackbody radiation shift and the lattice-induced light shift, and synthesizer output that inherits the frequency accuracy of the Yb optical clock.
   url: https://arxiv.org/abs/2610.11178
-- date: '2026-10-07'
-  title: Rosatom commissions a second lithium-ion energy storage gigafactory, in Moscow, rated at 4 GWh per year
-  source: AK&M / Rosatom
-  sector: ev_manufacturing
-  kind: press_release
-  summary: AK&M reports Rosatom launched a second gigafactory, in Moscow, for the production of lithium-ion energy storage devices for electric vehicles and stationary power systems with a capacity of 4 GWh per year, following the first gigafactory that entered operation in Kaliningrad in 2025, making it a quantified domestic cell and traction battery capacity signal rather than a generic industrial opening; cited specifics include a stated production capacity of 18 million battery cells and 50,000 traction batteries per year for one gigafactory, more than 1,400 units of high-technology equipment and over 450 robots on the Moscow site at an automation level of 95 percent, a total technological line length of 2.5 km, and test runs during which about 20 batteries for the Atom electric vehicle, about 600 battery modules and more than 40,000 accumulator cells were manufactured.
-  url: https://www.akm.ru/eng/news/rosatom-commissioned-the-second-gigafactory-of-energy-storage/
 - date: '2026-10-07'
   title: Digital Metrology Solutions releases OmniSurf 5.0 surface profile and roughness analysis software
   source: Metrology News / Digital Metrology Solutions
