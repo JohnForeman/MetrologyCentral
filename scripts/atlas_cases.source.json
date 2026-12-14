@@ -1102,5 +1102,53 @@
     "source_url": "https://tecnam.com/beyond-the-hype-how-tecnam-is-rewiring-itself-for-the-age-of-ai/",
     "source_type": "Company blog",
     "notes": "Tecnam company blog, Nov 23, 2026, by Leonardo Falanga, Head of Technology and Innovation. Manufacturer's own account of systems in use on the Capua line. AviNews report the next day: https://avi-go.com/news/articles/ea903acefffc81f85d37e7db44638398 . No camera count or model name is given. Certified staff keep inspection and sign-off."
+  },
+  {
+    "id": "bison-forged-bolt-turnkey-ai-100pct-inspection",
+    "title": "Bison delivers a turnkey AI 100% inspection system for automotive forged bolts, replacing a 10-person visual check",
+    "company_plant": "Unnamed Korean automotive parts manufacturer (forged bolts), South Korea",
+    "industry": "automotive",
+    "defect_type": "Appearance defects on the side and cross-section of forged bolts: burrs, chamfer omissions and dents (dings)",
+    "part": "Automotive forged bolts",
+    "material": "",
+    "vendor": "Bison (BISON, AI machine vision)",
+    "camera_lighting": "Optical setup customised to the part (details not published), combined with AI image analysis",
+    "training_data": "",
+    "reported_result": "No detection rate, false-reject rate or cycle time is published. Per the report (Dec 11, 2026), the system \"automated an inspection process previously performed by 10 visual inspectors\" (기존 10명의 육안검사 인력이 수행하던 검사 공정을 자동화한 설비) and widened detection to defect types the existing inspection equipment had missed. Company quote: it is a case of \"converting the existing visual inspection process to AI-based 100% inspection, built to catch even previously undetected defects.\"",
+    "source_url": "https://www.mt.co.kr/industry/2026/12/11/2026121015191651609",
+    "source_type": "Trade press (Korean)",
+    "notes": "Money Today (mt.co.kr), Dec 11, 2026, in Korean, based on Bison's announcement; quotes translated by Metrology Central. Turnkey delivery; the system has started running in mass production. Customer is not named, and the article does not say whether it is the same forging maker as Bison's Nov 2026 main bearing cap bolt retrofit (separate Atlas entry). Bison says it will keep refining the AI models for the process. Vendor-published claims, not independently verified."
+  },
+  {
+    "id": "korean-air-drone-robot-ai-exterior-inspection",
+    "title": "Korean Air develops an AI aircraft exterior inspection system with four drones and two ground robots, targeting 1 mm defects in under 50 minutes",
+    "company_plant": "Korean Air Aerospace Business Division, Busan Tech Center (South Korea); system for civil aircraft maintenance",
+    "industry": "aerospace",
+    "defect_type": "Exterior surface defects on aircraft (fine defects down to 1 mm that are easy to miss by eye)",
+    "part": "Aircraft exterior (fuselage and external surfaces)",
+    "material": "",
+    "vendor": "Korean Air (in-house, drawing on its UAV development work)",
+    "camera_lighting": "Four drones plus two ground mobile robots image the aircraft exterior",
+    "training_data": "",
+    "reported_result": "Reported targets, not production results: the system can \"detect fine defects as small as 1 mm that are easy to miss with the naked eye\" and \"cut total inspection time to within 50 minutes\" (1㎜ 크기의 미세 결함까지 탐지하고 전체 검사 시간을 50분 이내로 줄일 수 있다). No detection rate or false-call rate is published.",
+    "source_url": "https://www.etoday.co.kr/news/view/2659471",
+    "source_type": "News (Korean)",
+    "notes": "E-Today (etoday.co.kr), Dec 10, 2026, in Korean, from a Dec 10 media visit to Korean Air's Busan Tech Center; quotes translated by Metrology Central. The article says the system is still in development (개발하고 있다) and applies technology from Korean Air's UAV work to civil-aircraft MRO. An English digest of the same visit (Seoulz, Dec 11, citing Newsis) gives the before figure as 4-8 hours: https://www.seoulz.com/news/korean-air-opens-busan-tech-center-media-showcases-uav-ai-mro-push . Not yet in regulated use according to these sources."
+  },
+  {
+    "id": "xpeng-zhaoqing-ai-vision-four-shops",
+    "title": "XPeng Zhaoqing: AI vision inspection deployed across stamping, welding, paint and final assembly to replace error-prone manual visual checks",
+    "company_plant": "XPeng Motors, Zhaoqing vehicle production base (Zhaoqing XPeng New Energy Investment Co., Guangdong, China); MONA M03 among models built",
+    "industry": "automotive",
+    "defect_type": "Surface flaws and dimensional deviations on body and assembly processes (manual visual inspection prone to escapes)",
+    "part": "Vehicle bodies and assemblies (stamping, welding, paint and final assembly stations)",
+    "material": "",
+    "vendor": "XPeng (AI vision supplier not named; deployed with support from Guangdong's 'Yuezhifu' AI enablement platform)",
+    "camera_lighting": "",
+    "training_data": "",
+    "reported_result": "No detection rate, false-reject rate or cycle time is published. The report says the base \"deployed AI vision inspection at key stations in the four processes of stamping, welding, painting and final assembly, dynamically capturing surface flaws and dimensional deviations\" (在冲压、焊装、涂装、总装四大工艺关键工序部署AI视觉检测，动态捕捉表面瑕疵与尺寸偏差), after manual visual inspection had been prone to missed defects (人工目检易漏检). Vision-guided robots also assist assembly.",
+    "source_url": "https://cj.sina.com.cn/articles/view/5787187353/158f1789902002bntt",
+    "source_type": "News (Chinese)",
+    "notes": "Sina Finance (Kandian Zixun), Dec 8, 2026, in Chinese, reporting on the Dec 4, 2026 'Yuezhifu Wanqi Xing' AI enablement event in Zhaoqing High-tech Zone; quotes translated by Metrology Central. XPeng's first in-house vehicle production base; the article says the base produced over 180,000 vehicles in 2025 and more than 600,000 cumulatively by September 2026, and that XPeng has published its working scenarios as standard solutions on the platform. No camera, vendor or model details are given."
   }
 ]
