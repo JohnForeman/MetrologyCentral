@@ -1,4 +1,119 @@
 ---
+- date: "2026-12-14"
+  title: "Waygate Technologies launches the Phoenix Magnus 450 kV CT system for parts up to 900 mm in diameter, 1,200 mm tall and 200 kg on a 7-axis granite manipulator inside a 16 square metre cabinet"
+  source: "Metrology News / Waygate Technologies (Hexagon)"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Waygate Technologies, the non-destructive testing business Hexagon consolidated into Manufacturing Intelligence
+    from 1 November 2026, introduced the Phoenix Magnus, a 450 kV industrial computed tomography system for large and
+    complex parts, reported by Metrology News on 14 December 2026, making it a cabinet-scale addition to an existing
+    radiography product line rather than a detector or reconstruction result; cited specifics include a footprint of
+    16 square metres accommodating parts up to 900 millimetres in diameter, 1,200 millimetres in height and 200
+    kilograms, top or front loading onto a 7-axis granite-based manipulator stated to hold 50 percent lower thermal
+    expansion and eight times more vibration damping than steel, optional off-centre and tilt axes with 270
+    millimetres of travel and 20 degrees of tilt to keep off-centre regions in the beam, a choice of two closed
+    tubes in the Minifocus at 450 kV and 1,500 watts and the Mesofocus at 450 kV and 450 watts with five focal spot
+    sizes and detail detectability down to 15 micrometres, Dynamic 41 flat-panel detectors with 100 or 200 micrometre
+    pixels plus virtual detector enlargement that doubles scan width, a focus-detector distance adjustable from 900
+    to 1,700 millimetres with internal testing reporting a 100 micrometre scan cut from about 30 to 20 minutes by
+    moving the distance from 1,150 to 900 millimetres at comparable image quality, Multi|scan, Offset|scan, Auto
+    Pixel Mask and optional Scatter|correct running under the Datos|x acquisition and reconstruction software that
+    also performs artifact correction, defect analysis and CAD comparison, and no voxel size or minimum detectable
+    feature stated for a named part size, no measurement uncertainty, no throughput in parts per hour, no price and
+    no availability date disclosed.
+  url: "https://metrology.news/waygate-technologies-launches-phoenix-magnus-for-faster-ct-large-part-inspection/"
+
+- date: "2026-12-14"
+  title: "Geomagic Design X 2026.2 adds the Ada in-application assistant, direct send to Autodesk Fusion and draft and undercut analysis, and moves LiveTransfer to SOLIDWORKS 2027, Inventor 2027 and Creo 13"
+  source: "Metrology News / Hexagon Manufacturing Intelligence"
+  sector: quality_software
+  kind: vendor_release
+  summary: >-
+    Hexagon Manufacturing Intelligence released Geomagic Design X 2026.2, its scan-to-CAD reverse-engineering
+    software, reported by Metrology News on 14 December 2026, adding an in-application assistant, new CAD handoffs
+    and manufacturability checks to a workflow that runs from point-cloud capture through mesh healing to parametric
+    modelling; cited specifics include Ada, an AI guide named after Ada Lovelace that answers workflow questions and
+    returns step-by-step instructions inside the application, a direct send of reverse-engineered geometry to
+    Autodesk Fusion, LiveTransfer updates for SOLIDWORKS 2027, Autodesk Inventor 2027 and PTC Creo 13 with changes
+    to cut, Boolean, sketch-loop and orientation handling, an Enhanced Primitives Wizard with more flexible shape
+    fitting and feature extraction, Sketch Reuse for copying, rotating, scaling and transforming 2D sketches, Direct
+    Dimensioning against 3D workspace geometry, an Auto Surface Deviation Preview that checks surface-to-scan
+    deviation before the Auto Surface operation completes, a Healing Wizard that detects and repairs small tunnels
+    in scanned mesh, Draft and Undercut Analysis for tooling and manufacturing checks, point-cloud shading, depth
+    visualisation, elevation colouring, distance-based point sizing and back-facing data controls, direct HYPERPROBE
+    support and improvements to the LK Metrology integration, and no quantified modelling-time, deviation or accuracy
+    improvement, no price and no licensing terms disclosed.
+  url: "https://metrology.news/hexagon-boosts-scan-to-cad-productivity-with-ai-in-geomagic-design-x-2026-2/"
+
+- date: "2026-12-13"
+  title: "Aditya Precitech commits Rs 500 crore to a 300-acre missile, loitering munition and drone plant at Duttalur in Nellore, about 40 percent of a three-plant ammunition cluster budgeted at Rs 1,235.65 crore"
+  source: "Deccan Herald"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Aditya Precitech said in a statement reported by Deccan Herald on 13 December 2026 that the Andhra Pradesh
+    government allotted 300 acres at Duttalur village in Duttalur mandal, Nellore district, under the Dedicated
+    Ammunition Cluster Land Allotment Regulations for a proposed Rs 500 crore facility that will manufacture,
+    assemble, integrate and test missiles, loitering munitions and explosive-equipped drones, making it a component
+    supplier moving into system integration and test rather than a greenfield newcomer; cited specifics include
+    direct employment projected at 500 people, the 300 acres forming part of 1,005.91 acres sanctioned across three
+    firms alongside Sunshine Energetics and Munish Defence Solutions, a combined proposed investment of Rs 1,235.65
+    crore across those three facilities with about 940 direct jobs projected, the company accounting for about 40
+    percent of the cluster outlay and more than half of the projected jobs, a Hyderabad-based supplier established in
+    1996 making rocket motor casings, airframes, control surfaces and injectors with advanced machining, design,
+    electromechanical systems and certified quality assurance, supply to the Defence Research and Development
+    Organisation, Bharat Dynamics, Hindustan Aeronautics, ISRO, Bharat Electronics and Bharat Heavy Electricals, a
+    2020 AVision Systems joint venture with Israel's UVision Air for the Hero family of loitering munitions and a
+    2021 Blue Horizons Strategic Engineering venture with Elbit Systems Land in both of which it holds 51 percent,
+    and no construction start, production date, capital split by phase, machine count, tolerance or acceptance basis
+    and no confirmed customer order disclosed.
+  url: "https://www.deccanherald.com/business/aditya-precitech-to-invest-rs-500-crore-to-boost-indigenous-missile-drone-manufacturing-4252505"
+
+- date: "2026-12-11"
+  title: "Single-head interferometric microscopy resolves all six rotary-axis error components in one image sequence, at 0.098 micrometre axial RMS and 9.242 arcsec angular positioning error over five C-axis revolutions"
+  source: "Applied Optics (Optica Publishing)"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Applied Optics published on 11 December 2026 an on-machine method that characterises all six degrees of freedom
+    of a rotary axis from a single Mirau interferometric imaging head observing a micro-patterned optical flat,
+    recording crosshair features and spatial-carrier interference fringes in the same image sequence, making it a
+    co-registered alternative to multiple point sensors or sequential measurement configurations rather than an
+    incremental interferometer result; cited specifics include radial displacement and in-plane angular positioning
+    error extracted by sub-pixel crosshair feature tracking with axial displacement and two tilt errors recovered
+    from variations in the spatial-carrier fringe envelope, five full-circle C-axis measurements at a commanded
+    5 degrees per second with nominal 10 degree sampling, processed RMS values of 0.354, 0.542 and 0.098 micrometres
+    for x-radial, y-radial and axial errors and 1.847, 1.869 and 9.242 arcsec for x-tilt, y-tilt and angular
+    positioning errors, mean pointwise inter-revolution standard deviations of 0.014 to 0.191 micrometres for
+    displacement and 0.957 to 3.616 arcsec for the angular components, a result with larger radial than axial error
+    and a dominant angular positioning term, published as Applied Optics volume 65 issue 36 pages 12726 to 12734
+    under DOI 10.1364/AO.611517 after acceptance on 17 November 2026, and no uncertainty budget against a traceable
+    rotary standard, no measurement under cutting or simulated load and no time per revolution stated in the abstract.
+  url: "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-36-12726"
+
+- date: "2026-12-10"
+  title: "Anduril selects Path Robotics autonomous welding for Arsenal-2, scaling it from a 160,000 square foot California protofactory toward the Sparrows Point submarine module yard"
+  source: "Path Robotics / Anduril Industries"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Path Robotics announced on 10 December 2026 that Anduril Industries has selected its physical-AI welding systems
+    for Arsenal-2, the software-defined shipyard Anduril plans in Baltimore County, Maryland, making it a
+    process-automation commitment inside an announced naval module programme rather than a new yard disclosure;
+    cited specifics include systems already deployed at Anduril's 160,000 square foot, about 14,900 square metre,
+    protofactory in Orange County, California where the two companies are developing welding processes for
+    submarine structures, the work positioned as the basis for scaling into Arsenal-2 within Anduril's USD 3.7
+    billion naval production investment, a vision system that scans each weld seam for gaps and fit-up variation
+    with the Obsidian model planning and executing the weld in real time without manual reprogramming, company
+    figures of up to 17 times the speed of manual welding and first-pass yield above 97 percent, the Rove system
+    pairing Obsidian with a quadruped robot for welding in place, the Navy requirement of two Virginia-class attack
+    submarines and one Columbia-class ballistic missile submarine a year against a stated projection that the rate
+    is not reached until 2032, a company founded in 2018 that has raised more than USD 610 million and formed a
+    government solutions team working with Naval Sea Systems Command on naval compliance, and no contract value,
+    cell count, installation schedule, qualified welding procedure or acceptance basis disclosed.
+  url: "https://www.path-robotics.com/news/anduril-selects-path-robotics-physical-ai-american-shipbuilding"
+
 - date: "2026-12-13"
   title: "Rosatom commissions a second four gigawatt-hour lithium-ion gigafactory, in Moscow, with 18 million cells and 50,000 traction batteries a year at a stated 95 percent automation level"
   source: "Rosatom via AK&M"
