@@ -1,4 +1,146 @@
 ---
+- date: "2026-12-16"
+  title: "Deva Electronic Controls launches the 040 Advanced CMM controller, a 2U unit integrating servo amplifiers, encoder interfaces, digital I/O and probe interfaces with digital servo tuning"
+  source: "Metrology News / Deva Electronic Controls"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    Metrology News reported on 16 December 2026 that Deva Electronic Controls, a UK maker of coordinate measuring
+    machine control systems, has launched the Deva 040 Advanced CMM Controller, an all-in-one 2U unit aimed at CMM
+    manufacturers and retrofit specialists rather than a new sensor or software release; cited specifics include
+    servo power amplifiers, encoder interfaces, digital I/O, joystick connections and multiple probe interfaces
+    integrated in one unit, three- and four-axis configurations, support for rotary tables and gantry axes, and
+    compatibility with brushed, brushless and linear motors, full digital tuning of the digital speed and current
+    control loops to shorten set-up and commissioning, support for touch-trigger probes, tactile scanning systems
+    including Renishaw SP25 and SP600 and laser-scanning interfaces, multi-sensor support for the Deva 036 CMM
+    Vision Probe and Deva camera and lighting systems, backward compatibility with the existing Deva controller
+    software interface with an I++ server available, error mapping for machine calibration using Renishaw XM600,
+    XM60, XL80 and ML10 systems, standard D-type connectors, machine-specific retrofit adapters including for
+    Mitutoyo machines, interpolators for non-digital encoders and error map conversion tools for existing machines,
+    compatibility with the Deva 031 touch screen joystick and 044 joystick, UK design and manufacture, and no
+    accuracy, resolution, servo update rate, encoder input frequency, temperature specification, price or delivery
+    lead time disclosed.
+  url: "https://metrology.news/deva-electronic-controls-launches-new-040-advanced-cmm-controller/"
+
+- date: "2026-12-15"
+  title: "GE Aerospace plans a USD 350 million Edison Works plant at Washington Court House, Ohio, with 442,000 square feet for military propulsion component and final assembly"
+  source: "GE Aerospace"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    GE Aerospace announced on 15 December 2026 that it plans to invest nearly USD 350 million to build and equip a
+    new manufacturing facility in southwest Ohio, expanding capacity for advanced engine production for the US
+    military, making it a dated capacity commitment inside the Edison Works defence business rather than a
+    contract award; cited specifics include operation by the company Edison Works unit, approximately 250 new
+    jobs, about 442,000 square feet of manufacturing space, operations targeted to begin in the early 2030s, a
+    secure facility supporting component and final assembly across propulsion for advanced combat aircraft and
+    uncrewed platforms, a site described as purpose-built for security, quality, speed and long-term readiness
+    using the company FLIGHT DECK lean operating model with streamlined layout, linear flow and a digital thread
+    connecting engineering to the shop floor, an expectation of additional engineering jobs at the Evendale
+    campus, the site added on top of about USD 2.5 billion invested in US manufacturing since the company became
+    standalone in 2024 including more than USD 400 million in Cincinnati to modernise infrastructure, increase
+    test cell capacity and expand advanced 3D metal printing, 11,000 employees across Ohio, Dayton Daily News
+    reporting a one-year 1.988 percent Ohio job creation tax credit granted on 14 December 2026 on new payroll at
+    the site and a vice president stating the plant adds capacity rather than redirecting work from other Ohio
+    sites, and no engine model or programme allocation, annual output rate, capital split by activity,
+    construction start, first delivery or dimensional acceptance basis disclosed.
+  url: "https://www.geaerospace.com/news/press-releases/ge-aerospace-invest-350-million-new-southwest-ohio-facility"
+
+- date: "2026-12-15"
+  title: "Airbus breaks ground on a 365,000 square foot expansion at its Kinston, North Carolina aerostructures plant, adding 300 jobs and supporting A350 output of 12 aircraft a month by 2028"
+  source: "Airbus / North Carolina Office of the Governor"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Airbus announced on 15 December 2026 that it broke ground on a 365,000 square foot expansion of its Kinston,
+    North Carolina facility twelve months after beginning operations there, a more than 50 percent increase in
+    size of the site the company describes as a Center of Excellence for advanced composite manufacturing of A350
+    fuselage and wing spar aerostructures, making it a dated floor-space addition tied to a published aircraft
+    production rate rather than a model announcement; cited specifics include 300 new full-time jobs and the
+    expansion contributing to an A350 production trajectory of 12 aircraft per month by 2028, a current
+    500,000-square-foot site in the North Carolina Global TransPark, a state announcement putting the investment
+    at more than USD 203.1 million with a USD 900,000 performance-based One North Carolina Fund grant, new roles
+    spanning assembly, manufacturing, operator, quality and technician work at an average annual salary of USD
+    69,229 against a Lenoir County average of USD 51,026 for a potential annual payroll impact above USD 20.7
+    million, site improvements including a modernised locker room, a new canteen and parking, approximately 7,500
+    Airbus employees in the United States and more than USD 15 billion of annual US supplier spending with more
+    than 2,000 suppliers, reporting that fuselage sections made at Kinston are shipped to Toulouse for final
+    assembly, and no floor area by process, machine or autoclave count, fuselage or spar output rate, expansion
+    completion date, per-part inspection method or dimensional acceptance basis disclosed.
+  url: "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility"
+
+- date: "2026-12-15"
+  title: "Stellantis schedules one to eight weeks of downtime at all nine North American assembly plants in the first quarter of 2027 to work down inventory, with a six-month supply of Jeeps at the start of December"
+  source: "Jalopnik / Automotive News / Reuters"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Jalopnik reported on 15 December 2026, citing Automotive News and Reuters, that Stellantis will idle all nine
+    of its United States, Canadian and Mexican assembly plants for between one and eight weeks in the first
+    quarter of 2027 under a schedule the company confirmed on 14 December 2026 as a deliberate alignment of North
+    American production with market conditions and a reduction of inventories, making it a plant-level removal of
+    scheduled output rather than a demand forecast; cited specifics include every one of the nine plants down the
+    week of 4 January 2027 and five down at least four weeks, an eight-week schedule at Windsor in Ontario for the
+    Dodge Charger and Chrysler Pacifica, eight weeks at Toledo South covering the week of 4 January and then
+    retooling for Ram Dakota assembly from 15 February to 29 March, six weeks at Detroit Assembly Complex-Mack,
+    six at Toluca in Mexico, five at Toledo North for the Jeep Wrangler, four at Warren Truck for the Grand
+    Wagoneer, and one week each at Detroit Assembly Complex-Jefferson, Sterling Heights for the Ram 1500 and the
+    Saltillo heavy duty, light duty and van plant, a six-month supply of Jeep vehicles and roughly five months of
+    Dodge and Ram going into December against an industry average of about three months, an estimated reduction of
+    as many as 80,000 vehicles according to Reuters, United States sales up 3 percent through nine months before
+    falling 9 percent in October and 19 percent in November, inventory up 23 percent year on year in the third
+    quarter according to chief financial officer Joao Laranjo, idle hourly workers covered by the UAW contract
+    eligible for unemployment insurance plus Stellantis supplemental benefits equal to roughly 74 percent of pay,
+    and no company-confirmed vehicle count, dealer days supply figure, per-plant volume loss or restart condition
+    disclosed.
+  url: "https://www.jalopnik.com/2346519/stellantis-idles-nine-north-american-assembly-plants-over-stock-glut/"
+
+- date: "2026-12-15"
+  title: "China's monthly EV battery installations pass 100 GWh for the first time at 123.3 GWh in November as LFP reaches 108.8 GWh and an 88.2 percent share"
+  source: "CnEVPost / China Automotive Battery Innovation Alliance (CABIA)"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    CnEVPost reported on 15 December 2026 that China's domestic electric vehicle battery installations reached a
+    record 123.3 gigawatt-hours in November, up 31.8 percent year on year and 24.1 percent month on month, data
+    released the same day by the China Automotive Battery Innovation Alliance, making it the first month above
+    100 GWh and the second consecutive monthly record after 99.4 GWh in October against 98.1 GWh in December
+    2025; cited specifics include lithium iron phosphate installations of 108.8 GWh, up 44.4 percent year on year
+    and 26.0 percent month on month and exceeding the combined total of all chemistries in any earlier month, LFP
+    market share at a record 88.2 percent from 86.8 percent in October and 80.5 percent a year earlier, ternary
+    lithium installations of 14.0 GWh down 23.1 percent year on year with share falling to 11.3 percent from 12.9
+    percent in October and 19.5 percent a year earlier, battery electric vehicle installations up 42.6 percent
+    year on year and 86.8 percent of the total while plug-in hybrid installations fell 10.8 percent to 13.1
+    percent, a running total of 798.9 GWh for January to November up 19.0 percent year on year and already above
+    the 769.7 GWh recorded for the whole of 2025 with LFP at 672.3 GWh up 23.2 percent and ternary at 124.6 GWh
+    down 1.0 percent, monthly installations having first passed 50 GWh in September 2024 and taken 26 months to
+    cross 100 GWh, a remaining "other batteries" category excluding LFP and ternary at 0.5 percent share, and no
+    manufacturer-level breakdown, cell inventory, price per kilowatt-hour or gigawatt-hour capacity figure
+    disclosed in the cited data.
+  url: "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/"
+
+- date: "2026-12-15"
+  title: "Fisheye camera and full-field laser rangefinder fusion measures a 20 m by 3 m antenna surface from 6 m at 0.202 to 0.287 mm error standard deviation and 0.056 to 0.068 mm repeatability"
+  source: "Measurement (Elsevier), article 123348"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Measurement published on 15 December 2026 a measurement method that fuses a single fisheye camera with a
+    full-field laser rangefinder for large antenna surface shape measurement aimed at on-orbit applications,
+    described by the authors as the first such fusion for sub-millimetre measurement of large satellite antenna
+    surfaces in a close-range wide-field configuration and as removing the dependence on multi-camera baseline
+    length inherent to conventional photogrammetry; cited specifics include an Integrated Photogrammetry and
+    Laser Rangefinder system on a two-axis rotating platform, a fisheye camera imaging model with a high-order
+    distortion model for line-of-sight vector recovery, a laser rangefinder kinematic model and a
+    distance-dominated three-dimensional reconstruction that reduce the accuracy demanded of the rotating
+    mechanism, a multi-parameter joint calibration for system parameters, full-field measurement of a 20 metre by
+    3 metre structure from a 6 metre working distance without region-wise stitching, spatial error standard
+    deviations of 0.202 mm, 0.233 mm and 0.287 mm on the X, Y and Z axes at one sigma with mean errors close to
+    zero, repeatability standard deviations of 0.068 mm, 0.056 mm and 0.062 mm at one sigma under long-term
+    repeated measurement, published as volume 292 part B article 123348 under DOI 10.1016/j.measurement.2026.123348,
+    and no uncertainty budget against a traceable length standard, no thermal vacuum or radiation environment
+    testing and no on-orbit demonstration disclosed.
+  url: "https://www.sciencedirect.com/science/article/pii/S0263224126030587"
 - date: "2026-12-15"
   title: "Talent New Energy starts production at a 1.2 GWh solid-state battery base in Qianjiang, Hubei, with cell lines spanning 330 to 700 watt-hours per kilogram"
   source: "Gasgoo / Talent New Energy"
