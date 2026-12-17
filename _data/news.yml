@@ -1,5 +1,186 @@
 ---
 - date: "2026-12-16"
+  title: "Self-consistent SEM image-scale check on a 600 lines per millimetre holographic grating holds the instrument-reported scale within 0.4 percent across montage series without a certified reference standard"
+  source: "Measurement Science and Technology (Kucharski, Jakubowicz) / IOP Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Measurement Science and Technology published online on 16 December 2026 as an accepted manuscript a
+    self-consistent method for assessing scanning electron microscope magnification linearity, stability and
+    detector comparison from a commercial periodic artefact rather than a certified magnification standard;
+    cited specifics include a fast Fourier transform of the column-averaged intensity profile of a holographic
+    grating used as an internal frequency reference whose invariance across magnifications and detectors checks
+    relative consistency, Gaussian process regression of tile-based pitch measurements to reveal residual spatial
+    structure, a Thorlabs GH13-06U grating at 600 lines per millimetre imaged on a JEOL JSM-IT700HR field-emission
+    SEM in four montage series at survey magnifications from 400x to 1000x at one image magnification of 17.07
+    micrometres field of view with secondary-electron and backscattered-electron detectors across 1500 images, a
+    sub-bin-refined FFT pitch of 1.644 micrometres conditional on the manufacturer pixel scale across all series
+    and detectors with medians of 1.642 to 1.648 micrometres and the instrument-reported scale reproducible between
+    series within 0.4 percent including a 0.25 percent shift in the 750x series, a one-dimensional profile-minima
+    method giving 1.643 to 1.648 micrometres and agreeing with the FFT value within 0.005 micrometres against an
+    apparent minus 0.063 micrometre integer-bin offset without sub-bin refinement, independent optical diffraction
+    at 1.65 plus or minus 0.21 micrometres with k equal to 3 and white-light interferometry at 1.6651 micrometres
+    with 0.1 nanometre scatter as qualitative cross-validation that neither can resolve the roughly 0.02 micrometre
+    inter-method difference as a traceable reference, bootstrapped Bland-Altman bias between detectors of at most
+    0.013 micrometres or under 0.8 percent at an 8 kilovolt landing voltage, stage-coordinate and Gaussian process
+    regression bounding within-series pitch variation at 0.9 percent with drift of the image scale not separable
+    from variation along the acquisition direction, 10,000-replicate non-parametric bootstrap confidence intervals,
+    the processed dataset and analysis pipelines archived on Zenodo and GitHub, authors Dawid Kucharski and Michal
+    Jakubowicz, registered as DOI 10.1088/1361-6501/aecfa6, and no certified magnification standard, no traceable
+    reference resolving the inter-method difference and no uncertainty budget against a calibrated pitch artefact
+    disclosed.
+  url: "https://iopscience.iop.org/article/10.1088/1361-6501/aecfa6"
+
+- date: "2026-12-16"
+  title: "ElectroMobility Poland and Foxconn sign a joint venture for an EV plant at Jaworzno rated initially at 120,000 cars a year, with EMP holding 67.4 percent"
+  source: "Reuters via The Star / ElectroMobility Poland / DZP"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Reuters reported on 16 December 2026 that ElectroMobility Poland and Foxconn of Taiwan signed a joint venture
+    agreement on that day to develop an electric vehicle production hub in southern Poland for European demand;
+    cited specifics include EMP remaining the majority shareholder with 67.4 percent and Foxconn taking 32.6
+    percent, a factory at Jaworzno producing electric cars under a local brand aimed at the European market,
+    initial production capacity of around 120,000 cars a year, local suppliers accounting for at least 70 percent
+    of the project and the first car stated by Reuters as rolling off the line in late 2029, Polish coverage of
+    the signing reporting that the vehicle company EMP Auto registered in Jaworzno is to be capitalised with EUR
+    1.8 billion in total of which Foxconn contributes EUR 600 million through subsidiary Lin Yin International
+    Investment, a construction start in 2027 and first cars in 2028 in that coverage, a research and development
+    centre focused on software, data analytics and digital mobility solutions announced in May 2026, PLN 4.5
+    billion of Polish National Recovery and Resilience Plan funding and about 4,500 jobs at the plant and
+    development centre plus up to 20,000 in the supply chain reported by the deal adviser DZP, closing expected in
+    the second quarter of 2027 subject to regulatory approvals, Foxconn supplying electric vehicle platform
+    technology, vehicle design and engineering, production processes and digital platform competence with EMP
+    responsible for investment preparation, the local supplier network, sales, distribution and after-sales
+    service, and no model line-up, company-confirmed employment figure, cell supplier, per-plant capital split or
+    dimensional acceptance basis disclosed.
+  url: "https://www.thestar.com.my/tech/tech-news/2026/12/16/poland039s-emp-and-taiwan039s-foxconn-sign-ev-production-hub-joint-venture"
+
+- date: "2026-12-16"
+  title: "Tata Motors Passenger Vehicles signs a Gujarat memorandum for a new Sanand vehicle plant at about INR 4,000 crore, targeting operations in 2028 and 1.3 million units a year by FY31"
+  source: "Tata Motors Passenger Vehicles (exchange filing) / Moneycontrol"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Tata Motors Passenger Vehicles announced on 16 December 2026 that it signed a memorandum of understanding with
+    the Government of Gujarat to establish a new vehicle manufacturing unit at its existing Sanand facility,
+    making it an MoU-stage capacity commitment at an operating site rather than a construction award; cited
+    specifics include an investment of approximately INR 4,000 crore, around 1,000 employment opportunities and
+    commencement of operations in 2028, the state government facilitating permissions, registrations, approvals
+    and clearances through relevant departments, a stated aim to scale annual production capacity to 1.3 million
+    vehicles by the financial year ending March 2031 against about 8.5 lakh vehicles currently, an ambition of a
+    20 percent share of the Indian passenger vehicle market, Sanand comprising a first plant originally built for
+    the Nano and a second plant acquired from Ford India in January 2023, earlier reporting of a plan to raise
+    first-plant capacity from about 1.9 lakh to 3 lakh vehicles a year with a proposed additional line adding
+    about 3 lakh units, models to be built at the new unit and its incremental annual volume not announced, and
+    no line rate, takt time, capital split by phase, model allocation or dimensional acceptance basis disclosed.
+  url: "https://www.moneycontrol.com/automobile/tata-motors-to-invest-rs-4-000-crore-in-new-sanand-plant-operations-likely-from-2028-article-14105340.html"
+
+- date: "2026-12-16"
+  title: "Volkswagen Group supervisory board unanimously approves the Audi plant in Georgia, a USD 4 billion site with about 200,000 vehicles a year of capacity and around 4,500 jobs"
+  source: "Audi AG / Volkswagen AG"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Audi announced on 16 December 2026 that the Supervisory Board of Volkswagen AG unanimously approved
+    construction of an Audi manufacturing plant in the U.S. state of Georgia, following the unanimous approval of
+    the AUDI AG Supervisory Board the previous week and completing the corporate approvals required for the
+    investment rather than selecting a new site; cited specifics include a planned investment of approximately
+    USD 4 billion, around 4,500 new jobs, annual production capacity of approximately 200,000 vehicles,
+    preparatory work scheduled to begin soon with production planned to start in the early 2030s, Audi importing
+    every vehicle it sells in the United States while its main competitors produce approximately 50 percent of
+    their U.S. sales locally, an annual tariff burden of approximately EUR 1 billion cited as the exposure local
+    production is intended to reduce, the Middle Georgia Megasite described as providing sufficient space for
+    potential future expansion, and no model line-up, supplier localisation target, construction start, per-phase
+    capital split or dimensional acceptance basis disclosed.
+  url: "https://www.audi.com/en/media-releases/volkswagen-ag-supervisory-board-unanimously-approves-first-audi-manufacturing-plant-in-the-united-states-18670"
+
+- date: "2026-12-15"
+  title: "NSPA awards the Raytheon and MBDA joint venture COMLOG a EUR 2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden"
+  source: "NATO Support and Procurement Agency / RTX / MBDA Deutschland"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    NSPA and RTX announced on 15 December 2026 that the NATO Support and Procurement Agency awarded COMLOG, the
+    50/50 joint venture of Raytheon and MBDA Deutschland, a EUR 2.42 billion, or USD 2.67 billion, contract to
+    produce Patriot GEM-T interceptors for orders from Germany, the Netherlands, Spain and Sweden, making it the
+    first contract executed under a new five-year framework agreement between NSPA and COMLOG rather than a
+    single-nation purchase; cited specifics include production at the COMLOG facility in Schrobenhausen, Germany,
+    where MBDA has expanded its site to create what the release describes as the first production line for Patriot
+    GEM-T interceptors in Europe, a network of 24 industrial partners across Europe supporting GEM-T and the wider
+    Patriot program, the interceptor described as the foundation of air defense for 19 countries, COMLOG
+    established in 1987 and having maintained more than 5,000 missiles with its role expanded to new GEM-T
+    production in 2023, and no interceptor quantity, per-missile price, delivery schedule, annual output rate,
+    obligated amount at award or dimensional acceptance basis disclosed.
+  url: "https://raytheon.mediaroom.com/2026-12-15-NSPA-awards-COMLOG-a-EUR2-42-billion-contract-for-Patriot-GEM-T-interceptors"
+
+- date: "2026-12-15"
+  title: "General Atomics restarts the MQ-9A Reaper production line at San Diego with up to USD 250 million of company investment and USD 350 million of at-risk supply chain spending"
+  source: "Breaking Defense / Reuters"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Breaking Defense reported on 15 December 2026 that General Atomics Aeronautical Systems is investing its own
+    funds to reopen the MQ-9A Reaper production line in San Diego, which the company closed in 2025 for lack of
+    demand, and Reuters reported from a document seen that the total commitment is about USD 600 million; cited
+    specifics include up to USD 250 million to re-establish MQ-9A Reaper manufacturing at its San Diego
+    facilities and another USD 350 million described as at-risk forecast expenditure to restart the supply chain
+    and production line, production currently focused on the Block 5 variant with the company pitching an
+    upgraded Block 10 aircraft as a cheaper alternative to a new programme, a stated potential saving of more
+    than USD 1 billion in long-term defense spending, Air Force losses of as many as 40 MQ-9 Reapers in
+    operations since the end of February 2026, a Pentagon goal of around USD 10 million per air vehicle for the
+    Massed Modular Aircraft programme against up to USD 50 million for a Reaper, the Air Force and Defense
+    Innovation Unit awarding early design contracts to seven firms on 5 December 2026 including GA-ASI with its
+    Wildfire proposal, common subsystems with the MQ-9B, MQ-1C and FQ-42 cited as the basis for the restart, and
+    no contract value, order quantity, aircraft output rate per year, delivery schedule, qualified process or
+    acceptance basis disclosed.
+  url: "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/"
+
+- date: "2026-12-15"
+  title: "Ellwood Texas Forge orders a 272 MN, 30,000 tonne hydraulic closed-die forging press from Siempelkamp for aerospace engine disks at Houston"
+  source: "Siempelkamp / Ellwood Closed Die Group (via The Machine Maker)"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Siempelkamp announced on 15 December 2026 that Ellwood Texas Forge LP placed an order in November 2026 for a
+    hydraulic closed-die forging press for its Houston, Texas site, a new customer relationship and the second
+    order Siempelkamp has secured in the North American aerospace market since 2025, with a handshake recorded at
+    Krefeld on 10 December 2026; cited specifics include a pressing force of approximately 272 MN (30K) designed
+    among other applications to manufacture engine disks, processing of titanium alloys and nickel-based
+    superalloys, strain rate control regulating forming speed and deformation rate for temperature-sensitive
+    alloys, Active Hydraulic Balancing for parallel guidance of the moving crosshead under off-center loading
+    that compensates tilting moments and reduces mechanical stress on the press frame, digital solutions for
+    process monitoring and operational analysis, the Siempelkamp in-house foundry and integrated machining cited
+    as the vertical integration behind quality assurance of key press components, Ellwood announcing on 11
+    November 2026 a 30,000-ton closed-die press with supporting equipment and a separate upgrade of a 5,000-ton
+    open-die press to 7,300 tons, and no order value, delivery date, installation schedule, press speed,
+    dimensional tolerance or acceptance basis disclosed.
+  url: "https://themachinemaker.com/news/ellwood-texas-forge-orders-272-mn-hydraulic-press-from-siempelkamp/"
+
+- date: "2026-12-15"
+  title: "Laser tracker and photogrammetry metrology on HIRAX dishes keeps all three molds below 0.6 mm polar RMS and cuts mount-induced distortion from 1.7 mm to 0.9 mm"
+  source: "arXiv (Studer, Crichton, Refregier et al.)"
+  sector: scientific_metrology
+  kind: research
+  summary: >-
+    A preprint submitted to arXiv on 15 December 2026 sets out the metrology procedure for the dishes and dish
+    molds of the HIRAX radio interferometer being built in South Africa, using a laser tracker and a
+    photogrammetry system complemented by a radio reflectometer that measures the depth of the embedded aluminum
+    mesh, making it a quantified account of large-surface dimensional metrology and mount-induced deformation
+    rather than an instrument comparison; cited specifics include polar root-mean-square surface errors below
+    0.6 mm on all three surveyed molds, uniform mesh depth confirming the fiberglass surface as a valid
+    approximation of the reflective surface, every factory-measured dish meeting the requirement of a polar RMS
+    below 1.0 mm, 17 of the first 37 dishes installed on site developing mount-induced quadrupole distortions,
+    two mitigation methods and a procedure that reduced the average polar RMS of affected dishes from 1.7 mm to
+    0.9 mm, a follow-up measurement of one dish after about five months indicating the surface continuing to
+    relax toward its factory shape, measured surface deviations propagated into primary beams and visibilities
+    and compared with a fiducial dish-feed model, authors Jennifer Studer, Devin Crichton, Alexandre Refregier
+    and colleagues, 24 pages with 13 figures submitted to the Journal of Astronomical Instrumentation, and no
+    uncertainty budget against a traceable length standard, no thermal or wind-load deformation measurement and
+    no follow-up beyond one dish disclosed for the unrefereed preprint.
+  url: "https://arxiv.org/abs/2612.24494"
+
+- date: "2026-12-16"
   title: "Deva Electronic Controls launches the 040 Advanced CMM controller, a 2U unit integrating servo amplifiers, encoder interfaces, digital I/O and probe interfaces with digital servo tuning"
   source: "Metrology News / Deva Electronic Controls"
   sector: scientific_metrology
