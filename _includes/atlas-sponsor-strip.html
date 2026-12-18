@@ -1,0 +1,28 @@
+{% comment %}
+  Compact "Founding Sponsors" strip for the main /atlas/ page.
+  Renders one row per active entry in _data/atlas_sponsors.yml (inclusive start/end dates).
+  assets/js/atlas.js hides a row while the full sponsor card for that category is shown,
+  and hides the whole strip when every row is hidden.
+{% endcomment %}
+{% assign today = 'now' | date: '%Y-%m-%d' %}
+{% assign strip_active = 0 %}
+{% for s in site.data.atlas_sponsors %}
+  {% if today >= s.start and today <= s.end %}{% assign strip_active = strip_active | plus: 1 %}{% endif %}
+{% endfor %}
+{% if strip_active > 0 %}
+<aside class="spons-strip" id="atlas-sponsor-strip" aria-label="Sponsored: Atlas founding sponsors">
+  <span class="spons-strip-title">Founding Sponsors</span>
+  {% for s in site.data.atlas_sponsors %}
+    {% if today >= s.start and today <= s.end %}
+  <div class="spons-strip-item" data-sponsor-category="{{ s.category | escape }}">
+    {% if s.logo %}<a class="spons-strip-logo" href="{{ s.primary_cta.url }}" rel="sponsored noopener" target="_blank" tabindex="-1" aria-hidden="true"><img src="{{ s.logo | relative_url }}" alt="{{ s.logo_alt | escape }}" width="96" height="30"></a>{% endif %}
+    <span class="spons-strip-text">
+      <span class="spons-strip-sub">Sponsored</span>
+      <span class="spons-strip-name"><a href="{{ '/atlas/' | append: s.category_slug | append: '/' | relative_url }}">{{ s.category }}</a> · {{ s.heading }}</span>
+    </span>
+    <a class="spons-strip-cta" href="{{ s.primary_cta.url }}" rel="sponsored noopener" target="_blank">{{ s.primary_cta.text }}</a>
+  </div>
+    {% endif %}
+  {% endfor %}
+</aside>
+{% endif %}

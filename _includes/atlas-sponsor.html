@@ -1,7 +1,9 @@
 {% comment %}
   Renders an active Atlas category sponsor block.
   Required: include.category (exact defect category name, e.g. "Weld & spatter")
-  Optional: include.id (DOM id), include.hidden ("true" to start hidden for JS toggle)
+  Optional: include.id (DOM id), include.hidden ("true" to start hidden for JS toggle),
+            include.context ("case" on an individual case page: the note links to the category page
+            instead of saying cases are "marked below")
 {% endcomment %}
 {% assign today = 'now' | date: '%Y-%m-%d' %}
 {% for s in site.data.atlas_sponsors %}
@@ -23,7 +25,7 @@
       <a class="pri" href="{{ s.primary_cta.url }}" rel="sponsored noopener" target="_blank">{{ s.primary_cta.text }}</a>
       <a class="sec" href="{{ s.secondary_cta.url }}" rel="sponsored noopener" target="_blank">{{ s.secondary_cta.text }}</a>
     </div>
-    <p class="spons-note"><span class="spons-count">{{ halcon_count }}</span> published HALCON case{% if halcon_count != 1 %}s{% endif %} in this category {% if halcon_count == 1 %}is{% else %}are{% endif %} marked below. Sponsorship does not change which cases are listed or how they are ranked.</p>
+    <p class="spons-note"><span class="spons-count">{{ halcon_count }}</span> published HALCON case{% if halcon_count != 1 %}s{% endif %} in this category {% if halcon_count == 1 %}is{% else %}are{% endif %} {% if include.context == 'case' %}marked on the <a href="{{ '/atlas/' | append: s.category_slug | append: '/' | relative_url }}">{{ s.category }} category page</a>{% else %}marked below{% endif %}. Sponsorship does not change which cases are listed or how they are ranked.</p>
   </div>
 </aside>
   {% endif %}

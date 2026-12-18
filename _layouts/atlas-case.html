@@ -14,6 +14,12 @@ layout: default
     <tr><th>Defect categories</th><td>{{ c.defect_categories | join: ", " }}</td></tr>
     <tr><th>Source</th><td><a href="{{ c.source_url }}" target="_blank" rel="noopener">{{ c.source_url }}</a></td></tr>
   </table>
+  {% comment %}Category sponsor card(s) for any sponsored defect category this case belongs to (data: _data/atlas_sponsors.yml).{% endcomment %}
+  {%- capture case_sponsors -%}{% for sp_cat in c.defect_categories %}{% include atlas-sponsor.html category=sp_cat context="case" id="atlas-sponsor-case" %}{% endfor %}{%- endcapture -%}
+  {%- assign case_sponsors = case_sponsors | strip -%}
+  {%- if case_sponsors != "" %}
+{{ case_sponsors }}
+  {% endif -%}
   <p class="atlas-muted">Results are quoted from the source. Vendor-published results are vendor claims and were not independently verified. Spot an error? <a href="{{ '/contact' | relative_url }}">Contact us</a>.</p>
   <div class="atlas-cta"><a class="btn btn-ghost" href="{{ '/atlas/fit/' | relative_url }}">Which tool fits my defect?</a> <a class="btn btn-ghost" href="{{ '/atlas/ai-inspection-atlas.csv' | relative_url }}" download>Download all cases (CSV)</a> <a class="btn btn-ghost" href="{{ '/advertise/' | relative_url }}">Vendor? Get listed</a></div>
   {% include newsletter.html heading="Get the next AI inspection case like this one, every Monday" %}
