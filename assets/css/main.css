@@ -1481,3 +1481,6 @@ a.atlas-card:hover{border-color:var(--brand-accent)}
 .atlas-report .stat-grid > div{background:var(--brand-surface);border:1px solid var(--border-color);border-radius:12px;padding:.8rem 1rem}
 .atlas-report .stat-grid ul{margin:.3rem 0 0;padding-left:1.1rem}
 @media print{.site-header,.site-nav,nav,footer,.mc-newsletter,.adsense-unit,ins.adsbygoogle,.no-print{display:none!important}body,.site-content{background:#fff!important;color:#000!important}.atlas-report a{color:#000!important}}
+
+/* Mobile subscribe embed: slim beehiiv form, rounded to match the site (see _layouts/default.html) */
+.mc-newsletter-form iframe[src*="layout=slim"],.hero-signup iframe[src*="layout=slim"]{border-radius:10px!important;width:100%!important}
