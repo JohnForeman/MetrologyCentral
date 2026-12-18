@@ -6,6 +6,8 @@ const sponsorVendor=sponsorEl&&sponsorEl.dataset.sponsorVendor||'';
 const caseBadge=sponsorEl&&sponsorEl.dataset.sponsorCaseBadge||'HALCON case';
 const fitBadge=sponsorEl&&sponsorEl.dataset.sponsorFitBadge||'HALCON cases';
 const showSponsor=on=>{if(!sponsorEl)return;sponsorEl.classList.toggle('is-hidden',!on)};
+const sponsorStrip=$('#atlas-sponsor-strip');
+const syncSponsorStrip=on=>{if(!sponsorStrip)return;let anyVisible=false;sponsorStrip.querySelectorAll('.spons-strip-item').forEach(it=>{const hide=!!(on&&it.dataset.sponsorCategory===sponsorCat);it.classList.toggle('is-hidden',hide);if(!hide)anyVisible=true});sponsorStrip.classList.toggle('is-hidden',!anyVisible)};
 const updateSponsorCount=n=>{if(!sponsorEl)return;const el=sponsorEl.querySelector('.spons-count');if(el)el.textContent=n};
 fetch(B+'cases.json').then(r=>r.json()).then(C=>{
  const fill=(sel,vals)=>{const el=$(sel);if(!el)return;[...new Set(vals)].sort().forEach(v=>{if(![...el.options].some(o=>o.value===v))el.add(new Option(v,v))})};
@@ -19,7 +21,7 @@ fetch(B+'cases.json').then(r=>r.json()).then(C=>{
    const r=C.filter(c=>(!i||c.industry==i)&&(!d||c.defect_categories.includes(d))&&(!p||c.part_group==p)&&(!v||c.vendor_group==v)&&(!q||JSON.stringify(c).toLowerCase().includes(q)));
    const activeCat=d;
    const sponsorOn=!!(sponsorEl&&activeCat&&activeCat===sponsorCat);
-   showSponsor(sponsorOn);
+   showSponsor(sponsorOn);syncSponsorStrip(sponsorOn);
    if(sponsorOn)updateSponsorCount(r.filter(c=>c.vendor_group===sponsorVendor&&c.defect_categories.includes(sponsorCat)).length);
    const catHead=$('#atlas-cat-head'),catTitle=$('#atlas-cat-title');
    if(catHead&&catTitle){if(activeCat){catHead.classList.remove('is-hidden');catTitle.textContent=activeCat}else{catHead.classList.add('is-hidden');catTitle.textContent=''}}

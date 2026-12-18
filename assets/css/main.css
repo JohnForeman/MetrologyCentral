@@ -1425,7 +1425,7 @@ a.atlas-card:hover{border-color:var(--brand-accent)}
 .atlas-muted{color:var(--text-light);font-size:.88rem}
 .cat-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin:.6rem 0 .2rem}
 .cat-head h2{margin:0;font-size:1.35rem;color:var(--text-white)}
-.cat-head.is-hidden,.spons.is-hidden{display:none!important}
+.cat-head.is-hidden,.spons.is-hidden,.spons-strip.is-hidden,.spons-strip-item.is-hidden{display:none!important}
 .spons{position:relative;display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;background:linear-gradient(135deg,rgba(251,186,0,.10),rgba(8,23,38,.92) 45%);border:1px solid rgba(251,186,0,.55);border-radius:14px;padding:1.1rem 1.3rem 1.1rem 1.1rem;margin:1rem 0 1.2rem;box-shadow:var(--shadow-sm)}
 .spons-label{position:absolute;top:-.62rem;left:1rem;background:#fbba00;color:#051425;font:700 .68rem/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .6rem;border-radius:999px}
 .spons-logo{background:#fff;border-radius:10px;padding:.9rem;display:flex;align-items:center;justify-content:center;height:84px}
@@ -1441,6 +1441,18 @@ a.atlas-card:hover{border-color:var(--brand-accent)}
 .halcon-case{border-color:rgba(251,186,0,.75)!important;box-shadow:0 0 0 1px rgba(251,186,0,.35),var(--shadow-sm)!important}
 .halcon-badge{display:inline-block;font-size:.68rem;text-transform:uppercase;letter-spacing:.05em;padding:.1rem .5rem;margin-right:.3rem;border-radius:999px;background:rgba(251,186,0,.15);border:1px solid rgba(251,186,0,.7);color:#fbba00;font-weight:600}
 @media(max-width:700px){.spons{grid-template-columns:1fr}.spons-logo{height:auto;max-width:180px}}
+/* Compact "Founding Sponsors" strip on the main /atlas/ page */
+.spons-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.1rem;background:linear-gradient(135deg,rgba(251,186,0,.10),rgba(8,23,38,.92) 45%);border:1px solid rgba(251,186,0,.55);border-radius:12px;padding:.6rem .9rem;margin:1.3rem 0 .6rem;box-shadow:var(--shadow-sm)}
+.spons-strip-title{font:700 .68rem/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#051425;background:#fbba00;padding:.3rem .6rem;border-radius:999px;white-space:nowrap}
+.spons-strip-item{display:flex;align-items:center;gap:.75rem;flex:1 1 320px;flex-wrap:wrap}
+.spons-strip-logo{background:#fff;border-radius:8px;padding:.3rem .55rem;display:flex;align-items:center;justify-content:center;height:40px;min-width:96px}
+.spons-strip-logo img{max-width:110px;max-height:28px;display:block}
+.spons-strip-text{display:flex;flex-direction:column;gap:.1rem;flex:1 1 auto;min-width:0}
+.spons-strip-sub{font-size:.72rem;color:#fbba00;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.spons-strip-name{font-size:.95rem;font-weight:600;color:var(--text-white)}
+.spons-strip-name a{color:var(--text-white);text-decoration:underline;text-decoration-color:rgba(251,186,0,.7)}
+.spons-strip-cta{display:inline-block;padding:.4rem .85rem;border-radius:8px;font-weight:600;font-size:.86rem;text-decoration:none;background:#fbba00;color:#051425;white-space:nowrap;margin-left:auto}
+@media(max-width:700px){.spons-strip-cta{margin-left:0}}
 .atlas-detail{width:100%;border-collapse:collapse;margin:1rem 0}
 .atlas-detail th,.atlas-detail td{border:1px solid var(--border-color);padding:.6rem .7rem;text-align:left;vertical-align:top}
 .atlas-detail th{width:210px;background:var(--brand-panel);color:var(--text-light)}
