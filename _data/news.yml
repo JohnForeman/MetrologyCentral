@@ -1,4 +1,170 @@
 ---
+- date: "2026-12-17"
+  title: "Hexagon releases QUINDOS 2026.2 with a CadRevision prototype that flags measurement program lines affected by CAD changes, revised safety visualisation and gear root-scan tools"
+  source: "Hexagon Manufacturing Intelligence / Metrology News / engineering.com"
+  sector: quality_software
+  kind: vendor_release
+  summary: >-
+    Hexagon Manufacturing Intelligence announced on 15 December 2026 that QUINDOS 2026.2, the current release of
+    its metrology software for special geometries such as gears, is available now, reported by Metrology News and
+    engineering.com on 17 December 2026 and replacing QUINDOS 2026.1 as the active release on that product line;
+    cited specifics include CadRevision, delivered as a prototype and included with QUINDOS Basic, which compares
+    existing and revised CAD models, assigns unchanged CAD groups automatically, highlights new or modified groups
+    for review and marks the affected lines of the measurement program, a revised ShowSafetyMove command that
+    displays collision points and XYZ travel paths directly on the configuration with safety volume handling now
+    distinguishing between probes and probe heads and collision checking enabled by default, keyboard navigation of
+    CAD groups, learned curves kept independent of probing points in CAD-based Generate commands, support for
+    defining partial planes in flatness evaluation, a more robust algorithm for removing overlapping contour points
+    on scan lines and contour data, a new PrepareRootScan command that prepares gear root scan data for evaluation
+    in one workflow, straight bevel gear statistics covering topography, pitch, runout, helix and profile, an
+    enhanced linear broach measurement adding heel measurement on all teeth and cutting-edge evaluation for
+    fir-tree broach inspection, a prototype command centralising configuration of Precitec optical sensor
+    parameters within a measurement program, an option to display probe head deflection values in IppPositionDisplay
+    during probing and scanning, and no accuracy, cycle-time, tolerance or validation figure, price or upgrade path
+    disclosed.
+  url: "https://hexagon.com/about/news-media/media-alerts/2026/quindos-2026-2"
+
+- date: "2026-12-17"
+  title: "Audi commits USD 800 million to expand Scout Motors' Blythewood, South Carolina plant for a new body-on-frame Audi SUV, adding up to 800 jobs and an Audi volume of about 20,000 to 25,000 vehicles a year"
+  source: "AUDI AG / Scout Motors / Reuters"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Audi announced on 17 December 2026 that a planned investment of USD 800 million will expand the Scout Motors
+    production centre at Blythewood, South Carolina, to build a new Audi SUV developed specifically for North
+    American customers on a Scout Motors-developed body-on-frame platform with Audi quattro all-wheel drive, making
+    it a contract-manufacturing allocation into a plant still under construction rather than a new site; cited
+    specifics include up to 800 additional jobs, production scheduled around the turn of the decade, a site of
+    roughly 1,100 acres, about 445 hectares, on which Scout Motors is already investing more than USD 2 billion
+    with more than 4,000 jobs expected, Reuters reporting an addition of 1 million square feet of floor space and
+    an Audi volume of about 20,000 to 25,000 vehicles a year, Scout chief executive Scott Keogh having said in
+    November 2026 that the plant was about 85 percent complete with a USD 300 million supplier park still being
+    installed, customer deliveries of the Scout Terra and Traveler vehicles expected in 2028, the vehicle to be
+    sold through the Audi dealer network, the project stated as separate from Audi's USD 4 billion Georgia assembly
+    plant approved by the Volkswagen Group supervisory board on 16 December 2026, and no model name, platform
+    designation, model launch date, per-phase capital split, dimensional tolerance or quality acceptance basis
+    disclosed.
+  url: "https://www.audi.com/en/media-releases/audi-accelerates-us-growth-strategy-with-new-suv-to-be-built-in-south-carolina-18705"
+
+- date: "2026-12-17"
+  title: "Elbit Systems is awarded about USD 4.915 billion of German artillery missile contracts, including a USD 3.96 billion Diehl Defence order that carries a missile production line in Germany"
+  source: "Elbit Systems / Israel Ministry of Defense / Diehl Defence"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Elbit Systems announced on 17 December 2026 two contracts totalling approximately USD 4.915 billion, about EUR
+    4.490 billion, to deliver artillery surface-to-surface missiles to the Bundeswehr and establish a missile
+    production line in Germany, described by the company as the largest contract package in its history, with the
+    Israeli and German defence ministries reporting a signing ceremony in Koblenz; cited specifics include a first
+    contract of about USD 955 million awarded under a government-to-government agreement between the Israel
+    Ministry of Defense and the German Federal Ministry of Defence for training rockets and EXTRA precision-guided
+    missiles engaging targets at ranges up to 150 kilometres, performed over four years, a second contract of about
+    USD 3.96 billion awarded by Diehl Defence as the inaugural order under its framework agreement with the German
+    defence ministry for Joint-Training rockets tailored to German requirements and EXTRA missiles, performed over
+    ten years, all missiles intended for EuroPULS, the European adaptation of the Elbit PULS launcher, transfer of
+    production know-how and establishment of a local missile production capability in Germany named as a central
+    objective with Diehl Defence, Elbit Systems and Elbit Systems Deutschland together establishing the
+    manufacturing infrastructure and industrial capabilities, and no missile quantity, per-missile price, delivery
+    schedule, annual output rate, production line location, share of contract value allocated to the line or
+    dimensional acceptance basis disclosed.
+  url: "https://www.elbitsystems.com/news/elbit-systems-awarded-contracts-totaling-approximately-5-billion-supply-surface-surface"
+
+- date: "2026-12-17"
+  title: "Kim Long Motor opens a USD 130 million BYD-technology battery plant at Hue in Vietnam, rated at 3 GWh a year in phase one and 6 GWh with passenger-car lines in phase two"
+  source: "Kim Long Motor via TNGlobal / The Battery Magazine / Just Auto"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    Kim Long Motor opened a battery plant in the Chan May - Lang Co Economic Zone at Hue in central Vietnam on 17
+    December 2026 using BYD Battery technology, a USD 130 million project built in 11 months from a January 2026
+    start of construction and described by the company as the first time BYD Battery has partnered with an external
+    company to build a battery plant outside China; cited specifics include a phase one footprint of 4.4 hectares
+    with annual capacity of 3 GWh for module and pack assembly serving commercial vehicles including electric
+    trucks, buses, minibuses and vans, a phase two expansion of the site to 10 hectares adding passenger-car
+    battery lines and lifting total capacity to 6 GWh a year, lithium iron phosphate Blade cells in a cell-to-pack
+    arrangement stated to add 5 to 10 percent to driving range, an operating range of minus 35 to 65 degrees
+    Celsius, full charging in 18 minutes and a cell rating of up to 12,000 charge cycles, production lines and
+    processes following BYD Battery standards from module assembly and pack integration to testing and quality
+    validation, manufacturing execution, warehouse management and quality management systems with cleanroom and
+    temperature and humidity control at critical stages, first packs fitted to Kim Long-branded vehicles sold
+    domestically and exported to Thailand, the Philippines, Costa Rica and Myanmar, a stated localisation target of
+    90 percent and a planned vehicle control unit research and development institute at the site, and no cell
+    format, per-cell cost, line count, per-line output rate, phase two date, equipment supplier or customer offtake
+    volume disclosed.
+  url: "https://technode.global/2026/12/17/vietnams-kim-long-motor-opens-130m-battery-factory-with-byd-technology/"
+
+- date: "2026-12-16"
+  title: "Toyota Motor Manufacturing West Virginia starts sixth-generation hybrid transaxle output under a USD 541 million investment, hiring 80 people as the new line moves from 10,000 to a planned 40,000 units a month in 2027"
+  source: "Toyota USA Newsroom / The Herald-Dispatch / WV Gazette-Mail"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Toyota Motor Manufacturing West Virginia began production of the sixth-generation hybrid transaxle at its
+    Buffalo, Putnam County plant, announced by Toyota on 16 December 2026 and reported by local outlets on 17
+    December 2026, completing a USD 541 million investment announced in two parts in April 2025 and November 2025
+    and closing the plant's 30th year in the state; cited specifics include a transaxle that integrates the power
+    control unit and is stated to improve fuel efficiency by almost 10 percent over the previous generation, the
+    unit powering the Toyota Sienna and Lexus NX, a line launched about a month earlier with capacity for 10,000
+    units a month increasing to 40,000 units a month in 2027 by doubling the first line and adding a second, 80 new
+    positions being hired, the plant as Toyota's only North American site assembling hybrid transaxles and its only
+    combined engine and transmission plant in North America, cumulative site investment of USD 3.3 billion with a
+    workforce above 2,000 and more than 1.2 million engines, transmissions and transaxles produced in 2025, an
+    April 2025 commitment of USD 88 million for the transaxle line inside a USD 912 million package covering
+    hybrid-compatible four-cylinder engines and rear motor stators due to start production in 2027, and no
+    dimensional tolerance, internal quality acceptance basis, per-unit cost or supplier list disclosed.
+  url: "https://pressroom.toyota.com/toyota-west-virginia-powers-forward-with-sixth-generation-hybrid-transaxle/"
+
+- date: "2026-12-15"
+  title: "Single-frame Fourier transform fringe analysis measures gauge block length differences directly at 1.5 to 3.5 nanometre frame-to-frame standard deviation and 35 to 38 nanometre expanded uncertainty"
+  source: "Metrology (MDPI) 6(4) 99 (Tianprateep, Wongsaroj, Wannadelok, Palotaidamkerng)"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Metrology published on 15 December 2026 a method that recovers the length difference between two gauge blocks
+    wrung onto one auxiliary plate directly from a single carrier-fringe interferogram by Fourier transform, needing
+    one image per measurement and no phase shifter, making it a single-acquisition alternative to two-reading
+    comparator sequences rather than an incremental interferometer result; cited specifics include zero-phase
+    band-pass filtering followed by line fits over each face that give the step as the difference between the face
+    means with their common slope removed, derivation of the relation of that step to the ISO 3650 central-length
+    difference, simulations of 840 interferograms covering the full phase range giving a phase-retrieval
+    uncertainty of 2.5 nanometres, five gauge block pairs from 0.5 millimetres to 100 millimetres measured with a
+    Michelson interferometer at a standard deviation between frames of 1.5 to 3.5 nanometres, an expanded
+    uncertainty of 35 to 38 nanometres dominated by wringing and face flatness which the authors state remains
+    above the 0.02 micrometre target for comparator reference pairs, agreement with single-block reference values
+    from the National Institute of Metrology (Thailand) at absolute En of 0.82 or less with the integer order and
+    sign confirmed by those values, authors Montian Tianprateep, Jedsada Wongsaroj, Orapin Wannadelok and
+    Porncharoen Palotaidamkerng of Chulalongkorn University and the National Institute of Metrology (Thailand),
+    published as Metrology volume 6 issue 4 article 99 under DOI 10.3390/metrology6040099, and no temperature or
+    long-term drift study, no interlaboratory comparison and no on-machine implementation reported.
+  url: "https://www.mdpi.com/2673-8244/6/4/99"
+
+- date: "2026-12-14"
+  title: "Fraunhofer ISI finds Korean or Chinese manufacturers supplied cells for just under 95 percent of electric cars newly registered in Europe in 2025, with about 58 percent of those cells made in European plants"
+  source: "Fraunhofer ISI (Tim Wicke)"
+  sector: ev_manufacturing
+  kind: research
+  summary: >-
+    Fraunhofer ISI published on 14 December 2026 a Battery Update analysis by Tim Wicke of the origin of battery
+    cells in electric cars registered in Europe, finding that just under 95 percent of vehicles from 20 brands
+    belonging to nine automotive groups contained cells from Korean or Chinese manufacturers and that the planned
+    EU Industrial Accelerator Act would help European cell manufacturers only to a limited extent because it
+    targets where cells are made rather than the manufacturer's origin; cited specifics include a sample covering
+    about 1.8 million new registrations in 2025 or around 70 percent of the European electric car market, 57
+    percent of vehicles fitted with cells from LG Energy Solution, Samsung SDI and SK On and 37 percent with cells
+    from Chinese manufacturers including CATL, SVOLT and BYD, Japanese and European cell manufacturers at just
+    under 2 percent each, about 58 percent of vehicles running on cells produced in Europe but almost exclusively
+    in plants owned by Asian manufacturers, Volkswagen Group and Ford sourcing mainly Korean cells while
+    Stellantis, Volvo Cars with Polestar and Mercedes-Benz sourced mainly Chinese cells, Volkswagen the only one of
+    the nine groups with its own series cell production in Europe through PowerCo at Salzgitter since December
+    2025, Toyota sourcing almost all cells from its joint venture with Panasonic, an assumed cell plant assigned
+    to each model with the authors noting the assignment is not always certain because a brand may be supplied
+    from several plants, the draft Act tying public procurement and state support to a minimum number of main
+    components of EU origin set at three six months after entry into force including cells and at five after three
+    years with cathode material and the battery management system also mandatory, and no capacity by manufacturer
+    in gigawatt-hours, chemistry split, per-kilowatt-hour price or uncertainty range for the European production
+    share disclosed.
+  url: "https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/batterie-zellen-herkunft-industrial-accelerator-act-eu.html"
+
 - date: "2026-12-16"
   title: "Self-consistent SEM image-scale check on a 600 lines per millimetre holographic grating holds the instrument-reported scale within 0.4 percent across montage series without a certified reference standard"
   source: "Measurement Science and Technology (Kucharski, Jakubowicz) / IOP Publishing"
@@ -10793,18 +10959,6 @@
     787 output remains at eight per month, and first deliveries of the 737-7, 737-10,
     and 777-9 are anticipated in 2027.
   url: https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-First-Quarter-Results/default.aspx
-- date: '2026-04-21'
-  title: Hexagon launches QUINDOS 2026.1 with CMM Check 3.0 support, variable high-speed
-    scanning, and drivetrain analysis updates
-  source: Hexagon
-  sector: quality_software
-  kind: vendor_release
-  summary: Hexagon announced QUINDOS 2026.1 for special-geometry metrology, adding
-    full support for the CMM Check 3.0 machine-monitoring standard, simplified variable
-    high-speed scanning, rotary-table CAD programming, E57 point-cloud support, improved
-    mesh handling, and gear/drivetrain tools including Hirth serration runout, gear
-    tooth thickness visualization, and cylindrical worm tip relief evaluation.
-  url: https://hexagon.com/company/newsroom/press-releases/2026/hexagon-launches-quindos-2026-1-to-accelerate-inspection-workflows-and-enhance-metrology-performance
 - date: '2026-04-21'
   title: GE Aerospace Q1 2026 orders jump 87% to USD 23.0 billion as engine deliveries
     rise 43% and services backlog reaches USD 170 billion
