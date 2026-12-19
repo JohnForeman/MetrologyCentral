@@ -1,4 +1,156 @@
 ---
+- date: "2026-12-18"
+  title: "Volvo Cars, Geely Holding and Geely Auto form a joint venture to run the Ghent plant as a multi-brand hub, with Volvo selling 75 percent for a preliminary equity value of EUR 343 million and separately divesting Chengdu for RMB 1.428 billion"
+  source: "Volvo Car AB / Geely Auto / CnEVPost"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Volvo Car AB, Zhejiang Geely Holding Group and Geely Automobile Holdings announced on 18 December 2026
+    the formation of a joint venture to own and operate the Volvo Cars Gent plant in Ghent, Belgium, with
+    Volvo Cars intending to divest a 75 per cent stake in the plant for a preliminary equity value of EUR
+    343 million, about SEK 3.88 billion at the stated rate of 11.3052 SEK per EUR, making it a transfer of
+    control of an operating European assembly plant rather than a closure or a new site; cited specifics
+    include a joint venture owned after completion by Geely Holding at 40 per cent, Geely Auto at 35 per
+    cent and Volvo Cars at 25 per cent, the sale by SNEBE Holding B.V., an indirect Volvo Cars subsidiary,
+    of its shares in Volvo Car Belgium NV to Geely Holding and Geely Auto International Limited, operational
+    cash held by the plant transferring with it, proceeds earmarked to fund development of a new Volvo car
+    in a high-volume segment with Geely Auto Group to be manufactured at Ghent under contract manufacturing
+    arrangements, no material restructuring charges expected, closing expected in June 2027 subject to
+    approval at the Annual General Meeting 2027 and to regulatory and governmental approvals, the joint
+    venture expected to start operation from July 2027, the plant positioned as a multi-brand European
+    manufacturing hub building Volvo cars alongside products of other Geely Holding brands while retaining
+    direct access to a Belgian port, a separate agreement to divest the Chengdu plant to a Geely Auto
+    subsidiary for RMB 1.428 billion, about SEK 2.25 billion, with Volvo Cars continuing to build cars
+    there under contract manufacturing and recognising a restructuring provision of up to RMB 180 million
+    in the first quarter of 2027, the Taizhou and Daqing plants remaining with Volvo Car China, CnEVPost
+    reporting that Ghent produced 212,177 vehicles in 2025 against capacity of about 300,000, builds the
+    XC40, V60 and battery-electric models, employs about 6,300 people and began vehicle production in
+    1965, and no new model name, joint venture capacity figure, per-brand volume allocation, per-plant
+    investment split or dimensional acceptance basis disclosed.
+  url: "https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/"
+
+- date: "2026-12-18"
+  title: "Raytheon awards GM Defense a subcontract to fabricate Tomahawk cruise missile components, supporting the seven-year USD 22.9 billion Tomahawk production contract"
+  source: "RTX (Raytheon) / GM Defense"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Raytheon, an RTX business, announced on 18 December 2026 that it has awarded a subcontract to GM
+    Defense, a subsidiary of General Motors, to manufacture components for the Tomahawk cruise missile,
+    making it an automotive-derived manufacturer taking production work inside a constrained missile supply
+    chain rather than a new missile award; cited specifics include the subcontract supporting the
+    seven-year, USD 22.9 billion contract granted by the Department of War to accelerate Tomahawk
+    production, GM Defense fabricating precision-engineered components described as essential to the
+    weapon long-range strike capability, the award described as designed to expand and improve a critical
+    and constrained market, Raytheon president Phil Jasper stating that the company is improving how
+    products flow through the manufacturing floor to move with greater speed and citing GM Defense
+    manufacturing, quality control and scalable capacity as attributes for sustaining high-volume missile
+    production, GM Defense president and chief executive Steve duMont stating that GM Defense is
+    supporting new Raytheon investments in its design, engineering and manufacturing system with its own
+    advanced manufacturing capability, the collaboration stated as aligned with Department of War strategy
+    to decrease lead times and expand production throughput, and no subcontract value, component list,
+    quantity, production rate, site allocation, delivery schedule or quality acceptance basis disclosed.
+  url: "https://www.rtx.com/news/news-center/2026/12/18/rtxs-raytheon-awards-gm-defense-contract-for-tomahawk-components"
+
+- date: "2026-12-18"
+  title: "Air Force awards GE Aerospace a USD 44.8 million undefinitized ceiling to raise F110 production capacity and yield and remove single points of failure across the F-15EX engine lines"
+  source: "U.S. Department of War contract announcement (18 December 2026) via HigherGov"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 18 December 2026 records that General Electric
+    Aerospace of Cincinnati, Ohio, was awarded a USD 44,769,665 undefinitized contract ceiling for the
+    F-15EX engine production yield and supply chain resiliency surge, a scope that provides for
+    increasing production capacity, improving production yield and eliminating single points of failure
+    across the F110 engine lines, making it a production-system resilience award rather than an engine
+    purchase or a new design effort; cited specifics include work to be performed in Cincinnati with an
+    estimated completion date of 31 December 2028, award on a sole-source basis, USD 22,384,832 of
+    fiscal 2026 research, development, test and evaluation funds obligated at award, the Air Force Life
+    Cycle Management Center at Wright-Patterson Air Force Base as contracting activity under contract
+    FA8626-27-C-B003, final terms and price remaining to be negotiated because the contract is
+    undefinitized, each F-15EX using two F110-GE-129 engines according to Air Force engine procurement
+    documentation, the Air Force aircraft procurement justification listing a 42-month engine
+    manufacturing lead time, and no engine quantity, rate increase, yield target in percentage terms,
+    per-engine price or dimensional acceptance basis disclosed.
+  url: "https://www.highergov.com/news/ge-aerospace-wins-45-million-air-force-contract-t-6506035/"
+
+- date: "2026-12-18"
+  title: "Saab signs a contract amendment adding 16 Gripen E fighters for Brazil at approximately SEK 22.6 billion, raising the order to 52 aircraft with deliveries extending to 2036"
+  source: "Saab / Embraer"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Saab announced on 18 December 2026 a contract amendment for the Gripen Programme with the Brazilian
+    Federal Government, signed with the Ministry of Defense through the Aeronautics Command, COMAER,
+    adding 16 Gripen E aircraft at an order value of approximately SEK 22.6 billion, making it an
+    extension of fighter production volume rather than a new programme; cited specifics include the
+    original contract signed in 2014 covering development and production of 36 Gripen E/F aircraft
+    comprising 28 single-seat Gripen E and 8 two-seat Gripen F variants, the total raised to 52 aircraft
+    with deliveries extending until 2036, Embraer announcing on the same day the renewal of a Heads of
+    Agreement with Saab recording the intent to produce the 16 additional aircraft in Brazil, that
+    renewal building on an original Heads of Agreement signed at the Farnborough International Airshow
+    in July 2026 and setting the basis for a definitive agreement expected in the first quarter of 2027,
+    manufacture foreseen at the Embraer Gaviao Peixoto facility in Sao Paulo state, described as the only
+    Gripen final assembly line outside Sweden, and no production rate in aircraft per year, per-aircraft
+    price, first delivery date inside the 2036 horizon, work-share split or dimensional acceptance basis
+    disclosed.
+  url: "https://www.saab.com/newsroom/press-releases/2026/saab-signs-contract-amendment-for-gripen-for-brazil"
+
+- date: "2026-12-18"
+  title: "NeoVolta Power signs a binding 9 GWh battery pack supply agreement with SK Battery America for deliveries from 2028 to 2031 from its Georgia plant"
+  source: "NeoVolta (GlobeNewswire) / SK On"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    NeoVolta announced on 18 December 2026 that its majority-owned subsidiary NeoVolta Power LLC signed a
+    binding 9 gigawatt-hour battery pack supply agreement with SK Battery America, the United States
+    subsidiary of SK On, converting the non-binding framework announced in August 2026 into committed
+    multi-year purchase volumes for domestic battery energy storage system pack manufacture; cited
+    specifics include a delivery schedule beginning in 2028 and continuing through 2031, NeoVolta Power
+    manufacturing and supplying the packs from SK On United States-manufactured pouch cells, the
+    finished packs used in SK On energy storage projects, the agreement following a strategic cell
+    supply and battery pack manufacturing collaboration announced on 31 August 2026, NeoVolta chief
+    executive Ardes Johnson stating that the agreement reinforces the role of SK On as both supplier
+    and customer for the Georgia plant and supports a mission to reach more than 8 GWh of annual
+    production, company forward-looking statements referring to a planned pouch-format lithium iron
+    phosphate pack production line at the Pendergrass, Georgia facility, the disclosure recording a
+    customer right to terminate purchase orders for convenience and stating that committed volumes do
+    not represent recognised revenue, and no contract value, per-pack price, year-by-year volume
+    schedule, technical qualification date, line count or dimensional acceptance basis disclosed.
+  url: "https://www.globenewswire.com/news-release/2026/12/18/3424352/0/en/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on.html"
+
+- date: "2026-12-17"
+  title: "Full-field frequency reconstruction in wavelength-tuning Fizeau interferometry recovers large-aperture grating diffracted wavefronts that conventional phase extraction distorts, verified on a 600 millimetre grating"
+  source: "Optics Express (Shanghai Institute of Optics and Fine Mechanics, Chinese Academy of Sciences) / Optica Publishing Group"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Optics Express published on 17 December 2026 a method for testing the diffracted wavefront of
+    large-aperture pulse-compression gratings in the Littrow configuration on a wavelength-tunable
+    interferometer, where the cavity length varies across the aperture and high diffraction efficiency
+    generates multi-beam harmonics, making it a quantified treatment of systematic error in shop
+    acceptance testing rather than an incremental interferometer result; cited specifics include a
+    system model showing a dual failure mechanism in which the linearly varying in-plane cavity length
+    causes a full-field modulation frequency mismatch while harmonics overlap the fundamental band, a
+    phase demodulation method that reconstructs the full-field frequency distribution from the
+    characteristic frequencies of three non-collinear monitor points so both error sources are rejected
+    in principle, simulations showing the 4-step, 5-step and 13-step phase-shifting algorithms and
+    Fourier-transform phase-shifting interferometry accumulating systematic wavefront and gradient
+    errors that grow with grating aperture, cavity length, groove density and diffraction efficiency
+    and reaching phase reversal and unwrapping failure beyond the first zero of the main lobe, the
+    proposed method holding accuracy close to the ideal planar wavefront across every swept
+    configuration, a measurement on a 600 millimetre grating using a 64-frame sequence in which the
+    four methods differed by less than 10 nanometres in PV and less than 2 nanometres in RMS while the
+    conventional algorithms produced a parasitic elevated region in the gradient magnitude map at the
+    end farthest from the reference surface, acceptance metrics including gradient root mean square,
+    context figures of 660 millimetre by 1410 millimetre compressor gratings for 100 petawatt class
+    lasers, diffraction efficiencies above 90 percent at the Littrow angle and a required diffracted
+    wavefront RMS better than 10 nanometres, work by the Shanghai Institute of Optics and Fine
+    Mechanics of the Chinese Academy of Sciences, published as Optics Express volume 34 issue 26 article
+    50069, and no uncertainty budget against a traceable reference, no absolute wavefront truth in the
+    experiment and no comparison on a second interferometer reported.
+  url: "https://opg.optica.org/oe/abstract.cfm?uri=oe-34-26-50069"
+
 - date: "2026-12-17"
   title: "Hexagon releases QUINDOS 2026.2 with a CadRevision prototype that flags measurement program lines affected by CAD changes, revised safety visualisation and gear root-scan tools"
   source: "Hexagon Manufacturing Intelligence / Metrology News / engineering.com"
