@@ -1,5 +1,81 @@
 ---
 - date: "2026-12-18"
+  title: "L3Harris breaks ground on the Virginia Advanced Propulsion Facilities, a more than USD 1 billion solid rocket motor expansion that triples its Orange County campus by about 800,000 square feet with roughly 60 new production facilities"
+  source: "L3Harris Technologies / Defense News / The Defense Post"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    L3Harris Technologies broke ground on 18 December 2026 on the Virginia Advanced Propulsion Facilities at its Orange
+    County, Virginia site, a more than USD 1 billion expansion the company states will triple the campus by about
+    800,000 square feet and create more than 350 jobs, making it a dated construction start on a solid rocket motor
+    capacity programme announced in April 2026 rather than a new order; cited specifics include approximately 60 new
+    production facilities covering final assembly, mixing, grinding, testing and material storage, an existing site of
+    256,000 square feet of manufacturing space that the company describes as its Center of Excellence for propellant
+    research and for small- to medium-sized solid rocket motor production and that also manufactures divert and attitude
+    control systems for missile interceptors, an investment stated as more than USD 1 billion in the company release
+    against USD 1.2 billion cited by a Virginia senator and USD 1.27 billion by the Orange County Board of Supervisors
+    chair, more than 350 jobs in the release against an additional 250 positions reported separately, about 80 new
+    facilities and more than 1 million square feet of added propulsion manufacturing space across Alabama, Arkansas,
+    California and Virginia described as intended to let the company double, triple and quadruple propulsion output, a
+    new Javelin propulsion facility opened at the same site that L3Harris states will nearly double Javelin production
+    capacity and cut energetic manufacturing time by about half using a modular factory design, robotic flex cells and
+    automated progressive motor casting, USD 216.3 million of Defense Production Act Title III funding under a 2023
+    cooperative agreement covering Javelin, Stinger and the Guided Multiple Launch Rocket System, Javelin energetic
+    manufacturing moving from Camden, Arkansas to Virginia with parallel lines running at both sites through the
+    transition, company officials telling Defense News the Javelin facility will turn out one motor every 14 minutes once
+    fully running in the first half of 2027, high-volume Javelin output expected in the first quarter of 2027 following
+    verification, validation and customer qualification, and no motor output rate in the company release, per-facility
+    cost, construction completion date, qualification lot size or dimensional acceptance basis disclosed.
+  url: "https://www.l3harris.com/newsroom/press-release/2026/12/l3harris-breaks-ground-1-billion-virginia-expansion"
+
+- date: "2026-12-18"
+  title: "Samsung SDI opens bidding for about 90 integrated notching and stacking machines worth about KRW 300 billion for its Synergy Cells plant in New Carlisle, Indiana, against a USD 3.5 billion project"
+  source: "The Elec (via EastAsiaBrief) / CleanRoom Insight"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    The Elec reported on 18 December 2026, citing industry sources, that Samsung SDI opened bidding briefings for cell
+    assembly equipment at Synergy Cells, its wholly owned battery plant under construction at New Carlisle, Indiana,
+    making it the first major production-equipment procurement for a site whose investment was resumed after a suspension
+    of about two years rather than a capacity announcement; cited specifics include roughly 90 units of integrated
+    notching and stacking equipment with an estimated value of KRW 300 billion, about USD 215 million, described as
+    approximately 6 percent of the planned capital outlay for the plant, competition between PhilEnergy, in which Samsung
+    SDI is the second-largest shareholder and which took KRW 157.3 billion of assembly equipment orders in 2026 for the
+    StarPlus Energy plant at Kokomo, and TW, formerly Woowon Technology, foundation work largely complete with dry room
+    installation under way, dry rooms stated to hold relative humidity below 1 percent, a product plan of prismatic
+    lithium iron phosphate cells for grid-scale energy storage with no initial schedule for passenger vehicle packs,
+    conversion of the site to wholly owned operation after Samsung SDI acquired the General Motors equity interest in
+    August 2026, technical evaluation at the Giheung research and development centre in the final week of December 2026
+    with supply contracts to be awarded in stages from the first quarter of 2027, total project investment of about USD
+    3.5 billion, or KRW 4.7 trillion, group capital spending rising from KRW 3.3 trillion in 2026 to about KRW 4
+    trillion in 2027, and no vendor allocation, award date, line count, per-line output rate, cell dimensions or
+    dimensional acceptance basis disclosed.
+  url: "https://eastasiabrief.com/batteries-ev/samsung-sdi-tenders-215-million-tool-order-indiana-plant-2449"
+
+- date: "2026-12-16"
+  title: "BMW Group Plant Debrecen builds its 100,000th iX3, the second 50,000 in under five months, with the plant on three shifts and an annual capacity reported at about 150,000 vehicles"
+  source: "BMW Group / BMWBLOG / The Budapest Times"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    BMW Group announced on 16 December 2026 that Plant Debrecen in Hungary produced its 100,000th BMW iX3, a vehicle the
+    company describes as the first series-produced model of the Neue Klasse and the milestone as the fastest production
+    ramp-up in BMW Group history, making it a quantified output datum on a new plant rather than a model announcement;
+    cited specifics include series production starting in late October 2025 according to BMWBLOG, the 50,000th iX3
+    announced in July 2026 about nine months after the start and the second 50,000 built in under five months, a second
+    shift added in February 2026 and a third shift introduced ahead of schedule in September 2026 putting the plant on
+    24-hour operation, annual capacity reported by Hungarian outlets at about 150,000 vehicles with a line rate put at
+    about one car every 90 seconds, a workforce that grew from more than 2,000 at start of production to more than
+    5,000, series production of the fully electric iX4 begun at the plant in November 2026, high-voltage battery assembly
+    integrated on site, a photovoltaic installation covering more than 50 hectares and fossil-fuel-free operation under
+    normal conditions, more than EUR 2 billion stated by BMW as invested in the site against higher totals cited in
+    German and Hungarian reports, attendance by Hungarian Prime Minister Peter Magyar and economy and energy minister
+    Istvan Kapitany, a company statement dating the milestone to less than one year after the start of series production
+    alongside its own late-October 2025 series start, and no line rate by shift, per-model volume split, supplier count
+    or dimensional acceptance basis in the release.
+  url: "https://newsroom.bmwgroup.com/global/bmw-group-plant-debrecen-produced-the-100000th-bmw-ix3/"
+
+- date: "2026-12-18"
   title: "Volvo Cars, Geely Holding and Geely Auto form a joint venture to run the Ghent plant as a multi-brand hub, with Volvo selling 75 percent for a preliminary equity value of EUR 343 million and separately divesting Chengdu for RMB 1.428 billion"
   source: "Volvo Car AB / Geely Auto / CnEVPost"
   sector: auto_manufacturing
