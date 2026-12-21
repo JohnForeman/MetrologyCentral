@@ -1,4 +1,123 @@
 ---
+- date: "2026-12-21"
+  title: "U.S. manufacturing technology orders fall 14.9 percent to USD 855.1 million in October from September's IMTS-driven record, still 54.0 percent above October 2025 as 2026 bookings reach USD 6.63 billion"
+  source: "Metrology News / AMT - The Association For Manufacturing Technology"
+  sector: quality_software
+  kind: industry_news
+  summary: >-
+    AMT's U.S. Manufacturing Technology Orders report, reported by Metrology News on 21 December 2026, records new
+    orders of metal-cutting and metal-forming machinery totalling USD 855.1 million in October 2026, making it the
+    first monthly reading after September's IMTS-driven record and a near-record month in its own right; cited
+    specifics include a decline of 14.9 percent from September 2026 against the more than 20 percent September to
+    October drop AMT describes as typical in the month after an IMTS, an increase of 54.0 percent on October 2025,
+    USD 6.63 billion of orders in the first ten months of 2026, 46.3 percent above the same period of 2025, an AMT
+    statement that October would have set a new monthly record had September not passed USD 1 billion at USD
+    1,007.3 million, commercial and service industry machinery orders rising by nearly six times to their highest
+    level since August 2025, computer, peripheral equipment and components orders surpassing the aerospace sector
+    that AMT describes as a reliably strong source of machinery investment, construction machinery orders at their
+    highest level since December 2005, AI infrastructure build-out named as the likely driver in the computer and
+    commercial machinery categories, and no unit count, regional breakdown, average order value or sector-level
+    dollar figure beyond the categories named disclosed in the cited report.
+  url: "https://metrology.news/us-manufacturing-technology-orders-surge-46-in-first-ten-months-of-2026/"
+
+- date: "2026-12-18"
+  title: "UK car production falls 17.4 percent to 52,176 in November, the lowest November total since 1952, after a two-week Mini Oxford shutdown for parts shortages"
+  source: "Society of Motor Manufacturers and Traders (SMMT) / The Guardian"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    The Society of Motor Manufacturers and Traders reported on 18 December 2026 that UK car output fell 17.4
+    percent year on year in November to 52,176 vehicles, the lowest November total since 1952, and that total
+    vehicle production including commercial vehicles fell 16.1 percent to 55,369, ending three consecutive months
+    of growth; cited specifics include a two-week shutdown at BMW's Mini plant in Oxford over shortages of key
+    components, the 1952 low attributed by SMMT to steel shortages during the Korean war, domestic-market car
+    output down 33.5 percent against a 12.6 percent fall in export output, exports at 81.4 percent of cars built
+    against 76.8 percent a year earlier, exports to the European Union down 13.4 percent, to the United States
+    down 8.8 percent and to Turkey down 10.9 percent, electrified car output down 4.1 percent while its share of
+    total output rose to 46.9 percent, the highest since September 2025, 684,047 cars and commercial vehicles
+    built in the first eleven months of 2026, 3.6 percent below the same period of 2025, SMMT chief executive
+    Mike Hawes calling for reform of the zero-emission vehicle mandate before the sales target rises from 33 to
+    38 percent in January 2027 and warning of a potential 10 percent tariff on electric and hybrid cars traded
+    with the EU under tighter rules of origin, and no plant-level output, model split, line rate or dimensional
+    acceptance basis disclosed.
+  url: "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952"
+
+- date: "2026-12-18"
+  title: "Stellantis to pause production at 19 of its 45 assembly plants in the first quarter of 2027, more than 40 percent of the network, according to a Le Monde tally"
+  source: "Le Monde (Matthieu Pechberty) via BFM Business / Le Figaro (AFP) / Inovev"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Le Monde published on 18 December 2026 a tally by Matthieu Pechberty finding that Stellantis will multiply
+    production stoppages across 19 of its 45 assembly plants during the first quarter of 2027, more than 40
+    percent of its vehicle assembly sites, spanning France, Italy, Spain, the United States, Canada and Mexico,
+    extending the nine North American plants the company confirmed on 14 December into a group-wide picture;
+    cited specifics include three-week stops at Sochaux, which builds the Peugeot 3008 and 5008, and Mulhouse,
+    which builds the 308 and 408, dated from 18 December by BFM Business and given as 19 December to 10 January
+    and 19 December to 11 January respectively in other summaries of the Le Monde report, the Citroen plant at
+    Rennes idle until about 18 January, Poissy down for ten days from Christmas Eve, roughly 8,000 assembly
+    workers across the four French sites, 105 days of production lost across those sites in three months after
+    stoppages in late October, the Sochaux night shift ending in early January with about 500 jobs at stake per Le
+    Monde and a half shift per AFP, Melfi in Italy down from 21 December 2026 to 10 February 2027 or about seven
+    weeks with output under 60,000 vehicles in 2026 against an initial target of 150,000 to 200,000 a year and
+    utilisation at 11 percent of its best year since 2015 according to the consultancy Inovev, Mulhouse at 28
+    percent on the same measure with no new models before 2028, Mirafiori moving to one shift in January with 330
+    temporary contracts not renewed, Vigo in Spain facing up to three months of short-time working, a Stellantis
+    spokesperson describing voluntary measures to adapt enlarged Europe production to market demand and reduce
+    inventories alongside cited parts supply difficulties, the shares down 72 percent since January and the group
+    formally denying capital increase rumours after a Bloomberg report that payments to at least four suppliers
+    were delayed, and no company-confirmed plant calendar, total number of workers affected, per-plant volume loss
+    or restart condition disclosed.
+  url: "https://www.bfmtv.com/economie/entreprises/industries/105-jours-de-production-perdus-en-trois-mois-rien-qu-en-france-stellantis-va-multiplier-les-arrets-de-production-dans-plus-de-40-de-ses-usines-dans-le-monde_AV-202612180555.html"
+
+- date: "2026-12-18"
+  title: "TOTE Services names Fincantieri Marine Group lead shipyard for the Landing Ship Medium programme with about USD 1.2 billion for four vessels and options for three more"
+  source: "Breaking Defense / Fincantieri Marine Group / TOTE Services"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Breaking Defense reported on 18 December 2026 that TOTE Services, the vessel construction manager for the
+    Navy and Marine Corps Landing Ship Medium programme, selected Fincantieri Marine Group as lead shipyard and
+    awarded it a contract worth about USD 1.2 billion for at least four vessels, making it a production-baseline
+    assignment on a 35-ship programme rather than a first hull award; cited specifics include options for three
+    further vessels that the Defense Post reports would take the total above USD 2 billion, four hulls to be
+    built at Fincantieri's Wisconsin yards with Marinette Marine building the first ship and holding the lead
+    yard role covering finalisation of the production design, procurement support and the fleet-wide test
+    programme, work also running through Fincantieri Bay Shipbuilding at Sturgeon Bay and Fincantieri ACE Marine
+    at Green Bay, construction expected to begin in spring 2027 once the production design is finalised, first
+    delivery scheduled for 2030, 35 vessels sought in total with several yards involved, Fincantieri the second
+    yard selected after TOTE picked Hanwha Defense USA in October 2026 for a USD 269 million award at its
+    Philadelphia yard and TOTE stating it is also in talks with Bollinger Shipyards, a non-developmental design
+    based on Damen's LST-100 at about 100 metres carrying up to 500 metric tons of cargo or more than 200
+    personnel, TOTE holding a USD 2.2 billion vessel construction manager contract awarded in July 2026,
+    Fincantieri having won a long-lead materials contract for the programme in April 2026, Fincantieri Marine
+    Group chief executive George Moutafis describing the lead yard role, and no per-vessel price, annual output
+    rate, second-yard delivery schedule or dimensional acceptance basis disclosed.
+  url: "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program/"
+
+- date: "2026-12-18"
+  title: "Mirror-based real-virtual stereo calibration of cameras with non-overlapping fields of view holds cross-view corner-point RMSE to 0.040 mm, 35.5 percent below hand-eye calibration"
+  source: "Measurement Science and Technology (Cheng, Zeng, Liu et al.) / IOP Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Measurement Science and Technology published online on 18 December 2026 as an accepted manuscript a
+    plane-mirror calibration method for stereo cameras whose fields of view do not overlap, a configuration the
+    authors describe as arising in large-workpiece inspection, automotive assembly positioning and rail-transit
+    measurement, making it a quantified treatment of cross-view geometric constraints rather than an incremental
+    hand-eye calibration procedure; cited specifics include mapping of mirror-image feature points to equivalent
+    virtual image points to construct two real-virtual stereo systems, extrinsics from those two calibrations
+    used as initial estimates, corresponding three-dimensional calibration points transformed into a common
+    coordinate frame with their coordinate differences used as residuals in a Cauchy-loss-based robust
+    optimisation of both extrinsic sets, recovery of the extrinsics between the two real cameras through the
+    shared virtual camera coordinate frame as an intermediate reference, a physical experiment in which
+    cross-view corner-point distance measurement with the estimated extrinsics gave a root-mean-square error of
+    0.040 millimetres against 0.062 millimetres for a hand-eye calibration method, or 35.5 percent lower, and no
+    uncertainty budget against a traceable length standard, no stated working volume or standoff distance, no
+    thermal or stability study and no comparison against a third calibration approach disclosed in the abstract.
+  url: "https://iopscience.iop.org/article/10.1088/1361-6501/aed0d0"
+
+
 - date: "2026-12-18"
   title: "L3Harris breaks ground on the Virginia Advanced Propulsion Facilities, a more than USD 1 billion solid rocket motor expansion that triples its Orange County campus by about 800,000 square feet with roughly 60 new production facilities"
   source: "L3Harris Technologies / Defense News / The Defense Post"
