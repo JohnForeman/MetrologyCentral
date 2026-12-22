@@ -1,4 +1,98 @@
 ---
+- date: "2026-12-22"
+  title: "HAVAL opens an automatic transmission plant in the Uzlovaya industrial park in Russia's Tula region rated at more than 180,000 units a year with 86 percent assembly automation"
+  source: "AK&M (citing Russia's Ministry of Industry and Trade)"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Russia's Ministry of Industry and Trade announced, reported by AK&M on 22 December 2026, that HAVAL has opened a
+    full-cycle automatic transmission plant in the Uzlovaya industrial park in the Tula region, making it a localisation
+    step for Great Wall Motor rather than new vehicle assembly capacity; cited specifics include a 35,000 square metre
+    plant covering component processing through assembly of finished automatic transmissions, capacity of more than
+    180,000 products a year, about 500 new jobs, assembly automation reaching 86 percent, the plant becoming part of a
+    larger HAVAL automotive components complex of about 130,000 square metres scheduled for completion in 2027, and the
+    Russian HAVAL plant described as the first full-cycle Great Wall Motor production facility outside China; no
+    investment value, transmission model designation, torque class or per-unit acceptance basis disclosed.
+  url: "https://www.akm.ru/eng/news/haval-has-opened-an-automatic-transmission-plant-in-the-tula-region/"
+
+- date: "2026-12-21"
+  title: "Confidence-guided stripe centre recovery holds light-plane fitting RMSE to 0.0253 to 0.0314 mm across five multi-line structured light calibration experiments"
+  source: "Applied Optics (Gao, Zhong, Ge et al.) / Optica Publishing Group"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Applied Optics published on 21 December 2026 a method for reliable laser stripe centre generation and light plane
+    calibration in binocular multi-line structured light systems, making it a published calibration method with stated
+    errors rather than a hardware release; cited specifics include global spatial constraints across multiple laser
+    stripes combined with prior information on centre position for dynamic stripe centre localisation, confidence
+    assessment with hierarchical recovery of anomalous stripe centres to handle stripe matching ambiguity, overexposure,
+    weak reflection and stripe centre displacement, a light plane fitting root mean square error of 0.0253 to 0.0314 mm
+    across five independent calibration experiments, mean absolute errors of 0.0163 mm in step height on a 10 mm
+    standard gauge block and 0.0503 mm in sphere diameter on a 50 mm standard sphere, publication in Applied Optics
+    volume 66 issue 1 pages 228 to 237 with a print issue dated 1 January 2027, received 16 September 2026 and accepted
+    7 December 2026, and authors from Anhui Jianzhu University, Hefei University of Technology and Anhui University of
+    Science and Technology; no traceable length-standard uncertainty budget, working volume, standoff distance, sensor
+    specification or comparison against competing stripe centre extractors disclosed in the abstract.
+  url: "https://opg.optica.org/ao/abstract.cfm?URI=ao-66-1-228"
+
+- date: "2026-12-21"
+  title: "Australia names Avalon in Victoria as the preferred site for an Australian Weapons Manufacturing Complex with Lockheed Martin Australia under a 2026 GWEO Plan carrying up to AUD 36 billion"
+  source: "Australian Minister for Defence / Lockheed Martin Australia"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    The Australian Government released the 2026 Australian Guided Weapons and Explosive Ordnance Plan on 21 December
+    2026 and named Avalon in Victoria as the preferred location for a new Australian Weapons Manufacturing Complex to
+    be established with Lockheed Martin Australia, making it a site-selection milestone on a facility announced in
+    October 2024 rather than a new programme; cited specifics include up to AUD 36 billion for the guided weapons and
+    explosive ordnance enterprise, a final site decision subject to detailed site assessments by Lockheed Martin
+    Australia and negotiation of a value-for-money commercial model, plans for the complex to be established by the end
+    of the decade as a flexible and scalable factory able to manufacture Guided Multiple Launch Rocket Systems,
+    Precision Strike Missile and hypersonic missiles, roughly 70 specialised manufacturing jobs in the Greater Geelong
+    region, a Lockheed Martin Australia evaluation covering more than 14 sites across 11 regions, options to accelerate
+    domestic Precision Strike Missile production by up to four years with production potentially from 2028 at Port
+    Wakefield in South Australia, a new cooperative program with the United States for advanced lightweight torpedoes
+    with maintenance capability in Western Australia, up to AUD 1 billion for hypersonics, more than AUD 700 million
+    for the defence industrial base and supply chains, a 2024 plan baseline of up to 4,000 GMLRS a year from 2029, and
+    no production rate, unit price, construction start date or acceptance basis disclosed.
+  url: "https://www.minister.defence.gov.au/media-releases/2026-12-21/albanese-government-boosts-domestic-missile-manufacturing-air-defence"
+
+- date: "2026-12-21"
+  title: "Army adds four NASAMS fire units for Egypt to Raytheon's Kuwait contract as a USD 692.4 million undefinitized modification with the full amount obligated at award"
+  source: "U.S. Department of War contract announcement (21 December 2026)"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 21 December 2026 records that Raytheon Co. of Tewksbury,
+    Massachusetts, was awarded a USD 692,424,194 firm-fixed-price undefinitized modification (P00001) to contract
+    W31P4Q-26-C-0008 to procure four National Advanced Surface-to-Air Missile Systems fire units for Egypt, making it a
+    production order under the Egyptian foreign military sale rather than a new programme; cited specifics include one
+    bid solicited and one received, work to be performed in Tewksbury, Massachusetts, with an estimated completion date
+    of 31 January 2031, USD 692,424,194 of fiscal 2027 Foreign Military Sales (Egypt) funds obligated at the time of
+    the award, Army Contracting Command at Redstone Arsenal, Alabama, as contracting activity, a base contract awarded
+    to Raytheon on 26 May 2026 for Kuwaiti NASAMS fire units at USD 1,020,659,819 running to 26 May 2031, a State
+    Department approval announced on 24 July 2025 of a possible sale to Egypt valued at up to USD 4.67 billion that
+    included four Sentinel radars, AMRAAM-ER and AIM-120C-8 and AIM-9X Block II missiles, and no delivery schedule, unit
+    price, missile quantity or equipment itemisation disclosed in the 21 December announcement.
+  url: "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/"
+
+- date: "2026-12-21"
+  title: "Lyten signs a definitive agreement to acquire the Northvolt Drei assets at Heide in Germany including 110 hectares of land and plans a mixed industrial hub with more than 1,000 jobs"
+  source: "Lyten / Automotive World"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Lyten announced on 21 December 2026 a definitive agreement to acquire the Northvolt Drei assets at Heide in
+    Schleswig-Holstein including the 110-hectare site and neighbouring land, making it a transfer of an idled German
+    battery gigafactory site rather than a new plant; cited specifics include plans for an industrial hub combining
+    battery systems for mobility, energy storage and autonomous systems with other manufacturing and an AI data centre,
+    terms negotiated with state development bank KfW and regional and federal governments not disclosed, German foreign
+    investment clearance granted, an expected close by mid-2027 subject to final conditions, more than 1,000 jobs
+    foreseen, Northvolt Drei staff whose salaries Lyten has funded since July due to join its new German subsidiary at
+    closing, initial power upgrades paid for and additional grid connection capacity secured, and no cell capacity,
+    capital cost, production start date or cell qualification basis disclosed.
+  url: "https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/"
+
 - date: "2026-12-21"
   title: "U.S. manufacturing technology orders fall 14.9 percent to USD 855.1 million in October from September's IMTS-driven record, still 54.0 percent above October 2025 as 2026 bookings reach USD 6.63 billion"
   source: "Metrology News / AMT - The Association For Manufacturing Technology"
