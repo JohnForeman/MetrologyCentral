@@ -1,5 +1,90 @@
 ---
 - date: "2026-12-22"
+  title: "Nio and CATL extend strategic cooperation with 46-series large cylindrical cells named the next-phase focus alongside battery swapping and long-life cell technology"
+  source: "CnEVPost / Nio / CATL"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    CnEVPost reported on 22 December 2026 that Nio and CATL held a signing ceremony that day to deepen their
+    strategic cooperation, naming large cylindrical batteries as the next-stage focus and making it a joint
+    development and supply relationship rather than a disclosed volume contract; cited specifics include three
+    cooperation areas covering large cylindrical batteries, battery swapping and long-life battery technology, joint
+    work across development, validation, adoption and mass production supply, collaborative work on cell design,
+    thermal management and safety, battery management systems and system integration, Nio founder and chief
+    executive William Li stating on the 1 December 2026 third-quarter earnings call that the company uses 46-series
+    large cylindrical cells for its ternary batteries, volume production phasing in from the fourth quarter of 2027
+    with a target of replacing all ternary batteries by 2028, standardisation claimed to reduce total ternary pack
+    cost by more than 10 percent and in-house packs to save 2,000 to 3,000 yuan per pack, a long-life battery goal
+    of 85 percent state of health after 15 years of use, 4,424 cumulative battery swap stations deployed in China as
+    of 22 December, attendance by Nio chief financial officer and Nio Power head Stanley Qu, CATL chairman Robin
+    Zeng and CATL co-president Yang Jun, and a prior five-year comprehensive agreement signed in Hefei in January
+    2026; no cell dimensions, chemistry, supply volume, start-of-delivery date, price or investment figure disclosed.
+  url: "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/"
+
+- date: "2026-12-22"
+  title: "POSCO Future M ships Korea's first mass-produced LFP cathode material from Pohang for North American ESS cells under an October supply contract"
+  source: "The Elec / Seoul Economic Daily / POSCO Future M"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    The Elec reported on 22 December 2026 that POSCO Future M shipped mass-produced lithium iron phosphate (LFP)
+    cathode material for energy storage systems from its Pohang cathode plant, described as Korea's first
+    mass-produced LFP cathode shipment; cited specifics include third-generation high-density LFP cathode material
+    offering higher energy density than previous generations, output made by converting an existing ternary cathode
+    production line rather than new capacity, a medium- to long-term supply agreement signed with a South Korean
+    battery manufacturer in October 2026, use of the material in batteries for North American energy storage
+    systems, supply contracts or supply agreements for LFP cathode material with all three major South Korean battery
+    makers reached during 2026 with large-scale supply to the remaining two planned for early 2027, further
+    ternary-to-LFP line conversions planned to meet demand for non-Chinese material under U.S. prohibited foreign
+    entity rules, a joint venture plant with C&P New Material Technology in Pohang due for completion in 2027,
+    fourth-generation LFP cathode technology for electric vehicles developed with commercial mass production
+    targeted for 2028 and fifth-generation product technology planned, and Seoul Economic Daily reporting that the
+    October customer is Samsung SDI under a KRW 6 trillion supply contract; POSCO Future M did not name the customer
+    and disclosed no shipment tonnage, line capacity, price or cathode specification.
+  url: "https://www.thelec.net/news/articleView.html?idxno=16699"
+
+- date: "2026-12-22"
+  title: "Korea Aerospace Industries signs a 233.9 billion won Boeing contract to supply 24 types of B787 wing-to-engine attachment components over six years to 2033"
+  source: "Yonhap / Korea Aerospace Industries"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    Yonhap reported on 22 December 2026 that Korea Aerospace Industries said it signed a 233.9 billion won
+    (USD 175 million) contract to supply engine components to Boeing, making it a renewal and extension of an
+    existing commercial aerostructures work package rather than a new programme; cited specifics include a six-year
+    term running through 2033 covering 24 types of critical wing-to-engine attachment components for the B787
+    passenger jet, a prior five-year contract for the same components running through 2027 that the new award
+    extends, exports of military aircraft including the FA-50 light combat aircraft and commercial aircraft
+    components accounting for 52 percent of KAI revenue in the January to September period, sales rising 49 percent
+    to 3.32 trillion won in the first nine months from 2.22 trillion won a year earlier, and the award confirmed in a
+    KAI press release; no part numbers, material grades, dimensional tolerances, machining or inspection
+    requirements, production site or delivery rate disclosed.
+  url: "https://en.yna.co.kr/view/AEN20261222005100320"
+
+- date: "2026-12-22"
+  title: "Nearfield Instruments and IBM sign a joint development agreement to build non-destructive in-line 3D metrology for IBM's 0.7 nm nanostack transistor architecture"
+  source: "Nearfield Instruments / IBM / Metrology News"
+  sector: scientific_metrology
+  kind: press_release
+  summary: >-
+    Nearfield Instruments announced on 17 December 2026, reported by Metrology News on 22 December 2026, a joint
+    development agreement with IBM to develop metrology for IBM's nanostack architecture, described as the industry's
+    first known 3D transistor design in which n-type and p-type transistors are stacked vertically instead of placed
+    side by side; cited specifics include use of Nearfield's QUADRA and ULSA in-line atomic force microscopes at up
+    to 100 times the throughput of traditional single-probe atomic force microscopes without damaging the wafer,
+    collaboration on IBM's sub-1 nanometre 7 angstrom (0.7 nm) node and beyond at Albany, New York, target
+    applications in measuring 3D features produced by High-NA EUV lithography and the nano-scale characteristics
+    hidden inside the 3D stack without destructive cross-sections, yield-determining quantities named as the
+    flatness of the ultra-thin bonding layer, the shape of each stacked sheet and the alignment between layers,
+    IBM Research describing dielectric bonding layers potentially only 20 to 30 nanometres thick and detection of
+    voids and particles in them as essential to reliability and manufacturing yield, an IBM plan to release an early
+    research process design kit in the first quarter of 2027, quotations from Nearfield chief executive Hamed
+    Sadeghian and IBM vice-president of silicon technology research and development Huiming Bu, and an IBM Research
+    blog of 8 December 2026 restating the agreement; no measurement uncertainty specification, throughput in wafers
+    per hour, sensitivity limit, development milestone schedule or commercial release date disclosed.
+  url: "https://www.nearfieldinstruments.com/portfolio/nearfield-instruments-and-ibm-sign-collaboration-agreement-to-advance-3d-metrology-for-ibms-nanostack-chip-architecture-to-accelerate-the-industrys-semiconductor-roadmap/"
+
+- date: "2026-12-22"
   title: "HAVAL opens an automatic transmission plant in the Uzlovaya industrial park in Russia's Tula region rated at more than 180,000 units a year with 86 percent assembly automation"
   source: "AK&M (citing Russia's Ministry of Industry and Trade)"
   sector: auto_manufacturing
@@ -14,6 +99,49 @@
     Russian HAVAL plant described as the first full-cycle Great Wall Motor production facility outside China; no
     investment value, transmission model designation, torque class or per-unit acceptance basis disclosed.
   url: "https://www.akm.ru/eng/news/haval-has-opened-an-automatic-transmission-plant-in-the-tula-region/"
+
+- date: "2026-12-21"
+  title: "AM/NS India commissions its Hazira Automotive Steel Complex with 2 million tonnes of PLTCM capacity and AHSS grades to 1,180 MPa, and plans a 500,000 tonne Sanand service centre"
+  source: "AM/NS India (ArcelorMittal Nippon Steel India)"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    ArcelorMittal Nippon Steel India announced on 21 December 2026 the commissioning of an integrated Automotive
+    Steel Complex at Hazira in Gujarat, bringing together cold rolling, annealing and coating facilities commissioned
+    in phases between 2024 and 2026 rather than a single new line; cited specifics include a Pickling Line and
+    Tandem Cold Mill with annual capacity of 2 million tonnes, capability to manufacture Advanced High-Strength
+    Steel grades with tensile strength up to 1,180 MPa alongside galvanised, galvannealed and press-hardened grades,
+    the company describing itself as the only Indian producer with a modern Continuous Galvanising Line able to make
+    AHSS up to 1,180 MPa since 2025, target applications in structural components such as B-pillars and door impact
+    beams in electric and conventional vehicles, a planned automotive Steel Service Centre at Sanand in Gujarat with
+    annual processing capacity of 500,000 tonnes complementing existing centres in Pune, Chennai and the National
+    Capital Region, a quotation from director and vice-president of sales and marketing Ranjan Dhar on import
+    substitution and earlier customer involvement, and a company release of 30 April 2026 recording inauguration of
+    the PLTCM within a INR 60,000 crore Hazira expansion; no acceptance criteria, coating mass or thickness
+    capability, certification status, tonnage supplied to date or customer offtake volume disclosed.
+  url: "https://www.amns.in/press-releases/amns-india-commissions-advanced-automotive-steel-complex-at-hazira"
+
+- date: "2026-12-21"
+  title: "Siemens Opcenter X Quality 2612 adds incoming goods control with AQL-based sample sizing, AS9102C first article inspection reports and machine-learning action recommendations"
+  source: "Siemens Digital Industries Software"
+  sector: quality_software
+  kind: vendor_release
+  summary: >-
+    Siemens published on 21 December 2026 its release note for Opcenter X Quality 2612, the cloud quality management
+    system covering shop-floor inspection, nonconformance management and statistical process control; cited
+    specifics include a new incoming goods control capability with inspection plans imported from Teamcenter Quality
+    or an ERP system, sampling tables, inspection levels and acceptable quality limits, automatic calculation of the
+    required sample size from the delivered quantity and the parameters defined in the inspection plan, recording of
+    variable, attributive and visual results against specifications, nominal values, sample sizes, images and
+    drawings with out-of-tolerance characteristics highlighted, a controlled disposition step required before an
+    inspection order can be closed, first article inspection reports generated from an AS9102C-based template with
+    automatic report numbering and PDF preview, print and download, a prediction app analysing historical and
+    current nonconformance information to recommend up to three action templates meeting a configured probability
+    threshold with users retaining the final selection, nonconformance label reports carrying QR codes, work orders,
+    material definitions and failure types, and inspection plan and report exchange with Teamcenter Quality subject
+    to availability of the corresponding release; no accuracy or validation figure for the action recommendations,
+    model training method, inspection time reduction, supported calibration or pricing disclosed.
+  url: "https://blogs.sw.siemens.com/opcenter/whats-new-in-opcenter-x-quality-2612/"
 
 - date: "2026-12-21"
   title: "Confidence-guided stripe centre recovery holds light-plane fitting RMSE to 0.0253 to 0.0314 mm across five multi-line structured light calibration experiments"
