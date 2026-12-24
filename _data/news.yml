@@ -1,4 +1,83 @@
 ---
+- date: "2026-12-23"
+  title: "Toyota targets 10 million vehicles globally in 2027, about 3 percent above the 9.7 million projected for 2026, with record hybrid output of 5.3 million"
+  source: "Toyota Motor Corporation / Kyodo News / Automotive World"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Toyota said on 23 December 2026 that it plans to build 10 million vehicles globally in 2027, about 3 percent more
+    than the 9.7 million it projects for 2026 and close to the 10.03 million record of 2023; cited specifics include
+    hybrid production rising to a record 5.3 million units from 5.05 million projected for 2026, figures that exclude
+    plug-in hybrids and battery-electric models and that Toyota corrected from initial guidance of 5.1 million and 4.8
+    million, hybrid volume exceeding internal combustion engine volume for the first time this year, higher RAV4 hybrid
+    output in North America, a China production ramp from the second half of 2027 with locally developed new energy
+    vehicles added, new production facilities in Brazil and India, roughly 70 percent of production outside Japan with
+    domestic output held near 3.4 million vehicles above the 3 million floor Toyota keeps for jobs and skills, about JPY
+    1 trillion (USD 6.3 billion) a year earmarked to modernise the supply chain and automate factories under chief
+    executive Kenta Kon, and an operating profit forecast raised 3.5 percent to JPY 3.9 trillion for the year to March
+    2027; no plant-level volumes, model output split beyond hybrids, capital allocation by site or start dates for the
+    Brazil and India plants disclosed.
+  url: "https://www.automotiveworld.com/news/toyota-targets-ten-million-vehicles-in-2027-majority-hybrids/"
+
+- date: "2026-12-23"
+  title: "Toyota to suspend mass production at its Motomachi plant from 2029 to 2033 for a full renovation built on AI and robotics"
+  source: "Toyota Motor Corporation"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Toyota announced on 23 December 2026 a full-scale renovation of the mass-production lines at its Motomachi Plant in
+    Toyota City, with output on those lines scheduled to be suspended in 2029 and resumed in 2033 while other domestic
+    plants absorb the affected models; cited specifics include the plant positioned as a Factory of the Future
+    implementing FA 3.0 factory automation that fuses AI and robotics with Toyota Production System and takumi craft
+    skills ahead of rollout across Toyota, a programme Toyota frames as rokyu kakushin (renewal and innovation) rather
+    than replacement of ageing equipment, cumulative output of 12,491,703 vehicles across 37 models as of 18 December
+    2026, mixed-model production of nine distinct models including different powertrains, the TPS Dojo, LFA Works,
+    Century Workshop and GR Factory all sited at the plant, a plant that opened in 1959 with an initial annual capacity
+    of 60,000 vehicles at a construction cost of JPY 2.3 billion, Kyodo News reporting that bZ4X and Crown output moves
+    to other plants in Aichi Prefecture and that the site covers about 1.6 million square metres, and Toyota tying the
+    2033 restart to the 100th anniversary of the automotive department at Toyoda Automatic Loom Works; no investment
+    amount, post-renovation capacity, headcount or automation staffing ratio disclosed.
+  url: "https://global.toyota/en/newsroom/corporate/45103686.html"
+
+- date: "2026-12-23"
+  title: "Navy awards Microchip Technology a contract worth up to USD 95.2 million to supply and maintain US Naval Observatory hydrogen masers and cesium atomic clocks"
+  source: "U.S. Department of War / Naval Supply Systems Command Fleet Logistics Center Norfolk"
+  sector: scientific_metrology
+  kind: hardware_news
+  summary: >-
+    The Department of War contract announcement of 23 December 2026 awarded Microchip Technology Inc. of Chandler,
+    Arizona, USD 87,607,130 under a firm-fixed-price indefinite-delivery/indefinite-quantity contract (N0018927DL007) in
+    support of the U.S. Naval Observatory to obtain hydrogen masers, cesium atomic clocks and auxiliary output
+    generators as whole units together with parts and maintenance for USNO’s mission of maintaining and distributing
+    precise time; cited specifics include a five-year base ordering period plus one six-month option that would raise
+    the total estimated value to USD 95,245,774, all work to be completed by January 2031 or July 2031 with the option,
+    work locations of Washington, D.C. (80 percent), Flagstaff, Arizona (10 percent), Colorado Springs, Colorado (7
+    percent), Albuquerque, New Mexico (2 percent) and Kauai, Hawaii (1 percent), a sole-source award under 10 U.S. Code
+    3204(a)(1) with only one offer received, a USD 1,000 minimum guarantee obligated at award from fiscal 2027 Navy
+    operation and maintenance funds with later delivery orders funded by the applicable fiscal year, and Naval Supply
+    Systems Command Fleet Logistics Center Norfolk as the contracting activity; no maser or clock quantities per
+    delivery order, unit prices, frequency-stability specification or delivery schedule disclosed.
+  url: "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+
+- date: "2026-12-23"
+  title: "Silicon nitride photonic chip stabilises lasers without modulation, reaching 1.7 to 10.5 Hz fundamental linewidth over a 60 nm tuning range"
+  source: "Nature (Heim et al.)"
+  sector: scientific_metrology
+  kind: research
+  summary: >-
+    Nature published on 23 December 2026 an open-access paper reporting precision stabilised lasers integrated in a low-
+    loss silicon nitride photonic platform, using feedback-resilient core laser designs and a modulation-free
+    stabilisation architecture rather than tabletop Pound-Drever-Hall locking to an external reference cavity; cited
+    specifics include a tunable extended-cavity laser integrated with a coil-loaded Mach-Zehnder interferometer reaching
+    1.7 to 10.5 Hz fundamental linewidth across a 60 nm tuning range, 299 to 505 Hz integral linewidth across 30 nm and
+    an Allan deviation of 6.5 x 10-13 at 0.08 ms for an unpackaged device, a hybrid-integrated packaged version at 6.6
+    Hz fundamental and 159.7 Hz integral linewidth at 1,532 nm, an integrated stimulated Brillouin scattering laser on
+    the same architecture measured at 4 Hz fundamental linewidth, 74 Hz integral linewidth and 2.8 x 10-13 Allan
+    deviation at 5 ms, and the authors presenting the work as a route to scalable, low-cost, manufacturable precision
+    lasers for portable optical clocks, quantum sensing, gravity and fibre sensing and coherent communications; the
+    results are device demonstrations rather than a qualified product and no availability date is stated.
+  url: "https://www.nature.com/articles/s41586-026-11487-3"
+
 - date: "2026-12-22"
   title: "Nio and CATL extend strategic cooperation with 46-series large cylindrical cells named the next-phase focus alongside battery swapping and long-life cell technology"
   source: "CnEVPost / Nio / CATL"
@@ -99,6 +178,48 @@
     Russian HAVAL plant described as the first full-cycle Great Wall Motor production facility outside China; no
     investment value, transmission model designation, torque class or per-unit acceptance basis disclosed.
   url: "https://www.akm.ru/eng/news/haval-has-opened-an-automatic-transmission-plant-in-the-tula-region/"
+
+- date: "2026-12-22"
+  title: "armasuisse signs a contract with Rheinmetall for eight Skyranger 35 TM fire units, 32 guns in all, in the mid-three-digit million franc range"
+  source: "armasuisse / Rheinmetall Air Defence"
+  sector: aerospace_defense_manufacturing
+  kind: press_release
+  summary: >-
+    armasuisse announced on 22 December 2026 that it signed a contract with Rheinmetall Air Defence AG in Bern on 16
+    December for eight Skyranger 35 TM truck-mounted fire units for the Swiss Armed Forces short-range ground-based air
+    defence; cited specifics include each fire unit comprising four Skyranger 35 guns and one command post for a total
+    of 32 35 mm revolver cannons firing air-burst ammunition, a logistics package and an initial ammunition quota within
+    the procurement package, an order value in the mid-three-digit million range with armasuisse quoting Swiss francs
+    and Rheinmetall euros and neither giving an exact figure, CHF 250 million out of a CHF 970 million supplementary
+    credit approved by Parliament applied as advance payments to reserve production capacity and hold contractual
+    delivery dates, transfer of the first system components in the fourth quarter of 2028 and completion of all eight
+    fire units by the first quarter of 2030, target threats of attack drones, air-to-surface munitions and cruise
+    missiles plus helicopters, fixed-wing aircraft and surface-to-surface munitions, protection of critical civil and
+    military infrastructure such as power plants, aerodromes and Armed Forces logistics centres, and AHEAD ammunition
+    supplied by Rheinmetall Waffe Munition Schweiz; no unit price, accuracy or rate-of-fire specification, offset
+    commitment or production site disclosed.
+  url: "https://www.admin.ch/en/newnsb/G5VFTJHvxrBx"
+
+- date: "2026-12-22"
+  title: "Verkor delivers its first Dunkirk cell samples to Renault for validation at Douai as series production slips to January 2027"
+  source: "electrive / Le Monde / Verkor"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    electrive reported on 22 December 2026, citing Le Monde, that Verkor has delivered the first cell samples from its
+    Dunkirk gigafactory to Renault, which is using them for integration testing at its Douai plant rather than in
+    vehicles for sale, and that the official start of production is now expected in January 2027 with volume output not
+    expected before the end of 2027, roughly two years later than originally planned; cited specifics include chief
+    executive Francois Provost telling Maddyness in the week of 14 December that "I’m waiting for my batteries" and that
+    Renault keeps a technical team permanently on site, Renault holding about 12 percent of Verkor after a strategic
+    partnership formed in 2021 became a binding supply contract in April 2023, Renault’s original plan to take 10 GWh of
+    capacity from the plant during 2026, Renault sourcing cells from LG Energy Solution’s Poland plant to cover electric
+    vehicle production in the meantime, Verkor declining to comment on deliveries and saying it is focused on industrial
+    implementation, and Nord Littoral reporting a first line sized for about 50,000 vehicles a year, a second line of
+    equivalent capacity due by the end of the first quarter of 2027 and four lines eventually reaching a theoretical 16
+    GWh or about 200,000 80 kWh batteries a year by 2030; no cell chemistry, format, sample quantity, scrap rate or
+    customer qualification schedule disclosed.
+  url: "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
 
 - date: "2026-12-21"
   title: "AM/NS India commissions its Hazira Automotive Steel Complex with 2 million tonnes of PLTCM capacity and AHSS grades to 1,180 MPa, and plans a 500,000 tonne Sanand service centre"
