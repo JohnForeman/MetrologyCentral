@@ -1,5 +1,40 @@
 ---
 - date: "2026-12-26"
+  title: "L-infinity-optimised three-point sensor layout at 30 and 324 degrees holds on-machine roundness error separation to 0.010587 micrometre within-run harmonic uncertainty, 28.86 percent below the Grejda layout"
+  source: "Micromachines 18(1) 16 (Zhang, Wu, Feng, Gou, Ren) / MDPI"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Micromachines published on 26 December 2026 a framework for suppressing sensor noise and propagating uncertainty in the
+    three-point error separation method that recovers roundness error from three displacement sensor signals while removing
+    spindle radial motion, making it a quantified treatment of harmonic amplification in on-machine form measurement rather
+    than an incremental probe or instrument result; cited specifics include a noise transfer function derived for fully
+    coherent common-mode interference that relates sensor layout angles to harmonic noise amplification during inverse
+    filtering, an L-infinity-norm sensor layout optimisation that minimises worst-case amplification instead of only avoiding
+    transfer function zeros, Tikhonov-regularised inverse filtering with an initial regularisation parameter of 1e-4,
+    optimal layout angles of 30 and 324 degrees selected near the knee of the minimum L-infinity-norm curve whose values are
+    0.3585, 0.3729 and 0.5271 at minimum installation angles of 25, 30 and 35 degrees against a 3.86 percent improvement at 25
+    degrees and a 41.35 percent rise in maximum amplification at 35 degrees, a maximum amplification factor of 0.3736 under
+    fully coherent common-mode noise or 98.34 percent below the Fujimaki layout of 47 and 125.1 degrees and 2.5643 under
+    statistically independent sensor noise, which is lower than the Marsh layout of 99.84375 and 202.5 degrees, the Fujimaki
+    layout and the Grejda layout of 122.5 and 202.5 degrees, a theoretical overall uncertainty of 0.008227 micrometre against
+    0.641733 micrometre for the Marsh layout, a reduction of 98.72 percent, from 1000 Monte Carlo trials, 0.056466 micrometre
+    under statistically independent noise or 85.7 percent below the Marsh layout, and at most 0.37 percent discrepancy between
+    the analytical uncertainty model and the Monte Carlo results; on-machine validation at 1200 revolutions per minute on a
+    duralumin 7A04 shaft using three eddy-current displacement sensors and a photoelectric phase reference at about 17,998
+    samples per revolution, identified installation angles of 29.8 and 324.22 degrees against nominal 30 and 324 degrees used
+    for the weighting coefficients and transfer function, 1000 consecutive revolutions giving a within-run overall harmonic
+    uncertainty of 0.010587 micrometre for the proposed layout against 0.014882 micrometre for the Grejda layout or 28.86
+    percent lower, closer agreement with the reference roundness profile from a YD200 roundness measuring instrument, authors
+    Yun Zhang, Hangfei Wu, Danxiang Feng, Yanjie Gou and Jianyu Ren of Xidian University and the Xi'an Aerospace Precision
+    Mechanical and Electrical Research Institute, published as Micromachines volume 18 issue 1 article 16 with DOI
+    10.3390/mi0004735860, and the authors stating that the figures characterise within-run variability rather than
+    repeatability across independent measurements, that inter-channel noise correlations were not quantitatively evaluated,
+    that structural vibration and impulsive disturbances are not incorporated, and that supporting data are available from the
+    corresponding author on request.
+  url: "https://www.mdpi.com/2072-666X/18/1/16"
+
+- date: "2026-12-26"
   title: "Arbin Energy breaks ground on a USD 117 million Da Nang battery plant combining a 5 GWh energy storage line with battery testing and manufacturing equipment production and a battery certification and R&D centre"
   source: "Da Nang City Portal (en.baodanang.vn)"
   sector: ev_manufacturing
