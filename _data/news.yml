@@ -1,4 +1,66 @@
 ---
+- date: "2026-12-29"
+  title: "Total station tracking agrees with a laser tracker to within 0.07 mm, but timestamp jitter leaves GNSS path-truth deviation of 4.4 cm and 1.2 m at 2.5 and 30 metres per second, in an open-access method for traceable large-volume kinematic positioning"
+  source: "Measurement Science and Technology 38(1) 016304 (Hanquist, Rieck, Ohlsson, Herbertsson, Bergstrand) / IOP Publishing"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Measurement Science and Technology published on 29 December 2026 an open-access method that validates kinematic
+    outputs from black-box positioning systems against a geometric path truth, using a total station as the reference
+    rather than repeated static measurement that is unavailable for freely moving objects, framed for cooperative,
+    connected and automated mobility and large-volume positioning; cited specifics include a rotating-arm setup
+    comparing total station kinematic performance with a laser tracker at tangential speeds below 0.58 metres per
+    second, GNSS-equipped drones flown at approximately 2.5 and 30 metres per second, a time-agnostic path truth
+    deviation defined as the shortest Euclidean distance from each total station sample to a 3D polyline formed by
+    GNSS measurements as an alternative to time-aligned differencing, total station agreement with the laser tracker
+    within 0.07 mm, timestamp irregularity giving an effective sampling frequency of 1.4 to 8.3 Hz, decimetre-level
+    time-aligned 3D differences at low speed against a mean path truth deviation of 4.4 cm or less, time-aligned
+    height differences below 1 m at high speed against a mean path truth deviation of 1.2 m, expanded measurement
+    uncertainty for tracking the antenna phase centre of 17 mm in height and 103 mm in the horizontal plane at low
+    speed and below 1.4 m at high speed with the antenna-to-reflector offset as the dominant contribution, and
+    measurement-consistency criteria giving full flight agreement in more than 99 percent of samples at low speed and
+    89.7 percent at high speed, concluding that total stations can act as a path truth reference for constrained
+    kinematics with limited dynamics and can be improved with better timing and dynamic offset-vector correction;
+    work supported by the Swedish innovation agency Vinnova within the DINPAS project on digital infrastructure
+    enabling accurate positioning for autonomous systems; no static frame alignment to a national reference network,
+    no attitude-rate sensitivity analysis and no independent uncertainty budget for the laser tracker reported.
+  url: "https://iopscience.iop.org/article/10.1088/1361-6501/aec7ec"
+
+- date: "2026-12-28"
+  title: "SK On pushes its 1.5 trillion won Seosan expansion to the end of 2027, a second one-year postponement of a project that would raise domestic capacity to 21 GWh from 7 GWh"
+  source: "Yonhap News Agency"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Yonhap News Agency reported on 28 December 2026 that SK On has delayed its planned investment in expanding
+    domestic production capacity by another year to the end of 2027, citing a prolonged downturn in the electric
+    vehicle market; cited specifics include the 2023 announcement of 1.5 trillion won (USD 1.1 billion) to build an
+    additional battery plant in Seosan, 98 kilometres south of Seoul, that would lift domestic production capacity to
+    21 GWh, enough to power about 280,000 EVs, a schedule originally set to the end of 2025 that was moved to the end
+    of 2026 on market conditions and business restructuring, two existing battery plants in Seosan, and global
+    production capacity of 224 GWh including 7 GWh at the Seosan facilities, with the company 90.33 percent owned by
+    refiner SK Innovation and operating further plants in Hungary, China and the United States; no revised capital
+    expenditure figure, no line or equipment detail for the deferred capacity, no customer allocation and no
+    indication of whether the 21 GWh target itself has changed.
+  url: "https://en.yna.co.kr/view/AEN20261228008100320"
+
+- date: "2026-12-28"
+  title: "DLA awards Starrag a USD 19.1 million sole-source contract for heavy duty submarine propeller profilers, three years with one option for an additional system"
+  source: "U.S. Department of War (Defense Logistics Agency)"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement of 28 December 2026 awarded Starrag Inc. of Hebron, Kentucky, a
+    maximum USD 19,133,465 firm-fixed-price contract for heavy duty submarine propeller profilers, a sole-source
+    acquisition using justification 10 U.S. Code 3204(a)(1) as stated in Federal Acquisition Regulation 6.103-1;
+    cited specifics include a three-year contract with one option to buy an additional system, locations of
+    performance in Pennsylvania and Germany, a performance completion date of 13 December 2029, Navy as the using
+    service, fiscal 2026 through 2027 defense working capital funds, Defense Logistics Agency Weapons Support
+    Richmond, Virginia, as the contracting activity under contract SPE4A8-27-C-0003 and an award date of
+    23 December 2026; no machine quantity beyond the single optional system, no spindle or axis configuration,
+    geometric accuracy grade, workpiece envelope or delivery schedule disclosed.
+  url: "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/"
+
 - date: "2026-12-26"
   title: "L-infinity-optimised three-point sensor layout at 30 and 324 degrees holds on-machine roundness error separation to 0.010587 micrometre within-run harmonic uncertainty, 28.86 percent below the Grejda layout"
   source: "Micromachines 18(1) 16 (Zhang, Wu, Feng, Gou, Ren) / MDPI"
