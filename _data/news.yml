@@ -1,4 +1,97 @@
 ---
+- date: "2026-12-30"
+  title: "Three-stage progressive calibration of composite piezoelectric ultrasonic transducers cuts first-three-mode antiresonance error from 20.44 to 3.54 percent and 20-500 kHz system-gain MAE from 14.37 to 5.64 dB"
+  source: "Sensors 27(1) 180 (Zhang, Yuan, Gu, Zeng, Xu, Zhao, Lu) / MDPI"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Sensors published on 30 December 2026 an open-access decoupled three-stage progressive calibration framework for
+    composite piezoelectric ultrasonic transducers used in structural health monitoring and nondestructive testing, built
+    on piezoelectric element to composite structure multiphysics coupling and constraining model parameters sequentially
+    through isolated PZT impedance, assembled unit impedance and system gain; cited specifics include isolated PZT first
+    three resonance and antiresonance frequencies agreeing with measurement within 0.52 percent on average, a
+    mass-conserving density-gradient stratified model for through-thickness segregation of the particle-filled backing
+    reducing the first-three-mode antiresonance error of the embedded transmitting transducer from 20.44 percent under a
+    homogeneous backing assumption to 3.54 percent, progressive calibration lowering the 20 to 500 kHz
+    transmitting-to-receiving system-gain mean absolute error from 14.37 dB to 5.64 dB, validation on an embedded
+    transmitter and an externally mounted receiver with a PMMA matching layer under temperature variation and in water
+    and air, and a stated traceable pathway from individual element to assembled transducer; the framework constrains a
+    multiphysics finite-element model with measured impedance and system-gain data from two transducers, and no field
+    deployment or sensor certification is reported.
+  url: "https://www.mdpi.com/1424-8220/27/1/180"
+
+- date: "2026-12-30"
+  title: "Kia starts Carens EV production at Hyundai's Cikarang plant with about 80 percent local content, filling spare capacity at a 150,000-unit-per-year factory running at roughly half utilization"
+  source: "Newsis"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Newsis reported on 30 December 2026 that Kia has begun production of the electric Carens MPV at Hyundai Motor
+    Manufacturing Indonesia's Cikarang plant in West Java, Kia's first locally produced model in Indonesia and an
+    arrangement that uses an existing group factory and battery supply chain instead of a new plant; cited specifics
+    include local content (TKDN) of about 80 percent from local parts, assembly at HMMI and Indonesian battery
+    production, HMMI performing stamping of body panels plus body welding, painting and final assembly, cells from HLI
+    Green Power, the Karawang joint venture of Hyundai Motor Group and LG Energy Solution, assembled into packs by
+    Hyundai Energy Indonesia, an HMMI annual capacity of about 150,000 units running at roughly half utilization with
+    the Hyundai Neira EV to be built alongside the Kia model to raise volume, and Indonesia's EV local-content
+    thresholds of 40 percent in 2026, 60 percent in 2027 and 80 percent from 2030 that the Carens EV is said to meet
+    about four years early; no production volume, capital expenditure or order book figures were disclosed.
+  url: "https://www.newsis.com/view/NISX20261230_0003929242"
+
+- date: "2026-12-29"
+  title: "Department of War Office of Strategic Capital signs a $250 million conditional loan commitment with Forge Nano to expand its Morrisville, North Carolina lithium-ion cell plant beyond 3 GWh of annual capacity"
+  source: "U.S. Department of War / Office of Strategic Capital"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    The U.S. Department of War Office of Strategic Capital announced on 29 December 2026 a $250 million conditional loan
+    commitment with Forge Nano Holdings to fund expansion of its lithium-ion battery cell manufacturing facility in
+    Morrisville, North Carolina, which the office says combined with private capital would establish over 3
+    gigawatt-hours of annual domestic cell production capacity; cited specifics include the transaction proceeding under
+    Section 842 of the Fiscal Year 2026 National Defense Authorization Act on onshoring critical battery and energy
+    storage capability, target applications in tactical communications, unmanned aerial vehicles, aerospace platforms
+    and autonomous defense systems alongside commercial battery energy storage, data centers and medical devices, cell
+    production based on the company's atomic layer deposition technology together with manufacturing equipment and
+    operational expertise from a strategic partnership with Samsung SDI, and a conditional commitment that still
+    requires financial, legal, technical and due diligence steps before financial close; no disbursement schedule,
+    loan terms or capacity split above the 3 GWh threshold disclosed.
+  url: "https://www.war.gov/News/Releases/Release/Article/4687280/the-office-of-strategic-capital-signs-250-million-conditional-loan-commitment-with-forge-nano-holdings/"
+
+- date: "2026-12-29"
+  title: "India's PLI ACC battery scheme has awarded 40 of 50 GWh and commissioned 1.4 GWh from Ola Cell, with INR 5,491 crore invested, 1,371 direct jobs and no incentives disbursed as of 31 October 2026"
+  source: "Press Information Bureau, Ministry of Heavy Industries"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    The Press Information Bureau released on 29 December 2026 a Ministry of Heavy Industries status update on the
+    National Programme on Advanced Chemistry Cell Battery Storage, a production linked incentive scheme approved in May
+    2021 with an outlay of INR 18,100 crore for 50 GWh of capacity; cited specifics include 40 GWh awarded across two
+    rounds to four beneficiary firms, capacity allocations of 20 GWh to Ola Cell Technologies, 10 GWh to Reliance New
+    Energy Battery, 5 GWh to Reliance New Energy Battery Storage and 5 GWh to ACC Energy Storage, cumulative
+    commissioned capacity of 1.4 GWh all from Ola Cell, which has started commercial production and is working toward
+    stabilisation at full scale, cumulative beneficiary investment of INR 5,491 crore and 1,371 direct jobs reported as
+    on 31 October 2026, no incentives disbursed under the scheme to date, and at least 10 manufacturers outside the PLI
+    applicant pool having announced approximately 178 GWh of cumulative ACC manufacturing capacity of which
+    approximately 8 GWh is installed or commissioned; no per-firm commissioning schedule or incentive disbursement
+    timeline disclosed.
+  url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356557"
+
+- date: "2026-12-29"
+  title: "Aselsan discloses $549.3 million of serial production contracts with Turkish Aerospace for avionics, radar, electronic warfare, electro-optic, navigation and guidance systems, with aircraft type, quantities and delivery dates undisclosed"
+  source: "The Defense Post / Public Disclosure Platform (KAP)"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Defense Post reported on 29 December 2026 that Aselsan disclosed to Turkey's Public Disclosure Platform
+    contracts worth $549,294,621 with Turkish Aerospace Industries for serial production of aircraft avionics,
+    communication, radar, electronic warfare, electro-optic, navigation and guidance systems; cited specifics include a
+    filing dated Monday showing the business relationship began that day and was expected to have a positive impact on
+    revenue, no disclosure of the aircraft type, number of systems or delivery schedule, Turkish Aerospace accounting
+    for 14.3 percent of Aselsan net sales and 8.1 percent of its trade receivables in the latest published income
+    statement, and the order following a KAAN prototype flight days earlier that was built as the pattern for serial
+    production jets; Turkish Aerospace builds the KAAN fighter, Huerjet trainer and Anka and Aksungur drones.
+  url: "https://thedefensepost.com/2026/12/29/aselsan-turkish-aerospace-production/"
+
 - date: "2026-12-29"
   title: "Total station tracking agrees with a laser tracker to within 0.07 mm, but timestamp jitter leaves GNSS path-truth deviation of 4.4 cm and 1.2 m at 2.5 and 30 metres per second, in an open-access method for traceable large-volume kinematic positioning"
   source: "Measurement Science and Technology 38(1) 016304 (Hanquist, Rieck, Ohlsson, Herbertsson, Bergstrand) / IOP Publishing"
