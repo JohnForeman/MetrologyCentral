@@ -92,4 +92,4 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/MC.png
+      image: /assets/MC-social.jpg
