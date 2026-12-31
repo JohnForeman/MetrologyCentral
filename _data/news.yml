@@ -1,5 +1,152 @@
 ---
 - date: "2026-12-30"
+  title: "Stellantis agrees to sell its 49 percent stake in StarPlus Energy to Samsung SDI for USD 812 million, taking the Kokomo battery joint venture to 100 percent Samsung SDI ownership"
+  source: "Reuters via GV Wire / Samsung SDI"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    Reuters reported on 30 December 2026 that Stellantis agreed to sell its 49 percent stake in the US battery joint
+    venture StarPlus Energy to partner Samsung SDI for USD 812 million, a cash transaction the two companies announced
+    in separate statements with the price disclosed by Samsung SDI; cited specifics include Samsung SDI's holding
+    rising to 100 percent from 51 percent, completion expected in 2027 subject to regulatory approvals including US
+    Department of Energy clearance, StarPlus Energy established in 2022 to build EV battery manufacturing at Kokomo,
+    Indiana, an original plan for more than USD 6.3 billion of investment in two factories with 67 gigawatt-hours of
+    combined annual capacity described as enough to supply about 670,000 electric vehicles, the Kokomo plant having
+    begun shipments of stationary energy storage systems in December 2026 as slower US EV demand pushed Korean battery
+    makers toward storage, Stellantis chief executive Antonio Filosa saying the agreement lets the company focus
+    investment on vehicles and powertrains answering customer demand including hybrids and combustion engines, the
+    partners stating they will keep exploring battery supply and technical collaboration, and the sale following
+    Stellantis' February 2026 disposal of its 49 percent holding in the Canadian NextStar Energy venture to LG Energy
+    Solution; no per-plant capacity split, closing date inside 2027, qualification or offtake commitment and no
+    proceeds allocation were disclosed in the statements.
+  url: "https://gvwire.com/2026/12/30/stellantis-to-sell-us-battery-jv-stake-to-samsung-sdi-for-812-million/"
+
+- date: "2026-12-30"
+  title: "Invitalia confirms EUR 385 million of PNRR incentives against EUR 812 million of eligible investment for the 8 GWh Brindisi gigafactory of Eni Storage Systems and FIB"
+  source: "Eni"
+  sector: ev_manufacturing
+  kind: press_release
+  summary: >-
+    Eni Storage Systems, the joint venture between Eni Industrial Evolution and Seri Industrial subsidiary FIB, said
+    on 30 December 2026 that Invitalia had notified it of the successful completion of the assessment process for the
+    Development Contract covering construction of the Brindisi gigafactory, satisfying the condition on which the
+    effectiveness of the approval resolution depended; cited specifics include total investments of EUR 812 million
+    all judged eligible by Invitalia, split into EUR 756 million for the industrial investment project and EUR 56
+    million for industrial research and experimental development, incentives of EUR 385 million comprising EUR 285.7
+    million in non-repayable grants and EUR 99.3 million in subsidised loans under the PNRR measure for net-zero
+    emission technologies and still subject to the conditions set for formalisation and disbursement, construction
+    that started in July 2026 at the Brindisi industrial hub for a facility producing lithium cells, modules and
+    battery energy storage systems with annual cell production capacity of approximately 8 GWh, and the project framed
+    as industrial conversion, employment growth and national battery supply chain development; no cell chemistry or
+    format, line count, first production date, headcount, disbursement schedule or customer offtake was disclosed.
+  url: "https://www.eni.com/en-IT/media/press-release/2026/12/eni-storage-systems.html"
+
+- date: "2026-12-30"
+  title: "Leapmotor signs a three-year 100 GWh battery agreement with Gotion, equating to supply for 1.6 to 2 million vehicles as Gotion marks its 100 millionth cell to the automaker"
+  source: "CnEVPost / Gotion High-tech"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    CnEVPost reported on 30 December 2026 that Leapmotor signed a three-year, 100 GWh strategic battery cooperation
+    agreement with Gotion High-tech at a ceremony at Gotion's Nanjing base that also marked delivery of the 100
+    millionth power battery cell; cited specifics include the 100 GWh volume over three years equating to supply for
+    1.6 million to 2 million vehicles and expected to cover 30 to 40 percent of Leapmotor's future total demand
+    according to Gotion sixth business division general manager Han Ning, more than 50 GWh delivered to Leapmotor over
+    the previous six years with 2026 annual deliveries above 20 GWh for the first time according to Gotion executive
+    president Wang Qisui, supply for more than 700,000 Leapmotor vehicles since 2021, lithium iron phosphate cells
+    produced at four Gotion bases in Nanjing, Liuzhou, Yichun and Hefei, Gotion described as Leapmotor's largest
+    battery supplier by supply share and by model coverage across the C16, C11, C10, B10, B01, Lafa 5, A10 and T03,
+    Leapmotor accounting for more than 30 percent of Gotion's passenger vehicle battery business, extended joint
+    research and development on hybrid solid-liquid and all-solid-state cells, a plan to pool resources for
+    expansion in Europe, Africa, Asia-Pacific and the Americas using Gotion's existing overseas capacity for
+    localised supply, and a 111-vehicle employee purchase order placed by Gotion at the ceremony; no contract value,
+    per-kilowatt-hour price, annual delivery schedule, cell chemistry specification or capacity reservation was
+    disclosed.
+  url: "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/"
+
+- date: "2026-12-30"
+  title: "Tesla's Giga Shanghai builds its 1 millionth vehicle of 2026 in 364 days, the plant's first million-unit year against 32 months for its first cumulative million"
+  source: "Tesla / CnEVPost / China Passenger Car Association"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    Tesla announced on Weibo on 30 December 2026 that Giga Shanghai had produced its 1 millionth vehicle of the year,
+    the first annual million-unit output in the plant's history, as reported by CnEVPost; cited specifics include 364
+    days for the 2026 million against 32 months for the plant's first cumulative million vehicles, a 5 millionth
+    cumulative vehicle on 7 December 2026 after less than seven years of production, a stated line rate of just over
+    30 seconds per vehicle, parts localisation of 98 percent with more than 400 Chinese Tier 1 suppliers contracted
+    and more than 60 of them in Tesla's global supply chain, exports to about 50 markets, primarily Model 3 and Model
+    Y production since the end of 2019, named Tesla factory in China, and Tesla China wholesale volume of 896,618
+    units in January to November 2026, up 18.83 percent year on year on CPCA data compiled by CnEVPost, versus
+    851,732 units for the whole of 2025 and a 2023 annual record of 947,742 units; no December volume, full-year 2026
+    total, model split, capacity figure or capital expenditure was given in the milestone announcement.
+  url: "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+
+- date: "2026-12-30"
+  title: "Navy awards Raytheon USD 548.5 million for 12 Next Generation Jammer Mid-Band Extended shipsets in full-rate production Lot Six, ten for the Navy and two for the Royal Australian Air Force"
+  source: "U.S. Department of War contract announcement"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 30 December 2026 records that Raytheon Co. of El Segundo,
+    California, received a USD 548,484,719 firm-fixed-price incentive contract (N0001927C1019) for the manufacture,
+    integration, testing and delivery of 12 Next Generation Jammer Mid-Band Extended shipsets under full-rate
+    production Lot Six, ten for the Navy and two for the Royal Australian Air Force; cited specifics include
+    associated spares, nonrecurring engineering, production and test support, integrated logistics support and
+    technical data, equipment described as augmenting the legacy AN/ALQ-99 Tactical Jamming System and improving the
+    EA-18G Growler's airborne electronic attack capability, work performed in Forest, Mississippi (53 percent),
+    McKinney, Texas (40 percent), El Segundo, California (5 percent) and Andover, Massachusetts (2 percent) with
+    completion expected in July 2031, obligations at award of USD 371,310,000 in fiscal 2026 aircraft procurement
+    (Navy), USD 90,173,919 in Navy working capital and USD 87,000,800 in cooperative program partner funds, an award
+    that was not competitively procured, and Naval Air Systems Command at Patuxent River, Maryland, as contracting
+    activity; the announcement states no shipset unit price, annual delivery schedule, pod quantity breakdown or
+    performance specification.
+  url: "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
+
+- date: "2026-12-30"
+  title: "LIG Defense & Aerospace signs a 116.3 billion won contract with ADD for the complete KF-21 long-range air-to-air missile system, running through November 2033"
+  source: "Seoul Economic Daily"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Seoul Economic Daily reported on 30 December 2026 that LIG Defense & Aerospace disclosed in a regulatory filing a
+    116,329,230,000 won contract with the Agency for Defense Development for the complete long-range air-to-air
+    missile system for the KF-21 fighter, a domestic weapon known as the Korean Meteor intended to replace the
+    European-made Meteor and running through 30 November 2033; cited specifics include a complete system scope
+    covering final missile assembly with the seeker, guidance and control unit, inertial navigation system and data
+    link, the contract having been at risk after the Defense Acquisition Program Administration imposed a two-year
+    bidding ban on the company on 20 October 2026 over alleged bribery and cost fraud, the Seoul Administrative Court
+    granting a suspension of execution on 17 November 2026 that allowed the main contract to be signed within the
+    year, a stated risk that bidding eligibility could be restricted again if the company loses the main suit, and
+    the company's position that nearly seven years is not long for test and evaluation of airborne guided weapons;
+    no development milestone schedule, missile quantity, unit cost, partner participation or acceptance criteria was
+    disclosed, and the report is an AI translation of the Korean original.
+  url: "https://en.sedaily.com/business/2026/12/30/lig-da-wins-1163-billion-won-kf-21-long-range-missile"
+
+- date: "2026-12-30"
+  title: "Uncertainty-driven optimisation of binocular vision calibration target placement cuts outdoor 3D RMSE against RTK reference from 30.35 to 23.78 mm, 21.63 percent lower across 13 checkpoints"
+  source: "Photonics 14(1) 46 (Xie, Zhao, Chu, Zhang) / MDPI"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    Photonics published on 30 December 2026 an open-access method for evaluating and optimising calibration control
+    point placement in outdoor binocular vision measurement, propagating control point coordinate and image-point
+    localisation errors through extrinsic estimation and triangulation to compute target spatial uncertainty (TSU);
+    cited specifics include standard particle swarm optimisation of 3D control point coordinates that minimises
+    regional mean TSU under placement constraints for a fixed camera configuration and point count, paired Monte
+    Carlo simulations of uniform and TSU-optimised nine-point layouts showing absolute relative deviations within
+    1.33 percent between theoretical TSU and simulated 3D root-mean-square error at three representative positions, a
+    representative optimised layout reducing regional mean TSU by 9.33 percent relative to the uniform layout, 4.36
+    percent lower regional mean TSU than benchmark-normalised A-optimality across 20 independent runs under identical
+    constraints and solver settings, TSU-optimised and I-optimal layouts giving similar regional mean TSU in the same
+    simulation, and an outdoor experiment in which the optimised layout reduced measured 3D RMSE against real-time
+    kinematic reference coordinates from 30.35 to 23.78 mm across 13 independent checkpoints, a 21.63 percent
+    reduction; authors Jiapan Xie, Donge Zhao, Wenbo Chu and Bin Zhang of North University of China, published as
+    Photonics volume 14 issue 1 article 46 under DOI 10.3390/photonics0004772902, and the abstract reports no
+    traceable reference-standard uncertainty budget, working volume or camera baseline specification.
+  url: "https://www.mdpi.com/2304-6732/14/1/46"
+
+- date: "2026-12-30"
   title: "Three-stage progressive calibration of composite piezoelectric ultrasonic transducers cuts first-three-mode antiresonance error from 20.44 to 3.54 percent and 20-500 kHz system-gain MAE from 14.37 to 5.64 dB"
   source: "Sensors 27(1) 180 (Zhang, Yuan, Gu, Zeng, Xu, Zhao, Lu) / MDPI"
   sector: scientific_metrology
