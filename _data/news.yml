@@ -1,4 +1,104 @@
 ---
+- date: "2026-12-31"
+  title: "Global measurement authorities are due to decide in 2030 on a second defined by optical atomic clocks, with NIST citing a shift from one second in 150 million years to one second in 15 billion years"
+  source: "The Guardian / NIST"
+  sector: scientific_metrology
+  kind: standards_method
+  summary: >-
+    The Guardian reported on 31 December 2026 that global authorities will decide in 2030 on a new definition of the
+    second expected to use optical atomic clocks rather than the microwave caesium standard whose transition is
+    9,192,631,770 cycles per second; cited specifics include NIST figures putting microwave atomic clock error at
+    approximately one second in 150 million years against one second in 15 billion years for optical frequencies, a
+    description of optical atomic clocks as laser-cooled trapped ions and atoms using a laser oscillator with a much
+    narrower reference than microwave clocks, comments from University of Adelaide chair of experimental physics Andre
+    Luiten that optical clocks perform thousands of times better than the standards that currently define time and that
+    his spin-out QuantX has trialled clocks on navy ships and on satellites in aggressive environments, Luiten's argument
+    that robust clocks would let communications and other synchronised systems keep time if satellite timing is
+    disrupted, and University of Sydney professor Dean Rickles noting that the 2030 overhaul bases standards on the laws
+    of physics rather than physical quantities; the article names no candidate transition, no roadmap milestones between
+    now and 2030 and no accuracy specification for any specific clock.
+
+  url: "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second"
+
+- date: "2026-12-31"
+  title: "Ultium CAM pushes first-phase commercial production at Becancour from 2026 to 2027 as EcoPro BM keeps its neighbouring cathode plant construction halted"
+  source: "SENMONEY / Korea Credit News / L'Annuel de l'automobile"
+  sector: ev_manufacturing
+  kind: industry_news
+  summary: >-
+    SENMONEY reported on 31 December 2026 that Ultium CAM, the cathode joint venture of POSCO Future M and General
+    Motors, has moved the start of first-phase commercial production at its Becancour plant in Quebec from 2026 to 2027,
+    and that EcoPro BM's separate Becancour cathode plant remains under a construction halt; cited specifics include
+    Ultium CAM ownership of 85 percent POSCO Future M and 15 percent General Motors, the delay reported by Korea Credit
+    News on 26 December and by L'Annuel de l'automobile on 24 December, an Ultium CAM spokesperson saying on 21 December
+    that the company is conducting test runs and coordinating dates with its customer, General Motors of Canada not
+    having explained the delay as of 24 December, POSCO Future M's third-quarter 2026 report showing construction in
+    progress including the Ultium CAM plant at 3.991 trillion won or 62.2 percent of 6.415 trillion won of tangible
+    assets, EcoPro BM's C$1.2 billion Becancour investment with Air Liquide Canada seeking at least C$144 million in
+    arbitration over an alleged breach of a 2022 notice to proceed agreement, facility preservation procedures begun in
+    August 2026 with work to stay halted until orders from United States buyers are secured and a stated plan to supply
+    up to 45,000 tonnes of cathodes a year to SK Battery America left unchanged, and a two-year deferral of EcoPro BM's
+    473.2 billion won Pohang CAM9 expansion to 31 December 2028 disclosed in a 22 December corrected filing; no revised
+    start date inside 2027, output tonnage, customer qualification schedule or arbitration hearing date was disclosed.
+
+  url: "https://en.senmoney.co.kr/news/100720"
+
+- date: "2026-12-31"
+  title: "Turkiye's SSB and Roketsan sign a Tayfun Phase 2 serial production contract after 2026 deliveries reached nearly three times the volume projected at the start of the year"
+  source: "Anadolu Agency / Defence Turkey / SSB"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Anadolu Agency reported on 31 December 2026 that Turkiye's Secretariat of Defence Industries (SSB) and Roketsan
+    signed a second-phase serial production contract for the Tayfun ballistic missile, announced by SSB head Haluk
+    Gorgun on the NSosyal platform following completion of the 2026 missile deliveries; cited specifics include Gorgun
+    stating that the aim is to produce Tayfun missiles in greater numbers in the new phase and that continuity in
+    production means continuity in deterrence, Defence Turkey reporting that 2026 deliveries reached nearly three times
+    the volume originally projected at the beginning of the year, the contract signed by Gorgun and Roketsan general
+    manager Murat Ikinci at a delivery ceremony whose footage was released on 29 December 2026, Tayfun described as
+    Turkiye's first indigenously developed short-range ballistic missile with its first publicly reported test launch in
+    October 2022 flying about 561 kilometres from Rize toward Sinop, lot acceptance tests for Tayfun Block-2 and Block-3
+    announced as completed on 28 December 2026 with Block-3 carrying an indigenous seeker for moving maritime targets and
+    Block-2 having entered service on 20 May 2026, serial production approved by the Defence Industry Executive Committee
+    on 20 December 2022, and Roketsan's Lalahan missile integration facilities of 18 buildings and approximately 72,000
+    square metres of indoor floor area intended to raise serial production line capacity fivefold against a stated total
+    investment of USD 3 billion including more than USD 1 billion of facilities inaugurated in April 2026; no Phase 2
+    contract value, missile quantity, delivery schedule, seeker specification or unit price was disclosed.
+
+  url: "https://aa.com.tr/en/turkiye/turkiye-signs-deal-with-roketsan-to-expand-mass-production-of-tayfun-ballistic-missiles/4177197"
+
+- date: "2026-12-31"
+  title: "Navy awards Conrad Shipyard USD 157.6 million for two APL(S) craft and adds USD 29.7 million to General Atomics work on EMALS and Advanced Arresting Gear for the future USS Enterprise"
+  source: "U.S. Department of War contract announcement"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    The Department of War contract announcement for 31 December 2026 records a USD 157,557,670 firm-fixed-price delivery
+    order to Conrad Shipyard LLC of Morgan City, Louisiana, under Lot Two of the service craft and boats multiple award
+    contract (N6117727F40E4) for detail design and construction of two Auxiliary Personnel Lighter-Small craft described
+    as non-self-propelled floating facilities providing temporary berthing and messing support during ship maintenance
+    and training; cited specifics include options that would raise the cumulative value of the delivery order to
+    USD 416,283,658, work performed in Morgan City with completion expected by February 2031 and by January 2033 if all
+    options are exercised, obligations at award of USD 76,057,166 in fiscal 2025 shipbuilding and conversion funds,
+    USD 78,368,038 in fiscal 2026 shipbuilding and conversion funds and USD 215,680 in fiscal 2027 operations and
+    maintenance funds, a competitive procurement through SAM.gov with three offers received and an award date of
+    28 December 2026, and a USD 29,680,158 firm-fixed-price modification (P00121) to General Atomics of San Diego under
+    contract N0001914C0037 for the Electromagnetic Aircraft Launch System and Advanced Arresting Gear production effort
+    supporting the future USS Enterprise (CVN 80), providing extended equipment storage, engineering and technical
+    support, post-production engineering to address obsolete Advanced Arresting Gear power-conversion components, redesign
+    of the Electromagnetic Aircraft Launch System current-transducer power supply and updated delivery locations, with
+    work performed in Tupelo, Mississippi (51.3 percent), Hampton, Virginia (24 percent), San Diego, California
+    (17.3 percent), Cleveland, Ohio (5.1 percent) and Irvine, California (2.3 percent) and completion expected in
+    December 2029; the announcement also records a USD 23,650,333 cost-plus-fixed-fee indefinite-delivery contract
+    (N6449826D0006) with Northrop Grumman Systems Corp. of Sykesville, Maryland, for lifecycle, modernisation and
+    in-service support of power control systems and propulsion plant control systems including voltage regulators,
+    emergency propulsion motor controls, turbine generator main control cabinets, propulsion turbine throttle controls
+    and magnetic bearing control systems, with Naval Surface Warfare Center Philadelphia Division as contracting
+    activity; no APL(S) unit price, option quantities, barge delivery schedule or performance specification was
+    disclosed.
+
+  url: "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/"
+
 - date: "2026-12-30"
   title: "Stellantis agrees to sell its 49 percent stake in StarPlus Energy to Samsung SDI for USD 812 million, taking the Kokomo battery joint venture to 100 percent Samsung SDI ownership"
   source: "Reuters via GV Wire / Samsung SDI"
