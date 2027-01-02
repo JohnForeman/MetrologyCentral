@@ -1,4 +1,73 @@
 ---
+- date: "2027-01-01"
+  title: "Maruti Suzuki reports December 2026 production down 24.9 percent to 159,199 units after a supplier plant fire and caps the FY2026-27 impact at about 35,000 units"
+  source: "Maruti Suzuki India"
+  sector: auto_manufacturing
+  kind: press_release
+  summary: >-
+    Maruti Suzuki India reported on 1 January 2027 that total production of passenger vehicles and light commercial
+    vehicles was 159,199 units in December 2026 against 211,939 units in December 2025, and said the result should be
+    viewed in the context of disruption in component supplies following a fire incident at one of its supplier plants;
+    cited specifics include passenger vehicle production of 157,371 units against 208,591 a year earlier, mini and
+    compact car production of 83,262 against 108,462, utility vehicle production of 67,691 against 87,451, Eeco van
+    production of 6,418 against 12,678, Super Carry light commercial vehicle production of 1,828 against 3,348, and a
+    company statement that the impact on production volume for FY2026-27 is estimated at a maximum of approximately
+    35,000 units; the release names no supplier, no affected part number and no model-specific line stoppage, and gives
+    no restart date or revised monthly output plan.
+  url: "https://www.marutisuzuki.com/corporate/media/press-releases/2027/january/maruti-suzuki-production-volume-december-2026"
+
+- date: "2026-12-31"
+  title: "Trump proclamation raises tariffs on Canadian passenger vehicles from 25 to 35 percent and sets 35 percent on Canadian core automobile parts, effective within one week of a Federal Register notice"
+  source: "The White House"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    The White House said in a fact sheet on 31 December 2026 that President Donald Trump signed a proclamation raising
+    tariffs on Canadian passenger vehicles from 25 percent to 35 percent ad valorem and applying a 35 percent ad valorem
+    tariff to Canadian core automobile parts, described as a response to Canadian actions the fact sheet characterises
+    as retaliatory tariffs targeting the American automotive industry; cited specifics include application of the duty
+    only to the value of the non-US content of vehicles and parts that qualify for preferential treatment under the
+    USMCA, an effective date within one week of publication of a Federal Register notice by the Department of Commerce,
+    and authority under Section 232 of the Trade Expansion Act of 1962; the fact sheet names no specific Canadian
+    measure, no Federal Register publication date, no tariff line list for core parts and no exclusion or drawback
+    process.
+  url: "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts"
+
+- date: "2026-12-31"
+  title: "Trump proclamation directs Commerce to create an import-volume incentive for automakers that add US vehicle and engine capacity, with construction required to begin by the end of 2027"
+  source: "The White House"
+  sector: auto_manufacturing
+  kind: industry_news
+  summary: >-
+    The White House said in a fact sheet on 31 December 2026 that President Donald Trump signed a proclamation
+    directing the Secretary of Commerce to establish an incentive program for companies committing to greenfield
+    investments or expansions of existing US facilities that increase domestic production capacity for automobiles and
+    automobile engines; cited specifics include qualifying conditions requiring a net increase in US production
+    capacity, increased sourcing of US inputs and construction beginning no later than the end of 2027, eligibility for
+    companies with approved expansion plans to import automobiles or automobile engines at a preferential tariff rate in
+    quantities commensurate with the anticipated increase in US production capacity, Commerce monitoring with authority
+    to suspend, modify or rescind tariff benefits including retroactively for material deviation from commitments, and
+    the fact sheet citing Audi's announced investment of more than USD 4 billion in a first US plant in Georgia for
+    200,000 cars a year and 4,500 jobs; the fact sheet states no tariff rate, no quota volume formula, no application
+    deadline and no rulemaking timetable.
+  url: "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing"
+
+- date: "2026-12-31"
+  title: "KAI delivers the eighth production KF-21 on 30 December, completing its 2026 delivery target 99 days after the first handover, and confirms a 15.7 percent reduction in the system development contract value"
+  source: "Yonhap / Korea Aerospace Industries"
+  sector: aerospace_defense_manufacturing
+  kind: industry_news
+  summary: >-
+    Yonhap reported on 31 December 2026 that Korea Aerospace Industries said it delivered the eighth production KF-21
+    Boramae fighter to the Republic of Korea Air Force on 30 December, meeting its 2026 delivery target 99 days after the
+    first production aircraft was handed over on 22 September; cited specifics include eight aircraft delivered in the
+    year, 40 aircraft under contract for delivery by 2028, a revised system development contract signed on 15 December
+    with the Defense Acquisition Program Administration after a cost settlement that cut the contract value 15.7
+    percent from 7.921 trillion won to 6.6785 trillion won, and additional weapons integration testing planned; the
+    report discloses no production rate, no per-aircraft price, no revised delivery schedule and no start date for
+    air-to-ground capability introduction.
+  url: "https://www.yna.co.kr/view/AKR20261231108700003"
+
 - date: "2026-12-31"
   title: "Global measurement authorities are due to decide in 2030 on a second defined by optical atomic clocks, with NIST citing a shift from one second in 150 million years to one second in 15 billion years"
   source: "The Guardian / NIST"
